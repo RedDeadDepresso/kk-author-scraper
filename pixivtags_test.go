@@ -91,6 +91,10 @@ func TestMatchAndMerge(t *testing.T) {
 	if hits[0].Count != 15 {
 		t.Errorf("Blue Archive count = %d, want 15", hits[0].Count)
 	}
+	// the tag to open on pixiv is the one with the most works, not the series name
+	if hits[0].Tag != "ブルーアーカイブ" || hits[1].Tag != "崩壊:スターレイル" {
+		t.Errorf("tags = %q, %q", hits[0].Tag, hits[1].Tag)
+	}
 	if got := ix.match(tags, 5); len(got) != 2 {
 		t.Errorf("min 5 works: %d series, want 2", len(got))
 	}
@@ -208,5 +212,22 @@ func TestSeriesInfoSkipsMissingLanguages(t *testing.T) {
 	}
 	if _, ok := got[1].Names["en_us"]; ok {
 		t.Errorf("原神 must have no en_us name: %v", got[1].Names)
+	}
+}
+
+func TestApplyPixivSeriesSeriesTags(t *testing.T) {
+	a := &App{agv: testAGV(t), tagCache: map[string]PixivTagsEntry{
+		"123": {Tags: []PixivTag{{Tag: "ブルーアーカイブ", Count: 4}, {Tag: "未分類", Count: 9}}},
+	}}
+	rows := []AuthorRow{
+		{Name: "A", Series: []string{}, Links: AuthorLinks{Pixiv: "https://www.pixiv.net/users/123"}},
+		{Name: "B", Series: []string{"Blue Archive"}},
+	}
+	a.applyPixivSeries(rows, 1)
+	if got := rows[0].SeriesTags["Blue Archive"]; got != "ブルーアーカイブ" {
+		t.Errorf("SeriesTags = %v", rows[0].SeriesTags)
+	}
+	if rows[1].SeriesTags != nil {
+		t.Errorf("author without pixiv tags got SeriesTags %v", rows[1].SeriesTags)
 	}
 }

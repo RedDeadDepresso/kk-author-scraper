@@ -72,17 +72,22 @@ func (r AuthorRow) linkCount() int {
 
 // AuthorRow is one entry of authors.json. Missing values are "" / false / [].
 type AuthorRow struct {
-	Name           string      `json:"name"`
-	Telegram       TagList     `json:"telegram"` // channel hashtags, each including the "#"; [] when none
-	Alias          []string    `json:"alias"`
-	Series         []string    `json:"series"`
-	IsRecommended  bool        `json:"isRecommended"`
-	InSceneArchive bool        `json:"inSceneArchive"` // on the Scene Archive page or in names.json
-	MakesScenes    bool        `json:"makesScenes"`
-	Favorited      int         `json:"favorited"`
-	Icon           string      `json:"icon"`
-	Banner         string      `json:"banner"`
-	Links          AuthorLinks `json:"links"`
+	Name     string   `json:"name"`
+	Telegram TagList  `json:"telegram"` // channel hashtags, each including the "#"; [] when none
+	Alias    []string `json:"alias"`
+	Series   []string `json:"series"`
+	// SeriesTags maps a series (as named in Series) to the pixiv tag the author's works
+	// carry for it, which can differ from the series name (e.g. "ブルアカ" for "Blue Archive").
+	// The site opens <pixiv url>/illustrations/<tag>. Only series found in the pixiv tags
+	// are listed; omitted when there are none.
+	SeriesTags     map[string]string `json:"seriesTags,omitempty"`
+	IsRecommended  bool              `json:"isRecommended"`
+	InSceneArchive bool              `json:"inSceneArchive"` // on the Scene Archive page or in names.json
+	MakesScenes    bool              `json:"makesScenes"`
+	Favorited      int               `json:"favorited"`
+	Icon           string            `json:"icon"`
+	Banner         string            `json:"banner"`
+	Links          AuthorLinks       `json:"links"`
 }
 
 // ---------------------------------------------------------------------------

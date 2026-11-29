@@ -421,6 +421,7 @@ type seriesHit struct {
 	Idx   int
 	Name  string
 	Count int
+	Tag   string // the pixiv tag with the most works among those naming the series
 }
 
 // match returns the series the tags belong to, most works first. A tag counts once per
@@ -431,6 +432,7 @@ func (ix *agvIndex) match(tags []PixivTag, minCount int) []seriesHit {
 		return nil
 	}
 	counts := map[int]int{}
+	bestTag := map[int]PixivTag{}
 	for _, t := range tags {
 		if t.Count < minCount {
 			continue
@@ -443,11 +445,14 @@ func (ix *agvIndex) match(tags []PixivTag, minCount int) []seriesHit {
 		}
 		for idx := range hit {
 			counts[idx] += t.Count
+			if b, ok := bestTag[idx]; !ok || t.Count > b.Count {
+				bestTag[idx] = t
+			}
 		}
 	}
 	out := make([]seriesHit, 0, len(counts))
 	for idx, n := range counts {
-		out = append(out, seriesHit{Idx: idx, Name: ix.names[idx], Count: n})
+		out = append(out, seriesHit{Idx: idx, Name: ix.names[idx], Count: n, Tag: bestTag[idx].Tag})
 	}
 	sort.Slice(out, func(i, j int) bool {
 		if out[i].Count != out[j].Count {
@@ -559,8 +564,19 @@ func (a *App) applyPixivSeries(rows []AuthorRow, minCount int) int {
 		before := len(rows[i].Series)
 		rows[i].Series = a.agv.canonical(rows[i].Series)
 		id := pixivIDOfRow(&rows[i])
+		rows[i].SeriesTags = nil // derived again from the tags below
 		if e, ok := a.tagCache[id]; id != "" && ok && len(e.Tags) > 0 {
-			rows[i].Series = a.agv.mergeSeries(rows[i].Series, a.agv.match(e.Tags, minCount))
+			hits := a.agv.match(e.Tags, minCount)
+			rows[i].Series = a.agv.mergeSeries(rows[i].Series, hits)
+			for _, h := range hits {
+				if h.Tag == "" {
+					continue
+				}
+				if rows[i].SeriesTags == nil {
+					rows[i].SeriesTags = map[string]string{}
+				}
+				rows[i].SeriesTags[h.Name] = h.Tag
+			}
 			if len(rows[i].Series) > before {
 				changed++
 			}
