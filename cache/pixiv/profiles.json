@@ -4721,6 +4721,22 @@
     "profile": true,
     "comment": "よろしくお願いします。"
   },
+  "23472802": {
+    "available": true,
+    "name": "KG",
+    "image": "https://i.pximg.net/user-profile/img/2023/06/01/13/01/57/24491441_0779a97440b2b2d949e747f30e89aaa5_170.jpg",
+    "with_session": true,
+    "checked_at": "2026-11-29T08:30:43Z",
+    "profile": true,
+    "comment": "Game Dev,\nCreator of Kinetic Game Engine,\nゲーム開発者,\nKinetic Game Engineの開発者",
+    "webpage": "http://twitter.com/kgkurohitosagi",
+    "links": [
+      {
+        "url": "http://twitter.com/kgkurohitosagi",
+        "source": "webpage"
+      }
+    ]
+  },
   "23639503": {
     "available": true,
     "name": "SkyArcadia",
