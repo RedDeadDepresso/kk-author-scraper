@@ -1,6 +1,6 @@
 {
   "newest_post": "124058892",
-  "updated_at": "2026-11-29T16:11:49Z",
+  "updated_at": "2026-11-29T18:39:23Z",
   "posts": {
     "100103318": {
       "pixiv_id": "100103318",
@@ -86866,7 +86866,7 @@
     "Haku": {
       "name": "Haku",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Haku",
-      "card_count": 8,
+      "card_count": 10,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-haku"
       ],
@@ -89247,7 +89247,7 @@
     "JMC": {
       "name": "JMC",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=JMC",
-      "card_count": 287,
+      "card_count": 288,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-jmc"
       ],
@@ -91087,7 +91087,7 @@
     "KaosKatsu": {
       "name": "KaosKatsu",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=KaosKatsu",
-      "card_count": 3648,
+      "card_count": 3651,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-kaoskatsu"
       ],
@@ -108393,7 +108393,7 @@
     "Snowy": {
       "name": "Snowy",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Snowy",
-      "card_count": 2,
+      "card_count": 3,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -122828,7 +122828,7 @@
     "pis": {
       "name": "pis",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=pis",
-      "card_count": 573,
+      "card_count": 574,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-pis"
       ],
@@ -123405,6 +123405,13 @@
       "name": "riesbyfe",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=riesbyfe",
       "card_count": 2,
+      "koikatsu_author_urls": null,
+      "pixiv_user_urls": null
+    },
+    "riyue": {
+      "name": "riyue",
+      "url": "https://db.bepis.moe/koikatsu?cardAuthor=riyue",
+      "card_count": 1,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -128790,7 +128797,7 @@
     "爸爸": {
       "name": "爸爸",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=%E7%88%B8%E7%88%B8",
-      "card_count": 58,
+      "card_count": 59,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
