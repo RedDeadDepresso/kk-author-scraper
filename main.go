@@ -272,6 +272,12 @@ type App struct {
 	fileMemo      map[string]fileResult
 	pawIdx        *creatorIndex // pawchive creators, set by runPawchive
 	telegram      *telegramTags // channel hashtags, nil when not loaded
+
+	// pixiv tags -> series (pixivtags.go)
+	agv         *agvIndex // AGV series index, nil when not loaded
+	tagCache    map[string]PixivTagsEntry
+	tagPath     string
+	tagMinCount int // ignore tags used on fewer works than this
 }
 
 // get performs a GET with retries. Network errors and 5xx get short exponential
@@ -350,6 +356,7 @@ func (a *App) saveAll() error {
 		saveJSON(a.pixivPath, a.pixivCache),
 		saveJSON(a.profilePath, a.profileCache),
 		a.saveKknow(),
+		a.saveTags(),
 	)
 }
 
@@ -791,6 +798,14 @@ func run() (err error) {
 	tgOut := flag.String("telegram-out", "", "where the pixiv users and posts found in those chats are saved (default <data>/telegram_pixiv.json)")
 	tgLinksOut := flag.String("telegram-links", "", "where the file-host links (mega, gofile, catbox, mediafire, pixeldrain, dropbox, google drive) found in those chats are saved (default <data>/telegram_links.json)")
 	tgSession := flag.String("telegram-session", "", "directory of the Telegram login session (default $TELEGRAM_SESSION_DIR or telegram_session; a tdl data dir such as ~/.tdl/data reuses a tdl login)")
+	pixivTags := flag.Bool("pixiv-tags", true, "read the tags of every pixiv account and add the AGV series they match to the series of its author")
+	pixivTagsMax := flag.Int("pixiv-tags-max", 0, "read the tags of at most this many accounts per run (0 = no limit)")
+	pixivTagsAge := flag.Duration("pixiv-tags-max-age", 30*24*time.Hour, "read the tags of an account again when they were read longer ago than this (0 = never)")
+	pixivTagsMin := flag.Int("pixiv-tags-min-works", 1, "a tag only counts as a series when it is used on at least this many works")
+	agvURL := flag.String("agv-series-url", agvSeriesURL, "agv_series.json: series names in several languages, matched to the pixiv tags")
+	tagIgnore := flag.String("series-tag-ignore", "", "JSON list of pixiv tags that are never a series (default <config>/series_tag_ignore.json)")
+	seriesFile := flag.String("series-file", "", "series.json for the site (names and aliases of the series the authors use; default <data>/series.json, written when the AGV series are loaded)")
+	agvFile := flag.String("agv-series-file", "", "use this local agv_series.json instead of downloading")
 	noTelegram := flag.Bool("no-telegram", false, "skip the Telegram chat export")
 	tgOnly := flag.Bool("telegram-only", false, "only run the Telegram chat export, then exit")
 	flag.Parse()
@@ -850,6 +865,8 @@ func run() (err error) {
 		authorPath:    filepath.Join(*cacheDir, "authors.json"),
 		pixivPath:     filepath.Join(*cacheDir, "pixiv", "posts.json"),
 		profilePath:   filepath.Join(*cacheDir, "pixiv", "profiles.json"),
+		tagPath:       filepath.Join(*cacheDir, "pixiv", "tags.json"),
+		tagCache:      map[string]PixivTagsEntry{},
 		kknowPath:     filepath.Join(*cacheDir, "pixiv", "kknow.json"),
 		kknow:         &KknowCache{},
 		tgPixiv:       &tgExport{},
@@ -862,6 +879,7 @@ func run() (err error) {
 		loadJSON(a.authorPath, &a.authorCache),
 		loadJSON(a.pixivPath, &a.pixivCache),
 		loadJSON(a.profilePath, &a.profileCache),
+		loadJSON(a.tagPath, &a.tagCache),
 		loadJSON(a.kknowPath, a.kknow),
 		loadJSON(*tgOut, a.tgPixiv),
 	); err != nil {
@@ -914,6 +932,10 @@ func run() (err error) {
 	if a.pixivCache == nil {
 		a.pixivCache = map[string]PixivEntry{}
 	}
+	if a.tagCache == nil {
+		a.tagCache = map[string]PixivTagsEntry{}
+	}
+	a.tagMinCount = max(1, *pixivTagsMin)
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
@@ -1027,6 +1049,25 @@ pages:
 			return err
 		}
 	}
+	// Series from pixiv tags: only useful for the authors file written below. A failure only
+	// warns; the series the koikatsucards posts gave are kept either way.
+	if *pixivTags && !*noAuthorsWrite && ctx.Err() == nil {
+		if agv, err := a.loadAGVSeries(ctx, *agvURL, *agvFile, *cacheDir, *sourceMaxAge); err != nil {
+			log.Printf("warning: agv series unavailable (%v): no series from pixiv tags", err)
+		} else {
+			a.agv = agv
+			if *tagIgnore == "" {
+				*tagIgnore = filepath.Join(*configDir, "series_tag_ignore.json")
+			}
+			if ig, err := loadSeriesTagIgnore(*tagIgnore); err != nil {
+				log.Printf("warning: %v (no tags ignored)", err)
+			} else {
+				agv.ignore = ig
+			}
+			log.Printf("agv series: %d series, %d names", len(agv.names), len(agv.alias))
+			a.runPixivTags(ctx, *pixivTagsAge, *pixivTagsMax)
+		}
+	}
 	if !*noAuthorsWrite && ctx.Err() == nil {
 		src := a.loadAuthorSources(ctx, sourceOpts{
 			NamesURL: *namesSrc, NamesFile: *namesFile,
@@ -1036,6 +1077,16 @@ pages:
 		rows := a.buildAuthorRows(ctx, src, *pixivIcons)
 		if err := saveJSONIndent(*authorsFile, rows); err != nil {
 			return err
+		}
+		if a.agv != nil {
+			if *seriesFile == "" {
+				*seriesFile = filepath.Join(*dataDir, "series.json")
+			}
+			infos := a.agv.seriesInfo(rows)
+			if err := saveJSONIndent(*seriesFile, infos); err != nil {
+				return err
+			}
+			log.Printf("series file: %d series -> %s", len(infos), *seriesFile)
 		}
 		dl, rec, ms := 0, 0, 0
 		for _, r := range rows {

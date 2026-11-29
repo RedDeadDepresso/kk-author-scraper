@@ -54,6 +54,15 @@ jobs:
           jq -e -c 'if type == "array" and length > 0 then map({name, alias}) else error("authors.json is empty") end' data/authors.json > _site/indices/author.json
           echo "Generated $(jq 'length' _site/indices/author.json) slim authors"
 
+      - name: Build indices/series.json (series names in other languages and aliases)
+        run: |
+          if [ -f data/series.json ]; then
+            jq -e -c 'if type == "array" then . else error("series.json is not a list") end' data/series.json > _site/indices/series.json
+          else
+            echo '[]' > _site/indices/series.json
+          fi
+          echo "Generated $(jq 'length' _site/indices/series.json) series"
+
       # Built from the saved data/mapping.json, no network needed.
       - name: Build indices/lookup.json
         run: go run . -lookup-only -lookup _site/indices/lookup.json
