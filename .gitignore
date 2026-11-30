@@ -39,5 +39,9 @@ _site/
 # re-downloaded on every run (the pawchive creators list is ~16 MB and changes daily)
 cache/pawchive_creators.json
 
+# re-downloaded on every run (agv.json is ~19 MB)
+cache/agv.json
+cache/gacha.json
+
 # Telegram login session (secret)
 telegram_session/

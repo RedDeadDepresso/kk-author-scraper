@@ -7,7 +7,6 @@ import (
 	"log"
 	"net/http"
 	"os"
-	"path/filepath"
 	"regexp"
 	"sort"
 	"strconv"
@@ -18,12 +17,11 @@ import (
 
 // This file adds series found in the tags of a pixiv account to the "series" field of
 // authors.json. The tags come from pixiv's /ajax/user/<id>/illusts/tags endpoint and are
-// matched against the AGV series index (agvSeriesURL), which knows every series under its
-// English, Japanese and Chinese names. A tag such as "ブルーアーカイブ" or "Blue Archive"
-// then becomes the series "Blue Archive". Series that the koikatsucards posts of an author
-// already gave are kept, and the new ones are added after them.
-
-const agvSeriesURL = "https://reddeaddepresso.github.io/agv-scraper/indices/agv_series.json"
+// matched against the series of the AGV and gacha indices (see characters.go, which loads
+// and merges them), which know every series under its English, Japanese and Chinese names.
+// A tag such as "ブルーアーカイブ" or "Blue Archive" then becomes the series "Blue Archive".
+// Series that the koikatsucards posts of an author already gave are kept, and the new ones
+// are added after them. Characters are matched the same way in characters.go.
 
 // ---------------------------------------------------------------------------
 // AGV series index
@@ -42,18 +40,29 @@ type agvIndex struct {
 	langNames [][]string     // the name of each series in each language, as langs; "" when it has none
 	byName    map[string]int // display name -> series (the lowest index when several share it)
 	byIdx     [][]string     // normalized names and aliases of each series
+	rows      [][]string     // the names of each series as the file gives them, in the order of langs
+
+	// Characters of the AGV and gacha indices (characters.go). Their series are indexes into
+	// names.
+	chars      []charInfo
+	charNames  map[string][]int // normalized name or alias -> characters
+	charIgnore map[string]bool  // normalized tags that never count as a character
 }
 
 // subtitleRe splits a name written as "Title -Subtitle-" (as in "ブルーアーカイブ -Blue Archive-"),
 // where each part alone is also a name people tag with.
 var subtitleRe = regexp.MustCompile(`^(.+?)\s+[-–—]\s*(.+?)\s*[-–—]$`)
 
-// agvFile is agv_series.json: series[i] is the names of series i in the order of langs,
-// aliases maps a normalized name to the index of its series.
+// agvFile is agv.json: series[i] is the names of series i in the order of langs, aliases maps
+// a normalized name to the index of its series. chars[i] is [names in the order of langs,
+// series, score, ...] and names maps a normalized name to the characters that have it (both
+// are only read for the characters, see characters.go).
 type agvFile struct {
-	Langs   []string       `json:"langs"`
-	Series  [][]string     `json:"series"`
-	Aliases map[string]int `json:"aliases"`
+	Langs   []string         `json:"langs"`
+	Series  [][]string       `json:"series"`
+	Aliases map[string]int   `json:"aliases"`
+	Chars   []agvChar        `json:"chars"`
+	Names   map[string][]int `json:"names"`
 }
 
 // usableAlias drops keys that would match far too much: a normalized name of one or two
@@ -84,39 +93,9 @@ func parseAGVSeries(b []byte) (*agvIndex, error) {
 	if len(f.Series) == 0 || len(f.Aliases) == 0 {
 		return nil, fmt.Errorf("agv series file has no series or no aliases")
 	}
-	ix := &agvIndex{
-		names:     make([]string, len(f.Series)),
-		alias:     map[string]int{},
-		langNames: make([][]string, len(f.Series)),
-		byName:    map[string]int{},
-		langs:     f.Langs,
-	}
-	if len(ix.langs) == 0 {
-		ix.langs = []string{"en_us", "ja_jp", "zh_cn", "zh_tw"}
-	}
-	for i, names := range f.Series {
-		row := make([]string, len(ix.langs))
-		for j := range row {
-			if j < len(names) {
-				row[j] = strings.TrimSpace(names[j])
-			}
-		}
-		ix.langNames[i] = row
-		for _, n := range names { // the first non-empty name is the display name (en_us)
-			if n = strings.TrimSpace(n); n != "" {
-				ix.names[i] = n
-				break
-			}
-		}
-	}
-	put := func(raw string, idx int) {
-		k := normName(raw)
-		if !usableAlias(k) || idx < 0 || idx >= len(ix.names) || ix.names[idx] == "" {
-			return
-		}
-		if old, ok := ix.alias[k]; !ok || idx < old { // a shared name goes to the lower index
-			ix.alias[k] = idx
-		}
+	ix := newAGVIndex(f.Langs)
+	for _, names := range f.Series {
+		ix.addSeries(names)
 	}
 	keys := make([]string, 0, len(f.Aliases))
 	for k := range f.Aliases {
@@ -124,36 +103,98 @@ func parseAGVSeries(b []byte) (*agvIndex, error) {
 	}
 	sort.Strings(keys)
 	for _, k := range keys {
-		put(k, f.Aliases[k])
+		ix.put(k, f.Aliases[k])
 	}
-	for i, names := range f.Series { // the names of the series themselves, in case aliases lacks one
-		for _, n := range names {
+	ix.indexSeries(0)
+	ix.rebuildByIdx()
+	ix.loadAGVChars(&f)
+	return ix, nil
+}
+
+// newAGVIndex returns an index without series; langs defaults to the languages of AGV.
+func newAGVIndex(langs []string) *agvIndex {
+	if len(langs) == 0 {
+		langs = []string{"en_us", "ja_jp", "zh_cn", "zh_tw"}
+	}
+	return &agvIndex{
+		alias:     map[string]int{},
+		byName:    map[string]int{},
+		langs:     langs,
+		charNames: map[string][]int{},
+	}
+}
+
+// addSeries appends a series and returns its index. Its display name is the first name that
+// is not empty (English when it has one).
+func (ix *agvIndex) addSeries(names []string) int {
+	row := make([]string, len(ix.langs))
+	for j := range row {
+		if j < len(names) {
+			row[j] = strings.TrimSpace(names[j])
+		}
+	}
+	display := ""
+	for _, n := range names {
+		if n = strings.TrimSpace(n); n != "" {
+			display = n
+			break
+		}
+	}
+	ix.rows = append(ix.rows, names)
+	ix.langNames = append(ix.langNames, row)
+	ix.names = append(ix.names, display)
+	return len(ix.names) - 1
+}
+
+// put makes raw a name of series idx. A name that is too short to match, or that belongs
+// to a series already, is skipped: a shared name goes to the lower index.
+func (ix *agvIndex) put(raw string, idx int) {
+	k := normName(raw)
+	if !usableAlias(k) || idx < 0 || idx >= len(ix.names) || ix.names[idx] == "" {
+		return
+	}
+	if old, ok := ix.alias[k]; !ok || idx < old {
+		ix.alias[k] = idx
+	}
+}
+
+// indexSeries registers the names of the series from index `from` on: the names themselves
+// (in case the aliases lack one), their display name, and the parts of "Title -Subtitle-"
+// names, each of which is a name of its own unless a name already has it.
+func (ix *agvIndex) indexSeries(from int) {
+	for i := from; i < len(ix.rows); i++ {
+		for _, n := range ix.rows[i] {
 			if k := normName(n); usableAlias(k) {
 				if _, ok := ix.alias[k]; !ok {
-					put(n, i)
+					ix.put(n, i)
 				}
 			}
 		}
 	}
-	for i, n := range ix.names {
-		if _, ok := ix.byName[n]; !ok && n != "" {
-			ix.byName[n] = i
+	for i := from; i < len(ix.names); i++ {
+		if n := ix.names[i]; n != "" {
+			if _, ok := ix.byName[n]; !ok {
+				ix.byName[n] = i
+			}
 		}
 	}
-	// "Title -Subtitle-" names: each part is a name of its own, unless a name already has it.
-	for i, names := range f.Series {
-		for _, n := range names {
+	for i := from; i < len(ix.rows); i++ {
+		for _, n := range ix.rows[i] {
 			if m := subtitleRe.FindStringSubmatch(strings.TrimSpace(n)); m != nil {
 				for _, part := range m[1:] {
 					if k := normName(part); usableAlias(k) {
 						if _, ok := ix.alias[k]; !ok {
-							put(part, i)
+							ix.put(part, i)
 						}
 					}
 				}
 			}
 		}
 	}
+}
+
+// rebuildByIdx lists the normalized names of every series again (after names were added).
+func (ix *agvIndex) rebuildByIdx() {
 	ix.byIdx = make([][]string, len(ix.names))
 	for k, idx := range ix.alias {
 		ix.byIdx[idx] = append(ix.byIdx[idx], k)
@@ -161,7 +202,6 @@ func parseAGVSeries(b []byte) (*agvIndex, error) {
 	for i := range ix.byIdx {
 		sort.Strings(ix.byIdx[i])
 	}
-	return ix, nil
 }
 
 // loadSeriesTagIgnore reads the hand-edited list of tags that are never a series (a JSON
@@ -202,23 +242,6 @@ func (ix *agvIndex) tagSeries(tag string) (int, bool) {
 		return 0, false
 	}
 	return ix.lookup(tag)
-}
-
-// loadAGVSeries reads the AGV series index from file (when given) or from url, cached on
-// disk like the other downloads.
-func (a *App) loadAGVSeries(ctx context.Context, url, file, cacheDir string, maxAge time.Duration) (*agvIndex, error) {
-	var b []byte
-	var err error
-	if file != "" {
-		b, err = os.ReadFile(file)
-	} else {
-		validate := func(b []byte) error { _, err := parseAGVSeries(b); return err }
-		b, err = a.fetchCached(ctx, "agv_series.json", url, filepath.Join(cacheDir, "agv_series.json"), maxAge, validate)
-	}
-	if err != nil {
-		return nil, err
-	}
-	return parseAGVSeries(b)
 }
 
 // ---------------------------------------------------------------------------

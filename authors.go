@@ -80,7 +80,12 @@ type AuthorRow struct {
 	// carry for it, which can differ from the series name (e.g. "ブルアカ" for "Blue Archive").
 	// The site opens <pixiv url>/illustrations/<tag>. Only series found in the pixiv tags
 	// are listed; omitted when there are none.
-	SeriesTags     map[string]string `json:"seriesTags,omitempty"`
+	SeriesTags map[string]string `json:"seriesTags,omitempty"`
+	// Characters are the characters found in the author's pixiv tags (characters.go), named
+	// as in characters.json; CharacterTags maps each to the pixiv tag the works carry for it.
+	// Both are omitted when there are none.
+	Characters    []string          `json:"characters,omitempty"`
+	CharacterTags map[string]string `json:"characterTags,omitempty"`
 	IsRecommended  bool              `json:"isRecommended"`
 	InSceneArchive bool              `json:"inSceneArchive"` // on the Scene Archive page or in names.json
 	MakesScenes    bool              `json:"makesScenes"`
@@ -896,6 +901,9 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 
 	if n := a.applyPixivSeries(rows, max(1, a.tagMinCount)); a.agv != nil {
 		log.Printf("pixiv tags: %d authors got series from their pixiv tags", n)
+	}
+	if n := a.applyPixivCharacters(rows, max(1, a.charMinCount), a.charMax); a.agv != nil && a.charsOn {
+		log.Printf("pixiv tags: %d authors got characters from their pixiv tags", n)
 	}
 
 	sort.SliceStable(rows, func(i, j int) bool {

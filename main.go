@@ -278,6 +278,12 @@ type App struct {
 	tagCache    map[string]PixivTagsEntry
 	tagPath     string
 	tagMinCount int // ignore tags used on fewer works than this
+
+	// pixiv tags -> characters (characters.go)
+	charsOn      bool           // match characters at all
+	charMinCount int            // a tag only counts as a character when used on this many works
+	charMax      int            // the most characters one author gets, 0 for no limit
+	charKeys     map[string]int // name in authors.json -> character, set by applyPixivCharacters
 }
 
 // get performs a GET with retries. Network errors and 5xx get short exponential
@@ -802,10 +808,17 @@ func run() (err error) {
 	pixivTagsMax := flag.Int("pixiv-tags-max", 0, "read the tags of at most this many accounts per run (0 = no limit)")
 	pixivTagsAge := flag.Duration("pixiv-tags-max-age", 30*24*time.Hour, "read the tags of an account again when they were read longer ago than this (0 = never)")
 	pixivTagsMin := flag.Int("pixiv-tags-min-works", 1, "a tag only counts as a series when it is used on at least this many works")
-	agvURL := flag.String("agv-series-url", agvSeriesURL, "agv_series.json: series names in several languages, matched to the pixiv tags")
+	agvURL := flag.String("agv-url", agvIndexURL, "agv.json: series and characters in several languages, matched to the pixiv tags")
+	gachaURL := flag.String("gacha-url", gachaIndexURL, "gacha.json: series and characters of gacha games, merged into the AGV index")
+	pixivChars := flag.Bool("pixiv-characters", true, "add the characters the pixiv tags of every account name to the characters of its author (needs -pixiv-tags)")
+	pixivCharsMin := flag.Int("pixiv-characters-min-works", 3, "a tag only counts as a character when it is used on at least this many works")
+	pixivCharsMax := flag.Int("pixiv-characters-max", 50, "the most characters one author gets, the ones with the most works first (0: no limit)")
+	charIgnore := flag.String("character-tag-ignore", "", "JSON list of pixiv tags that are never a character (default <config>/character_tag_ignore.json)")
+	charsFile := flag.String("characters-file", "", "characters.json for the site (names and aliases of the characters the authors use; default <data>/characters.json)")
 	tagIgnore := flag.String("series-tag-ignore", "", "JSON list of pixiv tags that are never a series (default <config>/series_tag_ignore.json)")
 	seriesFile := flag.String("series-file", "", "series.json for the site (names and aliases of the series the authors use; default <data>/series.json, written when the AGV series are loaded)")
-	agvFile := flag.String("agv-series-file", "", "use this local agv_series.json instead of downloading")
+	agvFile := flag.String("agv-file", "", "use this local agv.json instead of downloading")
+	gachaFile := flag.String("gacha-file", "", "use this local gacha.json instead of downloading")
 	noTelegram := flag.Bool("no-telegram", false, "skip the Telegram chat export")
 	tgOnly := flag.Bool("telegram-only", false, "only run the Telegram chat export, then exit")
 	flag.Parse()
@@ -936,6 +949,9 @@ func run() (err error) {
 		a.tagCache = map[string]PixivTagsEntry{}
 	}
 	a.tagMinCount = max(1, *pixivTagsMin)
+	a.charsOn = *pixivChars
+	a.charMinCount = max(1, *pixivCharsMin)
+	a.charMax = max(0, *pixivCharsMax)
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
@@ -1052,8 +1068,9 @@ pages:
 	// Series from pixiv tags: only useful for the authors file written below. A failure only
 	// warns; the series the koikatsucards posts gave are kept either way.
 	if *pixivTags && !*noAuthorsWrite && ctx.Err() == nil {
-		if agv, err := a.loadAGVSeries(ctx, *agvURL, *agvFile, *cacheDir, *sourceMaxAge); err != nil {
-			log.Printf("warning: agv series unavailable (%v): no series from pixiv tags", err)
+		src := agvSources{AGVURL: *agvURL, AGVFile: *agvFile, GachaURL: *gachaURL, GachaFile: *gachaFile}
+		if agv, err := a.loadAGV(ctx, src, *cacheDir, *sourceMaxAge); err != nil {
+			log.Printf("warning: agv index unavailable (%v): no series or characters from pixiv tags", err)
 		} else {
 			a.agv = agv
 			if *tagIgnore == "" {
@@ -1064,7 +1081,15 @@ pages:
 			} else {
 				agv.ignore = ig
 			}
-			log.Printf("agv series: %d series, %d names", len(agv.names), len(agv.alias))
+			if *charIgnore == "" {
+				*charIgnore = filepath.Join(*configDir, "character_tag_ignore.json")
+			}
+			if ig, err := loadSeriesTagIgnore(*charIgnore); err != nil {
+				log.Printf("warning: %v (no character tags ignored)", err)
+			} else {
+				agv.charIgnore = ig
+			}
+			log.Printf("agv: %d series, %d names, %d characters", len(agv.names), len(agv.alias), len(agv.chars))
 			a.runPixivTags(ctx, *pixivTagsAge, *pixivTagsMax)
 		}
 	}
@@ -1087,6 +1112,16 @@ pages:
 				return err
 			}
 			log.Printf("series file: %d series -> %s", len(infos), *seriesFile)
+			if a.charsOn {
+				if *charsFile == "" {
+					*charsFile = filepath.Join(*dataDir, "characters.json")
+				}
+				cinfos := a.agv.characterInfo(rows, a.charKeys)
+				if err := saveJSONIndent(*charsFile, cinfos); err != nil {
+					return err
+				}
+				log.Printf("characters file: %d characters -> %s", len(cinfos), *charsFile)
+			}
 		}
 		dl, rec, ms := 0, 0, 0
 		for _, r := range rows {

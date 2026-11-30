@@ -63,6 +63,15 @@ jobs:
           fi
           echo "Generated $(jq 'length' _site/indices/series.json) series"
 
+      - name: Build indices/characters.json (character names in other languages and aliases)
+        run: |
+          if [ -f data/characters.json ]; then
+            jq -e -c 'if type == "array" then . else error("characters.json is not a list") end' data/characters.json > _site/indices/characters.json
+          else
+            echo '[]' > _site/indices/characters.json
+          fi
+          echo "Generated $(jq 'length' _site/indices/characters.json) characters"
+
       # Built from the saved data/mapping.json, no network needed.
       - name: Build indices/lookup.json
         run: go run . -lookup-only -lookup _site/indices/lookup.json
