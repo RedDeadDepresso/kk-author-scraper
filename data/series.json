@@ -590,7 +590,8 @@
       "zh_tw": "碧藍航線 THE ANIMATION"
     },
     "aliases": [
-      "舰b"
+      "舰b",
+      "벽람항로"
     ]
   },
   {
@@ -1361,9 +1362,7 @@
       "zh_cn": "碧蓝航线",
       "zh_tw": "碧藍航線"
     },
-    "aliases": [
-      "벽람항로"
-    ]
+    "aliases": []
   },
   {
     "name": "Azur Promilia",
@@ -4835,6 +4834,20 @@
     ]
   },
   {
+    "name": "Fate/Grand Order -First Order-",
+    "names": {
+      "en_us": "Fate/Grand Order -First Order-",
+      "ja_jp": "Fate/Grand Order -First Order-",
+      "zh_cn": "Fate/Grand Order -First Order-",
+      "zh_tw": "Fate/Grand Order -First Order-"
+    },
+    "aliases": [
+      "fategrandorder",
+      "firstorder",
+      "命运冠位指定序章"
+    ]
+  },
+  {
     "name": "Fate/Grand Order -MOONLIGHT/LOSTROOM-",
     "names": {
       "en_us": "Fate/Grand Order -MOONLIGHT/LOSTROOM-",
@@ -5535,6 +5548,19 @@
     "aliases": []
   },
   {
+    "name": "GRANBLUE FANTASY The Animation",
+    "names": {
+      "en_us": "GRANBLUE FANTASY The Animation",
+      "ja_jp": "GRANBLUE FANTASY The Animation",
+      "zh_cn": "碧蓝幻想",
+      "zh_tw": "碧藍幻想"
+    },
+    "aliases": [
+      "granbluefantasy",
+      "グランブルーファンタジー"
+    ]
+  },
+  {
     "name": "GRANBLUE FANTASY: Relink",
     "names": {
       "en_us": "GRANBLUE FANTASY: Relink",
@@ -5817,7 +5843,10 @@
       "zh_cn": "原神",
       "zh_tw": "原神"
     },
-    "aliases": []
+    "aliases": [
+      "genshin",
+      "원신"
+    ]
   },
   {
     "name": "Ghost in the Shell",
@@ -6671,20 +6700,6 @@
     "aliases": [
       "hal",
       "京都爱情故事"
-    ]
-  },
-  {
-    "name": "Hatsune Miku: Colorful Stage!",
-    "names": {
-      "en_us": "Hatsune Miku: Colorful Stage!",
-      "ja_jp": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
-      "zh_cn": "世界计划 缤纷舞台！ feat. 初音未来",
-      "zh_tw": "世界計畫 繽紛舞台！ feat. 初音未來"
-    },
-    "aliases": [
-      "colorfulstage",
-      "projectsekai",
-      "프로젝트세카이컬러풀스테이지feat하츠네미쿠"
     ]
   },
   {
@@ -17702,8 +17717,10 @@
       "zh_tw": "賽馬娘 Pretty Derby"
     },
     "aliases": [
+      "umamusume",
       "赛马娘",
-      "马娘prettyderby"
+      "马娘prettyderby",
+      "우마무스메프리티더비"
     ]
   },
   {
