@@ -43,5 +43,7 @@ cache/pawchive_creators.json
 cache/agv.json
 cache/gacha.json
 
+cache/names.json
+
 # Telegram login session (secret)
 telegram_session/
