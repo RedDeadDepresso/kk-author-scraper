@@ -9289,6 +9289,21 @@
     "profile": true,
     "comment": "Sharing editted Koikatsu cards from other creators!\n\nDiscord: mochi_w"
   },
+  "6221494": {
+    "available": true,
+    "name": "dvgvss",
+    "image": "https://i.pximg.net/user-profile/img/2021/06/04/12/55/07/20815951_b7943abcf87827f0d0e365c93322bc20_170.png",
+    "with_session": true,
+    "checked_at": "2026-11-30T09:40:29Z",
+    "profile": true,
+    "comment": "Google Translate [✓]\r\n\r\nI speak English.\r\n\r\nI use a translator for other languages so please excuse my broken grammar.\r\n\r\nFeel free to use my stuff, just don't use it for profit.\r\n\r\nI will share stuff at my own pace.",
+    "links": [
+      {
+        "url": "https://twitter.com/dvgvss",
+        "source": "social:twitter"
+      }
+    ]
+  },
   "624667": {
     "available": true,
     "name": "dabada",
@@ -13768,6 +13783,26 @@
       {
         "url": "https://twitter.com/dorimeeeeeeeee",
         "source": "social:twitter"
+      }
+    ]
+  },
+  "99435": {
+    "available": true,
+    "name": "某久保甲凡(99435)",
+    "image": "https://i.pximg.net/user-profile/img/2009/01/30/20/53/47/517302_6387ea3abd11c55aa74d57f64d3c19f3_170.jpg",
+    "with_session": true,
+    "checked_at": "2026-11-30T09:40:30Z",
+    "profile": true,
+    "comment": "どうも某久保甲凡(99435)に「改名」しました　笑\n　\n(99435)はピクシブの「ユーザ番号」です　ピクシブのホームページ番号でもある\nもし　オレのニセ者が現れたらユーザ番号で判別してください\nオレの名前は奪えても「ユーザ番号」だけは　奪えないんだからねっ！\n\nコイカツでアニメキャラを作ってます\n老眼と色を塗るのが面倒くさいので漫画もコイカツで作ってます　\nＡＩ画像　ＡＩ動画も始めてみました",
+    "webpage": "https://umiko-rojiura.jimdofree.com/",
+    "links": [
+      {
+        "url": "https://umiko-rojiura.jimdofree.com/",
+        "source": "webpage"
+      },
+      {
+        "url": "https://pawoo.net/oauth_authentications/99435?provider=pixiv",
+        "source": "social:pawoo"
       }
     ]
   },

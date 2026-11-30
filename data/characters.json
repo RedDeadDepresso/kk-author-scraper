@@ -389,6 +389,22 @@
     ]
   },
   {
+    "name": "Akagi, Yuina",
+    "names": {
+      "en_us": "Akagi, Yuina",
+      "ja_jp": "赤城ユイナ",
+      "zh_cn": "赤城结奈",
+      "zh_tw": "赤城結奈"
+    },
+    "series": "MAEBASHI WITCHES",
+    "aliases": [
+      "yuinaakagi",
+      "あかぎユイナ",
+      "ユイナあかぎ",
+      "ユイナ赤城"
+    ]
+  },
+  {
     "name": "Akame",
     "names": {
       "en_us": "Akame",
@@ -707,6 +723,22 @@
     ]
   },
   {
+    "name": "Alicia Ehnleit",
+    "names": {
+      "en_us": "Alicia Ehnleit",
+      "ja_jp": "アリシア・エンライト",
+      "zh_cn": "恩莱特, 艾莉希雅",
+      "zh_tw": "恩萊特, 艾莉希雅"
+    },
+    "series": "Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord S1",
+    "aliases": [
+      "ehnleitalicia",
+      "エンライトアリシア",
+      "艾莉希雅恩莱特",
+      "艾莉希雅恩萊特"
+    ]
+  },
+  {
     "name": "Alisa",
     "names": {
       "en_us": "Alisa",
@@ -873,6 +905,22 @@
     ]
   },
   {
+    "name": "Amagami, Asahi",
+    "names": {
+      "en_us": "Amagami, Asahi",
+      "ja_jp": "甘神朝姫",
+      "zh_cn": "甘神朝姬",
+      "zh_tw": "甘神朝姬"
+    },
+    "series": "Tying the Knot with an Amagami Sister",
+    "aliases": [
+      "asahiamagami",
+      "あさひあまがみ",
+      "あまがみあさひ",
+      "朝姫甘神"
+    ]
+  },
+  {
     "name": "Amagami, Yae",
     "names": {
       "en_us": "Amagami, Yae",
@@ -886,6 +934,22 @@
       "あまがみやえ",
       "やえあまがみ",
       "夜重甘神"
+    ]
+  },
+  {
+    "name": "Amagami, Yuna",
+    "names": {
+      "en_us": "Amagami, Yuna",
+      "ja_jp": "甘神夕奈",
+      "zh_cn": "甘神夕奈",
+      "zh_tw": "甘神夕奈"
+    },
+    "series": "Tying the Knot with an Amagami Sister",
+    "aliases": [
+      "yunaamagami",
+      "あまがみゆな",
+      "ゆなあまがみ",
+      "夕奈甘神"
     ]
   },
   {
@@ -2995,6 +3059,17 @@
     ]
   },
   {
+    "name": "Boxxo",
+    "names": {
+      "en_us": "Boxxo",
+      "ja_jp": "ハッコン",
+      "zh_cn": "阿箱",
+      "zh_tw": "阿箱"
+    },
+    "series": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+    "aliases": []
+  },
+  {
     "name": "Boy (Behind the Supermarket, Smoking with You.)",
     "names": {
       "en_us": "Boy",
@@ -3595,6 +3670,17 @@
       "ももちよだ",
       "桃千代田"
     ]
+  },
+  {
+    "name": "Choco",
+    "names": {
+      "en_us": "Choco",
+      "ja_jp": "ちょこ",
+      "zh_cn": "裘可",
+      "zh_tw": "裘可"
+    },
+    "series": "ちょこッとSister",
+    "aliases": []
   },
   {
     "name": "Chocolate",
@@ -4456,6 +4542,22 @@
     "series": "Wandering Witch: The Journey of Elaina",
     "aliases": [
       "灰の魔女灰之魔女"
+    ]
+  },
+  {
+    "name": "Eleanora Hillrose",
+    "names": {
+      "en_us": "Eleanora Hillrose",
+      "ja_jp": "エレノーラ・ヒルローズ",
+      "zh_cn": "希尔罗斯, 艾莉诺拉",
+      "zh_tw": "希爾羅斯, 艾莉諾拉"
+    },
+    "series": "Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord S1",
+    "aliases": [
+      "hillroseeleanora",
+      "ヒルローズエレノーラ",
+      "艾莉諾拉希爾羅斯",
+      "艾莉诺拉希尔罗斯"
     ]
   },
   {
@@ -6945,6 +7047,21 @@
     ]
   },
   {
+    "name": "Haruno, Takaragi",
+    "names": {
+      "en_us": "Haruno, Takaragi",
+      "ja_jp": "宝木遥乃",
+      "zh_cn": "宝木遥乃",
+      "zh_tw": "寶木遙乃"
+    },
+    "series": "Hoshikuzu Telepath",
+    "aliases": [
+      "takaragiharuno",
+      "たからきはるの",
+      "はるのたからき"
+    ]
+  },
+  {
     "name": "Harutsuki",
     "names": {
       "en_us": "Harutsuki",
@@ -8045,6 +8162,22 @@
     ]
   },
   {
+    "name": "Hotaka, Miyabi",
+    "names": {
+      "en_us": "Hotaka, Miyabi",
+      "ja_jp": "穂高みやび",
+      "zh_cn": "穗高雅",
+      "zh_tw": "穗高雅"
+    },
+    "series": "Absolute Duo",
+    "aliases": [
+      "miyabihotaka",
+      "ほたかみやび",
+      "みやびほたか",
+      "みやび穂高"
+    ]
+  },
+  {
     "name": "Hotaru",
     "names": {
       "en_us": "Hotaru",
@@ -8989,6 +9122,25 @@
     ]
   },
   {
+    "name": "Irisu, Makina",
+    "names": {
+      "en_us": "Irisu, Makina",
+      "ja_jp": "入巣蒔菜",
+      "zh_cn": "入巢莳菜",
+      "zh_tw": "入巢蒔菜"
+    },
+    "series": "LE FRUIT DE LA GRISAIA",
+    "aliases": [
+      "iris",
+      "makinairisu",
+      "いりすまきな",
+      "まきないりす",
+      "イリスマキナ",
+      "マキナイリス",
+      "蒔菜入巣"
+    ]
+  },
+  {
     "name": "Iriyasufīru fon Aintsuberun",
     "names": {
       "en_us": "Iriyasufīru fon Aintsuberun",
@@ -9175,6 +9327,26 @@
       "miyabiitou",
       "いとうみやび",
       "みやびいとう"
+    ]
+  },
+  {
+    "name": "Itsuka, Shidō",
+    "names": {
+      "en_us": "Itsuka, Shidō",
+      "ja_jp": "五河士道",
+      "zh_cn": "五河士道",
+      "zh_tw": "五河士道"
+    },
+    "series": "DATE A LIVE",
+    "aliases": [
+      "itsukashido",
+      "shidoitsuka",
+      "shidōitsuka",
+      "いつかしどう",
+      "しどういつか",
+      "五河士织",
+      "士道五河",
+      "崇宮士道"
     ]
   },
   {
@@ -9755,6 +9927,22 @@
     ]
   },
   {
+    "name": "Julie Sigtuna",
+    "names": {
+      "en_us": "Julie Sigtuna",
+      "ja_jp": "ユリエ・シグトゥーナ",
+      "zh_cn": "西格图纳, 茱莉",
+      "zh_tw": "西格圖納, 茱莉"
+    },
+    "series": "Absolute Duo",
+    "aliases": [
+      "sigtunajulie",
+      "シグトゥーナユリエ",
+      "茱莉西格图纳",
+      "茱莉西格圖納"
+    ]
+  },
+  {
     "name": "Julius Euclius",
     "names": {
       "en_us": "Julius Euclius",
@@ -10144,6 +10332,22 @@
       "かめせんにん",
       "せんにんかめ",
       "武天老師"
+    ]
+  },
+  {
+    "name": "Kamiizumi, Mai",
+    "names": {
+      "en_us": "Kamiizumi, Mai",
+      "ja_jp": "上泉マイ",
+      "zh_cn": "上泉舞衣",
+      "zh_tw": "上泉舞衣"
+    },
+    "series": "MAEBASHI WITCHES",
+    "aliases": [
+      "maikamiizumi",
+      "かみいずみマイ",
+      "マイかみいずみ",
+      "マイ上泉"
     ]
   },
   {
@@ -10863,6 +11067,20 @@
     ]
   },
   {
+    "name": "Kawazoe, Tamaki",
+    "names": {
+      "en_us": "Kawazoe, Tamaki",
+      "ja_jp": "川添珠姫",
+      "zh_cn": "川添珠姬",
+      "zh_tw": "川添珠姬"
+    },
+    "series": "BAMBOO BLADE",
+    "aliases": [
+      "tamakikawazoe",
+      "珠姫川添"
+    ]
+  },
+  {
     "name": "Kayama, Nemuri",
     "names": {
       "en_us": "Kayama, Nemuri",
@@ -11154,6 +11372,23 @@
     "aliases": []
   },
   {
+    "name": "Kinniku, Suguru",
+    "names": {
+      "en_us": "Kinniku, Suguru",
+      "ja_jp": "キン肉マン",
+      "zh_cn": "金肉人",
+      "zh_tw": "金肉人"
+    },
+    "series": "キン肉マン",
+    "aliases": [
+      "kinnikuman",
+      "sugurukinniku",
+      "キンにくスグル",
+      "キン肉スグル",
+      "筋肉人"
+    ]
+  },
+  {
     "name": "Kino (Kino no Tabi)",
     "names": {
       "en_us": "Kino",
@@ -11384,6 +11619,21 @@
     ]
   },
   {
+    "name": "Kiriya, Nozomi",
+    "names": {
+      "en_us": "Kiriya, Nozomi",
+      "ja_jp": "霧谷希",
+      "zh_cn": "雾谷希",
+      "zh_tw": "霧谷希"
+    },
+    "series": "迷い猫オーバーラン！",
+    "aliases": [
+      "nozomikiriya",
+      "きりやのぞみ",
+      "のぞみきりや"
+    ]
+  },
+  {
     "name": "Kiryuu, Kikyou",
     "names": {
       "en_us": "Kiryuu, Kikyou",
@@ -11541,6 +11791,22 @@
       "marinkitagawa",
       "きたがわまりん",
       "まりんきたがわ"
+    ]
+  },
+  {
+    "name": "Kitahara, Kyōka",
+    "names": {
+      "en_us": "Kitahara, Kyōka",
+      "ja_jp": "北原キョウカ",
+      "zh_cn": "北原镜华",
+      "zh_tw": "北原鏡華"
+    },
+    "series": "MAEBASHI WITCHES",
+    "aliases": [
+      "kyōkakitahara",
+      "きたはらキョウカ",
+      "キョウカきたはら",
+      "キョウカ北原"
     ]
   },
   {
@@ -11873,6 +12139,17 @@
       "ちかこまり",
       "知花小鞠"
     ]
+  },
+  {
+    "name": "Komeko",
+    "names": {
+      "en_us": "Komeko",
+      "ja_jp": "こめっこ",
+      "zh_cn": "小米",
+      "zh_tw": "小米"
+    },
+    "series": "KonoSuba: God's Blessing on this Wonderful World! 2",
+    "aliases": []
   },
   {
     "name": "Komi, Shoko",
@@ -13081,6 +13358,24 @@
     ]
   },
   {
+    "name": "Kuze, Shizuka",
+    "names": {
+      "en_us": "Kuze, Shizuka",
+      "ja_jp": "久世しずか",
+      "zh_cn": "久世静香",
+      "zh_tw": "久世靜香"
+    },
+    "series": "Takopi's Original Sin",
+    "aliases": [
+      "shizukakuze",
+      "くぜしずか",
+      "しずかくぜ",
+      "しずか久世",
+      "久世静",
+      "久世靜"
+    ]
+  },
+  {
     "name": "Kyaru",
     "names": {
       "en_us": "Kyaru",
@@ -13334,6 +13629,17 @@
     ]
   },
   {
+    "name": "Lammis",
+    "names": {
+      "en_us": "Lammis",
+      "ja_jp": "ラッミス",
+      "zh_cn": "拉蜜丝",
+      "zh_tw": "拉蜜絲"
+    },
+    "series": "Reborn as a Vending Machine, I Now Wander the Dungeon",
+    "aliases": []
+  },
+  {
     "name": "Landel Orlando",
     "names": {
       "en_us": "Landel Orlando",
@@ -13568,6 +13874,22 @@
       "莉莉丝谬影",
       "莉莉絲謬影",
       "릴리스데모니사"
+    ]
+  },
+  {
+    "name": "Lilith Bristol",
+    "names": {
+      "en_us": "Lilith Bristol",
+      "ja_jp": "リーリス・ブリストル",
+      "zh_cn": "布里斯托, 莉莉丝",
+      "zh_tw": "布里斯托, 莉莉絲"
+    },
+    "series": "Absolute Duo",
+    "aliases": [
+      "bristollilith",
+      "ブリストルリーリス",
+      "莉莉丝布里斯托",
+      "莉莉絲布里斯托"
     ]
   },
   {
@@ -14525,6 +14847,21 @@
     ]
   },
   {
+    "name": "Matataki, Raimon",
+    "names": {
+      "en_us": "Matataki, Raimon",
+      "ja_jp": "雷門瞬",
+      "zh_cn": "雷门瞬",
+      "zh_tw": "雷門瞬"
+    },
+    "series": "Hoshikuzu Telepath",
+    "aliases": [
+      "raimonmatataki",
+      "またたきらいもん",
+      "らいもんまたたき"
+    ]
+  },
+  {
     "name": "Matoba, Risa",
     "names": {
       "en_us": "Matoba, Risa",
@@ -15187,6 +15524,17 @@
     ]
   },
   {
+    "name": "Milkit",
+    "names": {
+      "en_us": "Milkit",
+      "ja_jp": "ミルキット",
+      "zh_cn": "米露吉特",
+      "zh_tw": "米露吉特"
+    },
+    "series": "ROLL OVER AND DIE: I Will Fight for an Ordinary Life with My Love and Cursed Sword!",
+    "aliases": []
+  },
+  {
     "name": "Millhiore F Biscotti",
     "names": {
       "en_us": "Millhiore F Biscotti",
@@ -15639,6 +15987,22 @@
       "深月菲莉西亞繁中服",
       "深月菲莉西娅",
       "菲莉希亚深月"
+    ]
+  },
+  {
+    "name": "Mitsumata, Choko",
+    "names": {
+      "en_us": "Mitsumata, Choko",
+      "ja_jp": "三俣チョコ",
+      "zh_cn": "三俣巧可",
+      "zh_tw": "三俁巧可"
+    },
+    "series": "MAEBASHI WITCHES",
+    "aliases": [
+      "chokomitsumata",
+      "みつまたチョコ",
+      "チョコみつまた",
+      "チョコ三俣"
     ]
   },
   {
@@ -16623,6 +16987,22 @@
     ]
   },
   {
+    "name": "Nagakura, Imari",
+    "names": {
+      "en_us": "Nagakura, Imari",
+      "ja_jp": "永倉伊万里",
+      "zh_cn": "永仓伊万里",
+      "zh_tw": "永倉伊萬里"
+    },
+    "series": "Absolute Duo",
+    "aliases": [
+      "imarinagakura",
+      "いまりながくら",
+      "ながくらいまり",
+      "伊万里永倉"
+    ]
+  },
+  {
     "name": "Naganami",
     "names": {
       "en_us": "Naganami",
@@ -17306,6 +17686,22 @@
     ]
   },
   {
+    "name": "Natsume, Rin",
+    "names": {
+      "en_us": "Natsume, Rin",
+      "ja_jp": "棗鈴",
+      "zh_cn": "枣铃",
+      "zh_tw": "棗鈴"
+    },
+    "series": "Little Busters!",
+    "aliases": [
+      "rinnatsume",
+      "なつめりん",
+      "りんなつめ",
+      "不擅长与他人交流的高贵小猫"
+    ]
+  },
+  {
     "name": "Natsunagi, Nagisa",
     "names": {
       "en_us": "Natsunagi, Nagisa",
@@ -17598,6 +17994,22 @@
     ]
   },
   {
+    "name": "Nia Liston",
+    "names": {
+      "en_us": "Nia Liston",
+      "ja_jp": "ニア・リストン",
+      "zh_cn": "利斯顿, 倪亚",
+      "zh_tw": "利斯頓, 倪亞"
+    },
+    "series": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+    "aliases": [
+      "listonnia",
+      "リストンニア",
+      "倪亚利斯顿",
+      "倪亞利斯頓"
+    ]
+  },
+  {
     "name": "Nibutani, Shinka",
     "names": {
       "en_us": "Nibutani, Shinka",
@@ -17675,6 +18087,22 @@
       "さえにいじま",
       "にいじまさえ",
       "冴新島"
+    ]
+  },
+  {
+    "name": "Niisato, Azu",
+    "names": {
+      "en_us": "Niisato, Azu",
+      "ja_jp": "新里アズ",
+      "zh_cn": "新里杏珠",
+      "zh_tw": "新裡杏珠"
+    },
+    "series": "MAEBASHI WITCHES",
+    "aliases": [
+      "azuniisato",
+      "にいさとアズ",
+      "アズにいさと",
+      "アズ新里"
     ]
   },
   {
@@ -18039,6 +18467,22 @@
       "のざきなみこ",
       "ナミコさん",
       "奈三子野崎"
+    ]
+  },
+  {
+    "name": "Nukumizu, Kazuhiko",
+    "names": {
+      "en_us": "Nukumizu, Kazuhiko",
+      "ja_jp": "温水和彦",
+      "zh_cn": "温水和彦",
+      "zh_tw": "溫水和彥"
+    },
+    "series": "TOOOOOO MANY LOSING HEROINES",
+    "aliases": [
+      "kazuhikonukumizu",
+      "かずひこぬくみず",
+      "ぬくみずかずひこ",
+      "和彦温水"
     ]
   },
   {
@@ -20251,6 +20695,22 @@
     ]
   },
   {
+    "name": "Rosequartz, Amelia",
+    "names": {
+      "en_us": "Rosequartz, Amelia",
+      "ja_jp": "アメリア・ローズクォーツ",
+      "zh_cn": "罗丝奎兹, 艾米莉亚",
+      "zh_tw": "羅絲奎茲, 艾米莉亞"
+    },
+    "series": "My Status as an Assassin Obviously Exceeds the Hero's",
+    "aliases": [
+      "ameliarosequartz",
+      "ローズクォーツアメリア",
+      "艾米莉亚罗丝奎兹",
+      "艾米莉亞羅絲奎茲"
+    ]
+  },
+  {
     "name": "Rosetta",
     "names": {
       "en_us": "Rosetta",
@@ -21877,6 +22337,21 @@
       "せりざわあさひ",
       "芹泽朝日",
       "芹澤朝日"
+    ]
+  },
+  {
+    "name": "Serizawa, Fumino",
+    "names": {
+      "en_us": "Serizawa, Fumino",
+      "ja_jp": "芹沢文乃",
+      "zh_cn": "芹泽文乃",
+      "zh_tw": "芹澤文乃"
+    },
+    "series": "迷い猫オーバーラン！",
+    "aliases": [
+      "fuminoserizawa",
+      "せりざわふみの",
+      "ふみのせりざわ"
     ]
   },
   {
@@ -24424,6 +24899,22 @@
     ]
   },
   {
+    "name": "Tachibana, Tomoe",
+    "names": {
+      "en_us": "Tachibana, Tomoe",
+      "ja_jp": "橘巴",
+      "zh_cn": "橘巴",
+      "zh_tw": "橘巴"
+    },
+    "series": "Absolute Duo",
+    "aliases": [
+      "tomoetachibana",
+      "たちばなともえ",
+      "ともえたちばな",
+      "巴橘"
+    ]
+  },
+  {
     "name": "Tada, Riina",
     "names": {
       "en_us": "Tada, Riina",
@@ -24896,6 +25387,22 @@
       "たけのうちそら",
       "武之內素娜",
       "武之内素娜"
+    ]
+  },
+  {
+    "name": "Takopī",
+    "names": {
+      "en_us": "Takopī",
+      "ja_jp": "タコピー",
+      "zh_cn": "章鱼哔",
+      "zh_tw": "章魚嗶"
+    },
+    "series": "Takopi's Original Sin",
+    "aliases": [
+      "たこぴー",
+      "んうえいぬkf",
+      "章鱼p",
+      "章鱼噼"
     ]
   },
   {
@@ -26348,6 +26855,36 @@
     ]
   },
   {
+    "name": "Umenomori, Chise",
+    "names": {
+      "en_us": "Umenomori, Chise",
+      "ja_jp": "梅ノ森千世",
+      "zh_cn": "梅之森千世",
+      "zh_tw": "梅之森千世"
+    },
+    "series": "迷い猫オーバーラン！",
+    "aliases": [
+      "chiseumenomori",
+      "うめのもりちせ",
+      "ちせうめのもり"
+    ]
+  },
+  {
+    "name": "Umika, Konohoshi",
+    "names": {
+      "en_us": "Umika, Konohoshi",
+      "ja_jp": "小ノ星海果",
+      "zh_cn": "小之星海果",
+      "zh_tw": "小之星海果"
+    },
+    "series": "Hoshikuzu Telepath",
+    "aliases": [
+      "konohoshiumika",
+      "うみかこのほし",
+      "このほしうみか"
+    ]
+  },
+  {
     "name": "Umino, Sachi",
     "names": {
       "en_us": "Umino, Sachi",
@@ -27180,6 +27717,26 @@
     ]
   },
   {
+    "name": "Williams, Alicia",
+    "names": {
+      "en_us": "Williams, Alicia",
+      "ja_jp": "ウィリアムズ・アリシア",
+      "zh_cn": "艾丽希亚, 威廉姆斯",
+      "zh_tw": "艾麗希亞, 威廉姆斯"
+    },
+    "series": "I'll Become a Villainess Who Goes Down in History",
+    "aliases": [
+      "aliciawilliams",
+      "アリシアウィリアムズ",
+      "威廉姆斯艾丽希亚",
+      "威廉姆斯艾麗希亞",
+      "威廉斯艾莉西亚",
+      "威廉斯艾莉西亞",
+      "艾莉西亚威廉斯",
+      "艾莉西亞威廉斯"
+    ]
+  },
+  {
     "name": "Witch",
     "names": {
       "en_us": "Witch",
@@ -27377,6 +27934,22 @@
       "やはたうみり",
       "ティモリス",
       "海鈴八幡"
+    ]
+  },
+  {
+    "name": "Yakishio, Remon",
+    "names": {
+      "en_us": "Yakishio, Remon",
+      "ja_jp": "焼塩檸檬",
+      "zh_cn": "烧盐柠檬",
+      "zh_tw": "燒鹽檸檬"
+    },
+    "series": "TOOOOOO MANY LOSING HEROINES",
+    "aliases": [
+      "remonyakishio",
+      "やきしおれもん",
+      "れもんやきしお",
+      "檸檬焼塩"
     ]
   },
   {
@@ -28169,6 +28742,21 @@
     ]
   },
   {
+    "name": "Yu, Akeuchi",
+    "names": {
+      "en_us": "Yu, Akeuchi",
+      "ja_jp": "明内ユウ",
+      "zh_cn": "明内幽",
+      "zh_tw": "明內幽"
+    },
+    "series": "Hoshikuzu Telepath",
+    "aliases": [
+      "akeuchiyu",
+      "あけうちユウ",
+      "ユウあけうち"
+    ]
+  },
+  {
     "name": "YuRi",
     "names": {
       "en_us": "YuRi",
@@ -28437,6 +29025,21 @@
     },
     "series": "VTubers",
     "aliases": []
+  },
+  {
+    "name": "Yumiella Dolkness",
+    "names": {
+      "en_us": "Yumiella Dolkness",
+      "ja_jp": "ユミエラ・ドルクネス",
+      "zh_cn": "多克尼斯, 尤蜜拉",
+      "zh_tw": "多克尼斯, 尤蜜拉"
+    },
+    "series": "Villainess Level 99: I May Be the Hidden Boss But I'm Not the Demon Lord S1",
+    "aliases": [
+      "dolknessyumiella",
+      "ドルクネスユミエラ",
+      "尤蜜拉多克尼斯"
+    ]
   },
   {
     "name": "Yun Jin",

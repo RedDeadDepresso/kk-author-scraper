@@ -3011,6 +3011,19 @@
     "aliases": []
   },
   {
+    "name": "Cromartie High School",
+    "names": {
+      "en_us": "Cromartie High School",
+      "ja_jp": "魁!!クロマティ高校",
+      "zh_cn": "魁！！库洛马迪高校",
+      "zh_tw": "魁！！庫洛馬迪高校"
+    },
+    "aliases": [
+      "天兵高校",
+      "魁天兵高校"
+    ]
+  },
+  {
     "name": "Cube x Cursed x Curious",
     "names": {
       "en_us": "Cube x Cursed x Curious",
@@ -3411,6 +3424,18 @@
       "dragonaut",
       "theresonance",
       "ドラゴノーツザレゾナンス"
+    ]
+  },
+  {
+    "name": "DREAM HUNTER 麗夢",
+    "names": {
+      "ja_jp": "DREAM HUNTER 麗夢",
+      "zh_cn": "梦猎人丽梦",
+      "zh_tw": "夢獵人麗夢"
+    },
+    "aliases": [
+      "ドリームハンターレム",
+      "ドリームハンター麗夢"
     ]
   },
   {
@@ -3969,6 +3994,16 @@
       "dogezadetanondemita",
       "土下座跪求给看"
     ]
+  },
+  {
+    "name": "Dokonjou Gaeru",
+    "names": {
+      "en_us": "Dokonjou Gaeru",
+      "ja_jp": "ど根性ガエル",
+      "zh_cn": "根性青蛙",
+      "zh_tw": "根性青蛙"
+    },
+    "aliases": []
   },
   {
     "name": "Dolls' Frontline",
@@ -9201,6 +9236,16 @@
     ]
   },
   {
+    "name": "MAEBASHI WITCHES",
+    "names": {
+      "en_us": "MAEBASHI WITCHES",
+      "ja_jp": "前橋ウィッチーズ",
+      "zh_cn": "前桥魔女",
+      "zh_tw": "前橋魔女"
+    },
+    "aliases": []
+  },
+  {
     "name": "MAGIC OF STELLA",
     "names": {
       "en_us": "MAGIC OF STELLA",
@@ -9938,6 +9983,19 @@
     "aliases": []
   },
   {
+    "name": "Mazinger Z",
+    "names": {
+      "en_us": "Mazinger Z",
+      "ja_jp": "マジンガーZ",
+      "zh_cn": "魔神Z",
+      "zh_tw": "魔神Z"
+    },
+    "aliases": [
+      "无敌铁金刚",
+      "铁甲万能侠"
+    ]
+  },
+  {
     "name": "Mechanical Marie",
     "names": {
       "en_us": "Mechanical Marie",
@@ -10261,6 +10319,19 @@
     },
     "aliases": [
       "挣扎吧亚当君"
+    ]
+  },
+  {
+    "name": "Moeru! Onisan",
+    "names": {
+      "en_us": "Moeru! Onisan",
+      "ja_jp": "燃える! お兄さん",
+      "zh_cn": "森林好小子",
+      "zh_tw": "森林好小子"
+    },
+    "aliases": [
+      "forestboy",
+      "燃烧吧大哥"
     ]
   },
   {
@@ -10881,6 +10952,23 @@
       "七柄魔剑将其支配",
       "主宰七魔剑",
       "支配七魔剑"
+    ]
+  },
+  {
+    "name": "Narenare -Cheer for You!-",
+    "names": {
+      "en_us": "Narenare -Cheer for You!-",
+      "ja_jp": "菜なれ花なれ",
+      "zh_cn": "亦叶亦花",
+      "zh_tw": "亦葉亦花"
+    },
+    "aliases": [
+      "cheerforyou",
+      "nanarehananare",
+      "narenare",
+      "变成菜变成花",
+      "少女如草花绽放",
+      "菜一般花一般"
     ]
   },
   {
@@ -11716,6 +11804,20 @@
       "完蛋人",
       "帝皇战纪",
       "极限战士"
+    ]
+  },
+  {
+    "name": "PANDORA IN THE CRIMSON SHELL -GHOST URN-",
+    "names": {
+      "en_us": "PANDORA IN THE CRIMSON SHELL -GHOST URN-",
+      "ja_jp": "紅殻のパンドラ",
+      "zh_cn": "红壳的潘多拉",
+      "zh_tw": "紅殼的潘多拉"
+    },
+    "aliases": [
+      "ghosturn",
+      "koukakunopandoraghosturn",
+      "pandorainthecrimsonshell"
     ]
   },
   {
@@ -12996,6 +13098,18 @@
     },
     "aliases": [
       "美妙的步枪"
+    ]
+  },
+  {
+    "name": "Rikujou Boueitai Mao-chan",
+    "names": {
+      "en_us": "Rikujou Boueitai Mao-chan",
+      "ja_jp": "陸上防衛隊まおちゃん",
+      "zh_cn": "陆上防卫队",
+      "zh_tw": "陸上防衛隊"
+    },
+    "aliases": [
+      "正义小天使真绪"
     ]
   },
   {
@@ -16487,6 +16601,18 @@
     ]
   },
   {
+    "name": "The Landlord Is in Puberty",
+    "names": {
+      "en_us": "The Landlord Is in Puberty",
+      "ja_jp": "大家さんは思春期！",
+      "zh_cn": "房东妹子青春期",
+      "zh_tw": "房東妹子青春期"
+    },
+    "aliases": [
+      "房东青春期"
+    ]
+  },
+  {
     "name": "The Legend of Heroes: Trails in the Sky",
     "names": {
       "en_us": "The Legend of Heroes: Trails in the Sky",
@@ -16537,6 +16663,21 @@
       "zh_tw": "不擅交際的未亡人雪女與詛咒戒指"
     },
     "aliases": []
+  },
+  {
+    "name": "The Lucifer and Biscuit Hammer",
+    "names": {
+      "en_us": "The Lucifer and Biscuit Hammer",
+      "ja_jp": "惑星のさみだれ",
+      "zh_cn": "惑星公主蜥蜴骑士",
+      "zh_tw": "惑星公主蜥蜴騎士"
+    },
+    "aliases": [
+      "hoshinosamidare",
+      "碎星的五月雨",
+      "行星五月雨",
+      "魔王与饼干锤子"
+    ]
   },
   {
     "name": "The Magical Girl and the Evil Lieutenant Used to Be Archenemies",
@@ -16963,6 +17104,19 @@
     ]
   },
   {
+    "name": "The World God Only Knows",
+    "names": {
+      "en_us": "The World God Only Knows",
+      "ja_jp": "神のみぞ知るセカイ",
+      "zh_cn": "只有神知道的世界",
+      "zh_tw": "只有神知道的世界"
+    },
+    "aliases": [
+      "機神追女攻略",
+      "神之境界"
+    ]
+  },
+  {
     "name": "The World's Strongest Witch",
     "names": {
       "en_us": "The World's Strongest Witch",
@@ -17000,6 +17154,19 @@
     },
     "aliases": [
       "chiyumahounomachigattatsukaikata"
+    ]
+  },
+  {
+    "name": "The Yakuza's Guide to Babysitting",
+    "names": {
+      "en_us": "The Yakuza's Guide to Babysitting",
+      "ja_jp": "組長娘と世話係",
+      "zh_cn": "组长女儿与照料专员",
+      "zh_tw": "組長女兒與照料專員"
+    },
+    "aliases": [
+      "kumichoumusumetosewagakari",
+      "组长女儿与保姆"
     ]
   },
   {
@@ -18143,6 +18310,14 @@
     "aliases": [
       "魔女守护者"
     ]
+  },
+  {
+    "name": "WIXOSS DIVA(A)LIVE",
+    "names": {
+      "en_us": "WIXOSS DIVA(A)LIVE",
+      "ja_jp": "WIXOSS DIVA(A)LIVE"
+    },
+    "aliases": []
   },
   {
     "name": "WOLF GIRL & BLACK PRINCE",
@@ -19783,6 +19958,18 @@
     ]
   },
   {
+    "name": "ちょこッとSister",
+    "names": {
+      "ja_jp": "ちょこッとSister",
+      "zh_cn": "我的裘可妹妹",
+      "zh_tw": "我的裘可妹妹"
+    },
+    "aliases": [
+      "天降小妹",
+      "我的巧可妹妹"
+    ]
+  },
+  {
     "name": "つぐもも",
     "names": {
       "ja_jp": "つぐもも",
@@ -20076,6 +20263,18 @@
     },
     "aliases": [
       "闪耀prichan"
+    ]
+  },
+  {
+    "name": "キン肉マン",
+    "names": {
+      "ja_jp": "キン肉マン",
+      "zh_cn": "金肉人",
+      "zh_tw": "金肉人"
+    },
+    "aliases": [
+      "爆笑筋肉人",
+      "筋肉人"
     ]
   },
   {
@@ -20490,6 +20689,15 @@
     ]
   },
   {
+    "name": "六神合体ゴッドマーズ",
+    "names": {
+      "ja_jp": "六神合体ゴッドマーズ",
+      "zh_cn": "六神合体雷霆王",
+      "zh_tw": "六神合體雷霆王"
+    },
+    "aliases": []
+  },
+  {
     "name": "六門天外モンコレナイト",
     "names": {
       "ja_jp": "六門天外モンコレナイト",
@@ -20719,6 +20927,15 @@
     "aliases": [
       "学院催眠奴隶"
     ]
+  },
+  {
+    "name": "宇宙をかける少女",
+    "names": {
+      "ja_jp": "宇宙をかける少女",
+      "zh_cn": "穿越宇宙的少女",
+      "zh_tw": "穿越宇宙的少女"
+    },
+    "aliases": []
   },
   {
     "name": "宇宙戦艦ヤマト",
@@ -20980,6 +21197,17 @@
     },
     "aliases": [
       "凉宫春日的忧郁2006版"
+    ]
+  },
+  {
+    "name": "火の鳥",
+    "names": {
+      "ja_jp": "火の鳥",
+      "zh_cn": "火之鸟",
+      "zh_tw": "火之鳥"
+    },
+    "aliases": [
+      "火鸟"
     ]
   },
   {
@@ -21380,6 +21608,15 @@
       "魔法小神童加旋",
       "魔法少年贾修"
     ]
+  },
+  {
+    "name": "鉄人28号",
+    "names": {
+      "ja_jp": "鉄人28号",
+      "zh_cn": "铁人28号",
+      "zh_tw": "鐵人28號"
+    },
+    "aliases": []
   },
   {
     "name": "鉄腕アトム",
