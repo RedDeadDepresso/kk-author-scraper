@@ -495,7 +495,8 @@ func (a *App) kknowAccounts() []string {
 }
 
 // extraAccounts lists the pixiv accounts that have no koikatsucards author and come from outside
-// the crawl: those found on kknow.cc and those found in Telegram chats (tgsource.go).
+// the crawl: those found on kknow.cc, in Telegram chats (tgsource.go) and through pixiv's
+// "similar authors" (recommends.go).
 func (a *App) extraAccounts() []string {
 	set := map[string]bool{}
 	for _, id := range a.kknowAccounts() {
@@ -505,6 +506,9 @@ func (a *App) extraAccounts() []string {
 		for id := range a.tgPixiv.PixivUsers {
 			set[id] = true
 		}
+	}
+	for _, id := range a.recommendFoundAccounts() {
+		set[id] = true
 	}
 	ids := make([]string, 0, len(set))
 	for id := range set {

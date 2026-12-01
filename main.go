@@ -259,7 +259,9 @@ type App struct {
 	pixivPath   string
 	kknowPath   string
 	kknow       *KknowCache // pixiv accounts found on kknow.cc
-	tgPixiv     *tgExport   // pixiv accounts and posts found in Telegram chats (tgsource.go)
+	recsPath    string
+	recs        *RecommendCache // pixiv accounts found through "similar authors" (recommends.go)
+	tgPixiv     *tgExport       // pixiv accounts and posts found in Telegram chats (tgsource.go)
 
 	pawOverrides pawchiveOverrides // manual pawchive matches by authors.json row name
 
@@ -362,6 +364,7 @@ func (a *App) saveAll() error {
 		saveJSON(a.pixivPath, a.pixivCache),
 		saveJSON(a.profilePath, a.profileCache),
 		a.saveKknow(),
+		a.saveRecommends(),
 		a.saveTags(),
 	)
 }
@@ -797,6 +800,10 @@ func run() (err error) {
 	kknowURL := flag.String("kknow-search", kknowSearchURL, "kknow.cc search whose posts are read for pixiv user links (only its query and ordering are used)")
 	kknowPages := flag.Int("kknow-max-pages", 30, "most result pages read per kknow.cc search")
 	kknowDelay := flag.Duration("kknow-delay", 1500*time.Millisecond, "pause between requests to kknow.cc")
+	pixivRecs := flag.Bool("pixiv-recommends", true, "ask pixiv for the authors similar to every author with a pixiv account and add the unknown ones to the authors list")
+	pixivRecsMax := flag.Int("pixiv-recommends-max", 0, "read the recommendations of at most this many accounts per run (0 = no limit)")
+	pixivRecsAge := flag.Duration("pixiv-recommends-max-age", 30*24*time.Hour, "read the recommendations of an account again when they were read longer ago than this (0 = never)")
+	pixivRecsSnow := flag.Bool("pixiv-recommends-snowball", false, "also read the recommendations of accounts that were themselves found through a recommendation (the list then grows every run)")
 	noKknow := flag.Bool("no-kknow", false, "skip searching kknow.cc for pixiv accounts")
 	noBepis := flag.Bool("no-bepis", false, "skip the bepis step (fetching the cards and matching authors)")
 	authorsFile := flag.String("authors-file", "", "authors list: read at the start of the run and rewritten at the end (default <data>/authors.json)")
@@ -882,6 +889,8 @@ func run() (err error) {
 		tagCache:      map[string]PixivTagsEntry{},
 		kknowPath:     filepath.Join(*cacheDir, "pixiv", "kknow.json"),
 		kknow:         &KknowCache{},
+		recsPath:      filepath.Join(*cacheDir, "pixiv", "recommends.json"),
+		recs:          &RecommendCache{},
 		tgPixiv:       &tgExport{},
 	}
 	if a.session == "" {
@@ -894,12 +903,14 @@ func run() (err error) {
 		loadJSON(a.profilePath, &a.profileCache),
 		loadJSON(a.tagPath, &a.tagCache),
 		loadJSON(a.kknowPath, a.kknow),
+		loadJSON(a.recsPath, a.recs),
 		loadJSON(*tgOut, a.tgPixiv),
 	); err != nil {
 		return fmt.Errorf("loading state: %w", err)
 	}
 	a.mapping.init()
 	a.tgPixiv.init()
+	a.recs.init()
 	a.fileMemo = map[string]fileResult{}
 	if *authorsFile == "" {
 		*authorsFile = filepath.Join(*dataDir, "authors.json")
@@ -1028,15 +1039,18 @@ pages:
 			log.Printf("warning: kknow step failed: %v", err)
 		}
 	}
+	// "Similar authors" of pixiv: needs the authors file, and runs before the profiles are read
+	// so that the accounts it finds get their profile read in the same run.
+	if *pixivRecs && ctx.Err() == nil {
+		a.runRecommends(ctx, *pixivRecsAge, *pixivRecsMax, *pixivRecsSnow)
+	}
 	if *pixivLinks && ctx.Err() == nil {
 		a.runPixivLinks(ctx, *pixivLinksAge, *pixivLinksMax)
 	}
 	// The accounts found on kknow.cc and in Telegram chats, whose profile is known now, become
 	// authors.json entries before the pawchive and bepis matching, which use that list.
-	if !*noKknow || len(a.tgPixiv.PixivUsers) > 0 {
-		if n := a.addKknowAuthors(); n > 0 {
-			log.Printf("kknow/telegram: %d pixiv accounts added to the authors list", n)
-		}
+	if n := a.addKknowAuthors(); n > 0 {
+		log.Printf("kknow/telegram/recommends: %d pixiv accounts added to the authors list", n)
 	}
 	// Pawchive matching is recomputed over the whole mapping every run
 	// (favorited counts change), so it also covers posts from earlier runs.
