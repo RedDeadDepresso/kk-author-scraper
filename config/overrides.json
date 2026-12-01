@@ -27,7 +27,10 @@
     "telegram": "白龙"
   },
   "As-sin": {
-    "telegram": "暮色"
+    "telegram": [
+      "暮色",
+      "暮色mu"
+    ]
   },
   "審判": {
     "telegram": "审判"
@@ -50,7 +53,10 @@
     "telegram": "mmmmm"
   },
   "●•●oO": {
-    "telegram": "OoOoOo"
+    "telegram": [
+      "OoOoOo",
+      "OoOoO"
+    ]
   },
   "センダイ": {
     "telegram": "sendai10"
@@ -70,11 +76,16 @@
   "땅끠": {
     "telegram": "HMB"
   },
-  "eLLine": {
-    "telegram": ["greenskin", "U"]
+  "elline": {
+    "telegram": [
+      "greenskin",
+      "U"
+    ]
   },
   "Hotline Istalo": {
-    "telegram": ["kard"]
+    "telegram": [
+      "kard"
+    ]
   },
   "nama": {
     "pawchive": ""
