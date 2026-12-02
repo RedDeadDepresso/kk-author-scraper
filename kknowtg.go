@@ -5,10 +5,11 @@ package main
 //
 // Two separate steps:
 //
-// 1. runKknowArtworks (-kknow-artworks-only) runs a forum search ("https://www.pixiv.net/artworks"
+// 1. runKknowArtworks (part of a normal run; -kknow-artworks-only runs just this) runs a forum search ("https://www.pixiv.net/artworks"
 //    in the posts of one thread) with the client of kknow.go and opens every result post. The
 //    pixiv artwork ids in each post are kept in cache/pixiv/kknow_artworks.json, so a rerun only
-//    opens posts it has not read. This is the only step that needs the network.
+//    opens posts it has not read, and result pages are only read down to the newest post of the
+//    previous run (-full reads everything again). This is the only step that needs the network.
 // 2. Every lookup build (writeLookup) calls kknowTelegramExtra, which matches those posts to the
 //    Telegram export (kknow_export.json, messages[].raw.message such as "p1850   92041", where
 //    92041 is the kknow post id; the lowest message id wins when a post has several) and adds
@@ -161,7 +162,10 @@ func (c *kknowClient) searchFiltered(ctx context.Context, rawURL string) (*goque
 
 // kknowArtworkCache is cache/pixiv/kknow_artworks.json: kknow post id -> pixiv artwork ids.
 type kknowArtworkCache struct {
-	Posts map[string][]string `json:"posts"`
+	// NewestPost is the newest search result of the last complete run (see kknow.go): the next
+	// run stops reading result pages there.
+	NewestPost *kknowMarker        `json:"newest_post,omitempty"`
+	Posts      map[string][]string `json:"posts"`
 }
 
 type kknowTgOptions struct {
@@ -169,6 +173,7 @@ type kknowTgOptions struct {
 	CachePath string
 	MaxPages  int
 	Delay     time.Duration
+	Full      bool // read every result and every post again, ignoring the marker and the cache
 }
 
 func kknowPostNumber(key string) string { return strings.TrimPrefix(key, "post-") }
@@ -190,18 +195,37 @@ func runKknowArtworks(ctx context.Context, o kknowTgOptions) error {
 	if err != nil {
 		return err
 	}
-	var hits []kknowHit
-	seen := map[string]bool{}
+	marker := cache.NewestPost
+	if o.Full {
+		marker = nil
+	}
+	var (
+		hits    []kknowHit
+		newest  *kknowHit
+		reached bool
+		seen    = map[string]bool{}
+	)
 	for pageNo := 1; ; pageNo++ {
 		ph := parseKknowHits(page, pageURL)
 		if pageNo == 1 && len(ph) == 0 {
 			return errors.New("the search returned no results (a login may be needed: see " + kknowCookieEnv + ")")
 		}
-		for _, h := range ph {
+		for i := range ph {
+			h := ph[i]
+			if newest == nil {
+				newest = &ph[i]
+			}
+			if kknowReached(marker, h) {
+				reached = true
+				break
+			}
 			if !seen[h.Key] {
 				seen[h.Key] = true
 				hits = append(hits, h)
 			}
+		}
+		if reached {
+			break
 		}
 		next := nextKknowPage(page, pageURL)
 		if next == "" {
@@ -215,7 +239,7 @@ func runKknowArtworks(ctx context.Context, o kknowTgOptions) error {
 			return fmt.Errorf("could not load result page %d: %w", pageNo+1, err)
 		}
 	}
-	log.Printf("kknow-artworks: %d posts in the search result", len(hits))
+	log.Printf("kknow-artworks: %d new posts in the search result (reached the previous run's post: %v)", len(hits), reached)
 
 	// Open every post that is not in the cache yet. A thread page holds many posts, so all of
 	// them are cached from one request.
@@ -224,7 +248,7 @@ func runKknowArtworks(ctx context.Context, o kknowTgOptions) error {
 		if ctx.Err() != nil {
 			break
 		}
-		if strings.HasPrefix(h.Key, "post-") {
+		if !o.Full && strings.HasPrefix(h.Key, "post-") {
 			if _, ok := cache.Posts[kknowPostNumber(h.Key)]; ok {
 				continue
 			}
@@ -242,6 +266,11 @@ func runKknowArtworks(ctx context.Context, o kknowTgOptions) error {
 		if opened%25 == 0 { // keep the progress if the run is interrupted
 			_ = saveJSON(o.CachePath, cache)
 		}
+	}
+	// The marker only moves after a clean pass, so posts that could not be read are looked at
+	// again next run.
+	if failed == 0 && ctx.Err() == nil && newest != nil {
+		cache.NewestPost = &kknowMarker{ID: newest.Key, URL: newest.URL, Time: newest.Time.Format(time.RFC3339)}
 	}
 	if err := saveJSON(o.CachePath, cache); err != nil {
 		return fmt.Errorf("writing %s: %w", o.CachePath, err)

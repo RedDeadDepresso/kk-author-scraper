@@ -808,7 +808,8 @@ func run() (err error) {
 	pixivRecsMax := flag.Int("pixiv-recommends-max", 0, "read the recommendations of at most this many accounts per run (0 = no limit)")
 	pixivRecsAge := flag.Duration("pixiv-recommends-max-age", 30*24*time.Hour, "read the recommendations of an account again when they were read longer ago than this (0 = never)")
 	pixivRecsSnow := flag.Bool("pixiv-recommends-snowball", false, "also read the recommendations of accounts that were themselves found through a recommendation (the list then grows every run)")
-	noKknow := flag.Bool("no-kknow", false, "skip searching kknow.cc for pixiv accounts")
+	noKknow := flag.Bool("no-kknow", false, "skip searching kknow.cc for pixiv accounts and artworks")
+	noKknowArt := flag.Bool("no-kknow-artworks", false, "skip the kknow.cc search for pixiv artworks (the lookup file's Telegram links)")
 	noBepis := flag.Bool("no-bepis", false, "skip the bepis step (fetching the cards and matching authors)")
 	authorsFile := flag.String("authors-file", "", "authors list: read at the start of the run and rewritten at the end (default <data>/authors.json)")
 	tgChats := flag.String("telegram-chats", "", "JSON file with the Telegram chat links to export for pixiv links (default <config>/telegram_chats.json; the step is skipped when the file does not exist)")
@@ -842,6 +843,7 @@ func run() (err error) {
 			CachePath: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
 			MaxPages:  max(1, *kknowPages),
 			Delay:     *kknowDelay,
+			Full:      *full,
 		})
 	}
 	var lookupExtras []lookupExtra
@@ -1061,6 +1063,19 @@ pages:
 	if !*noKknow && ctx.Err() == nil {
 		if err := a.runKknow(ctx, kknowOptions{SearchURL: *kknowURL, MaxPages: max(1, *kknowPages), Delay: *kknowDelay, Full: *full}); err != nil {
 			log.Printf("warning: kknow step failed: %v", err)
+		}
+	}
+	// Pixiv artworks mentioned on kknow.cc, for the Telegram links of the lookup file. A failure
+	// only warns; the posts read so far are kept.
+	if !*noKknow && !*noKknowArt && ctx.Err() == nil {
+		if err := runKknowArtworks(ctx, kknowTgOptions{
+			SearchURL: *kknowTgSearchFlag,
+			CachePath: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
+			MaxPages:  max(1, *kknowPages),
+			Delay:     *kknowDelay,
+			Full:      *full,
+		}); err != nil {
+			log.Printf("warning: kknow artworks step failed: %v", err)
 		}
 	}
 	// "Similar authors" of pixiv: needs the authors file, and runs before the profiles are read
