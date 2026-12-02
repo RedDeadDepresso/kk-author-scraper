@@ -899,6 +899,9 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 		log.Printf("telegram: %d authors linked to a hashtag", n)
 	}
 
+	if n := a.applyUgoiraTags(rows); n > 0 {
+		log.Printf("pixiv tags: %d authors marked makesScenes by an ugoira tag", n)
+	}
 	if n := a.applyPixivSeries(rows, max(1, a.tagMinCount)); a.agv != nil {
 		log.Printf("pixiv tags: %d authors got series from their pixiv tags", n)
 	}

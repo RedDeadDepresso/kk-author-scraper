@@ -607,3 +607,32 @@ func (a *App) applyPixivSeries(rows []AuthorRow, minCount int) int {
 	}
 	return changed
 }
+
+// ugoiraTags are the pixiv tags (compared case-insensitively) of animated works (ugoira);
+// an author with one of them makes scenes.
+var ugoiraTags = []string{"うごイラ", "Ugoira"}
+
+// applyUgoiraTags sets makesScenes on every row whose pixiv account has an ugoira tag. It
+// returns how many rows were newly marked.
+func (a *App) applyUgoiraTags(rows []AuthorRow) int {
+	n := 0
+	for i := range rows {
+		id := pixivIDOfRow(&rows[i])
+		if id == "" {
+			continue
+		}
+		found := false
+		for _, t := range a.tagCache[id].Tags {
+			for _, u := range ugoiraTags {
+				if strings.EqualFold(t.Tag, u) {
+					found = true
+				}
+			}
+		}
+		if found && !rows[i].MakesScenes {
+			rows[i].MakesScenes = true
+			n++
+		}
+	}
+	return n
+}
