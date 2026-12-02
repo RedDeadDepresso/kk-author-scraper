@@ -1105,6 +1105,9 @@ pages:
 			}
 			log.Printf("agv: %d series, %d names, %d characters", len(agv.names), len(agv.alias), len(agv.chars))
 			a.runPixivTags(ctx, *pixivTagsAge, *pixivTagsMax)
+			if n := a.addKknowAuthors(); n > 0 {
+				log.Printf("recommends: %d tagged pixiv accounts added to the authors list", n)
+			}
 		}
 	}
 	if !*noAuthorsWrite && ctx.Err() == nil {
