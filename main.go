@@ -788,6 +788,10 @@ func run() (err error) {
 	bepisMaxCards := flag.Int("bepis-max-cards", 30000, "most bepis cards fetched per run (0 = no limit); the rest follows next run")
 	lookupPath := flag.String("lookup", "", "write the lookup file for the browser extension to this path (not written when empty)")
 	lookupOnly := flag.Bool("lookup-only", false, "only build the lookup file from the saved <data>/mapping.json (no network) and exit; needs -lookup")
+	kknowArtworksOnly := flag.Bool("kknow-artworks-only", false, "only search kknow.cc for the pixiv artwork links of -kknow-telegram-search, save the posts' artwork ids in <cache>/pixiv/kknow_artworks.json and exit")
+	kknowTgSearchFlag := flag.String("kknow-telegram-search", kknowTgSearchURL, "kknow.cc search for -kknow-artworks-only (its q, o, t and c[...] parts are used)")
+	kknowTgExport := flag.String("kknow-telegram-export", "", "Telegram export (kknow_export.json) that matches kknow posts to channel messages for lookup.json (default <data>/kknow_export.json, skipped when missing)")
+	kknowTgChatFlag := flag.String("kknow-telegram-chat", kknowTgChat, "public Telegram chat name in the links https://t.me/<chat>/<message id>")
 	noAuthorsWrite := flag.Bool("no-authors-write", false, "do not update the authors file at the end of the run")
 	namesSrc := flag.String("names-url", namesURL, "names.json (pepper-scene-hasher): archive names -> authors.json names")
 	namesFile := flag.String("names-file", "", "use this local names.json instead of downloading")
@@ -829,6 +833,26 @@ func run() (err error) {
 	noTelegram := flag.Bool("no-telegram", false, "skip the Telegram chat export")
 	tgOnly := flag.Bool("telegram-only", false, "only run the Telegram chat export, then exit")
 	flag.Parse()
+	if *kknowArtworksOnly {
+		loadEnv(*envFile)
+		tctx, tstop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
+		defer tstop()
+		return runKknowArtworks(tctx, kknowTgOptions{
+			SearchURL: *kknowTgSearchFlag,
+			CachePath: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
+			MaxPages:  max(1, *kknowPages),
+			Delay:     *kknowDelay,
+		})
+	}
+	var lookupExtras []lookupExtra
+	{
+		exportPath, optional := *kknowTgExport, false
+		if exportPath == "" {
+			exportPath = filepath.Join(*dataDir, "kknow_export.json")
+			optional = true
+		}
+		lookupExtras = append(lookupExtras, kknowTelegramExtra(filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"), exportPath, *kknowTgChatFlag, optional))
+	}
 	if *lookupOnly {
 		if *lookupPath == "" {
 			return errors.New("-lookup-only needs -lookup <path>")
@@ -846,7 +870,7 @@ func run() (err error) {
 		if err := loadJSON(tgPath, tg); err != nil {
 			return fmt.Errorf("loading %s: %w", tgPath, err)
 		}
-		return writeLookup(m, tg, *lookupPath)
+		return writeLookup(m, tg, *lookupPath, lookupExtras...)
 	}
 	if *bepisCards == "" {
 		*bepisCards = filepath.Join(*cacheDir, "bepis", "cards.json")
@@ -1075,7 +1099,7 @@ pages:
 		}
 	}
 	if *lookupPath != "" && ctx.Err() == nil {
-		if err := writeLookup(a.mapping, a.tgPixiv, *lookupPath); err != nil {
+		if err := writeLookup(a.mapping, a.tgPixiv, *lookupPath, lookupExtras...); err != nil {
 			return err
 		}
 	}

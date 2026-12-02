@@ -56,12 +56,20 @@ type LookupPawchive struct {
 	ID      string `json:"id"`
 }
 
+// lookupExtra adds something to the lookup file after it is built (see kknowtg.go).
+type lookupExtra func(*Lookup) error
+
 const lookupVersion = 1
 
 // writeLookup builds the lookup file from m and writes it to path. It is
 // not kept in the repository: the GitHub Pages workflow generates and deploys it.
-func writeLookup(m *Mapping, tg *tgExport, path string) error {
+func writeLookup(m *Mapping, tg *tgExport, path string, extras ...lookupExtra) error {
 	ext := m.buildLookup(tg)
+	for _, add := range extras {
+		if err := add(ext); err != nil {
+			return err
+		}
+	}
 	if err := saveJSONCompact(path, ext); err != nil {
 		return err
 	}
