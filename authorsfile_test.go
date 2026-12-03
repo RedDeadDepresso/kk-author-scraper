@@ -151,3 +151,35 @@ func TestDataAuthorsFileIsCanonical(t *testing.T) {
 		t.Fatal("data/authors.json differs from the scraper's own output format")
 	}
 }
+
+func TestFindAllKeepsDifferentPixivAccountsApart(t *testing.T) {
+	ix := newAuthorIndex()
+	a := &fileAuthor{Name: "Panda", Links: []string{"https://www.pixiv.net/users/118750980"}}
+	b := &fileAuthor{Name: "panda", Links: []string{"https://www.pixiv.net/users/79750575"}}
+	ix.add(a)
+	ix.add(b)
+	// the exact spelling decides which account the name belongs to
+	if got := ix.findAll("Panda"); len(got) != 1 || got[0] != a {
+		t.Fatalf("findAll(Panda) = %v, want only the 118750980 entry", got)
+	}
+	if got := ix.findAll("panda"); len(got) != 1 || got[0] != b {
+		t.Fatalf("findAll(panda) = %v, want only the 79750575 entry", got)
+	}
+	// a caller that knows the account picks that entry
+	if got := ix.findAllFor("PANDA", []string{"79750575"}); len(got) != 1 || got[0] != b {
+		t.Fatalf("findAllFor(PANDA, 79750575) = %v, want only the 79750575 entry", got)
+	}
+}
+
+func TestFindAllStillMergesEntriesOfOneAuthor(t *testing.T) {
+	ix := newAuthorIndex()
+	a := &fileAuthor{Name: "Mika", Links: []string{"https://www.pixiv.net/users/1"}}
+	b := &fileAuthor{Name: "mika", Links: []string{"https://www.pixiv.net/users/1"}}
+	c := &fileAuthor{Name: "MIKA"} // no pixiv account: nothing says it is another author
+	ix.add(a)
+	ix.add(b)
+	ix.add(c)
+	if got := ix.findAll("Mika"); len(got) != 3 {
+		t.Fatalf("findAll(Mika) returned %d entries, want 3", len(got))
+	}
+}
