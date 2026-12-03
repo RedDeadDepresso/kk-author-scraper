@@ -367,3 +367,13 @@ func creatorHandles(links []string) []Handle {
 	}
 	return out
 }
+
+// containsString reports whether list holds s.
+func containsString(list []string, s string) bool {
+	for _, v := range list {
+		if v == s {
+			return true
+		}
+	}
+	return false
+}

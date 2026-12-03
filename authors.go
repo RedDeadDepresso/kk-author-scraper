@@ -653,6 +653,30 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			return row.Series[i] < row.Series[j]
 		})
 		rows = append(rows, row)
+
+		// A koikatsucards author tag is only a name: accounts of different people with the
+		// same name end up under one slug. The row above shows one pixiv account (the main
+		// one); every other account of the slug that authors.json does not list for this
+		// author is another author with the same name and gets a row of its own.
+		mainID := strings.TrimPrefix(row.Links.Pixiv, pixivBase+"/users/")
+		var entryIDs []string
+		if entry != nil {
+			entryIDs, _ = pixivRefs(entry.Links)
+		}
+		for _, id := range au.PixivUserIDs {
+			if id == mainID || containsString(entryIDs, id) {
+				continue
+			}
+			other := AuthorRow{
+				Name:   au.Name,
+				Alias:  newAliasSet(au.Name).list,
+				Series: []string{},
+				Links:  AuthorLinks{Pixiv: pixivBase + "/users/" + id},
+			}
+			other.Links.Download.Mega, other.Links.Download.Drive = m.profileFileLinks([]string{id})
+			other.Icon = icon(id)
+			rows = append(rows, other)
+		}
 	}
 
 	// bepis authors with no koikatsucards author; names differing only by case/punctuation are merged
