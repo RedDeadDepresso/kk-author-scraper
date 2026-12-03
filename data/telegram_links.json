@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-02T18:31:00Z",
+  "updated_at": "2026-12-03T01:30:00Z",
   "chats": {
     "c/2549022984": {
-      "last_message_id": 77526,
-      "updated_at": "2026-12-02T18:31:00Z"
+      "last_message_id": 77537,
+      "updated_at": "2026-12-03T01:30:00Z"
     },
     "koikatu_share": {
       "last_message_id": 17880,
-      "updated_at": "2026-12-02T18:30:58Z"
+      "updated_at": "2026-12-03T01:29:59Z"
     },
     "koikatunews": {
-      "last_message_id": 35701,
-      "updated_at": "2026-12-02T18:30:57Z"
+      "last_message_id": 35711,
+      "updated_at": "2026-12-03T01:29:58Z"
     }
   },
   "links": {
@@ -606,6 +606,18 @@
           "message_id": 28039,
           "topic": 1,
           "date": "2025-12-06T06:39:01Z"
+        }
+      ]
+    },
+    "https://gofile.io/d/3uXqYyru": {
+      "url": "https://gofile.io/d/3uXqYyru",
+      "service": "gofile",
+      "sightings": [
+        {
+          "chat": "c/2549022984",
+          "message_id": 77528,
+          "topic": 2372,
+          "date": "2026-12-02T19:35:45Z"
         }
       ]
     },

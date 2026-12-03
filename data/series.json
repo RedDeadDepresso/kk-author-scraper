@@ -838,18 +838,6 @@
     "aliases": []
   },
   {
-    "name": "Aikatsu Stars!",
-    "names": {
-      "en_us": "Aikatsu Stars!",
-      "ja_jp": "アイカツスターズ!",
-      "zh_cn": "偶像活动Stars!",
-      "zh_tw": "偶像活動Stars!"
-    },
-    "aliases": [
-      "偶像學園stars"
-    ]
-  },
-  {
     "name": "Aikatsu! Idol Katsudou!",
     "names": {
       "en_us": "Aikatsu! Idol Katsudou!",
@@ -1522,21 +1510,6 @@
     "aliases": []
   },
   {
-    "name": "Asobot Senki Gokuu",
-    "names": {
-      "en_us": "Asobot Senki Gokuu",
-      "ja_jp": "アソボット戦記五九",
-      "zh_cn": "猴王五九",
-      "zh_tw": "猴王五九"
-    },
-    "aliases": [
-      "monkeytyphoon",
-      "猴王五九远征记",
-      "西游战记",
-      "阿波特战记五九"
-    ]
-  },
-  {
     "name": "Asteroid in Love",
     "names": {
       "en_us": "Asteroid in Love",
@@ -2132,24 +2105,6 @@
     "aliases": [
       "舞武器舞乱伎",
       "舞武器舞亂伎"
-    ]
-  },
-  {
-    "name": "BUILD-DIVIDE -#000000- CODE BLACK",
-    "names": {
-      "en_us": "BUILD-DIVIDE -#000000- CODE BLACK",
-      "ja_jp": "ビルディバイド -#000000-",
-      "zh_cn": "创之界限 -#000000-",
-      "zh_tw": "創之界限 -#000000-"
-    },
-    "aliases": [
-      "000000",
-      "builddivide000000",
-      "builddividecodeblack",
-      "ビルディバイド",
-      "ビルディバイド000000コードブラック",
-      "创之界限",
-      "創之界限"
     ]
   },
   {
@@ -2963,20 +2918,6 @@
     "aliases": []
   },
   {
-    "name": "CESTVS -The Roman Fighter",
-    "names": {
-      "en_us": "CESTVS -The Roman Fighter",
-      "ja_jp": "セスタス -The Roman Fighter-",
-      "zh_cn": "席斯坦 -The Roman Fighter-",
-      "zh_tw": "席斯坦 -The Roman Fighter-"
-    },
-    "aliases": [
-      "theromanfighter",
-      "セスタス",
-      "席斯坦"
-    ]
-  },
-  {
     "name": "CHAINSAW MAN",
     "names": {
       "en_us": "CHAINSAW MAN",
@@ -3110,6 +3051,18 @@
     ]
   },
   {
+    "name": "COMMAND OF BRAVES DAGWON",
+    "names": {
+      "en_us": "COMMAND OF BRAVES DAGWON",
+      "ja_jp": "勇者指令ダグオン",
+      "zh_cn": "勇者指令",
+      "zh_tw": "勇者指令"
+    },
+    "aliases": [
+      "勇者指令dagwon"
+    ]
+  },
+  {
     "name": "COP CRAFT",
     "names": {
       "en_us": "COP CRAFT",
@@ -3157,6 +3110,19 @@
     },
     "aliases": [
       "キュー"
+    ]
+  },
+  {
+    "name": "Caligula -カリギュラ-",
+    "names": {
+      "ja_jp": "Caligula -カリギュラ-",
+      "zh_cn": "卡利古拉",
+      "zh_tw": "卡利古拉"
+    },
+    "aliases": [
+      "caligula",
+      "カリギュラ",
+      "卡里古拉"
     ]
   },
   {
@@ -3820,16 +3786,6 @@
     "aliases": []
   },
   {
-    "name": "DAYS",
-    "names": {
-      "en_us": "DAYS",
-      "ja_jp": "DAYS"
-    },
-    "aliases": [
-      "デイズ"
-    ]
-  },
-  {
     "name": "DEAD MOUNT DEATH PLAY",
     "names": {
       "en_us": "DEAD MOUNT DEATH PLAY",
@@ -3962,6 +3918,20 @@
       "数码兽觉醒节拍",
       "数码宝贝beatbreak",
       "数码宝贝节奏破碎"
+    ]
+  },
+  {
+    "name": "DIGIMON GHOST GAME",
+    "names": {
+      "en_us": "DIGIMON GHOST GAME",
+      "ja_jp": "デジモンゴーストゲーム",
+      "zh_cn": "数码宝贝幽灵游戏",
+      "zh_tw": "數碼寶貝幽靈遊戲"
+    },
+    "aliases": [
+      "dejimongōsutogēmu",
+      "数码兽幽灵游戏",
+      "数码暴龙幽灵游戏"
     ]
   },
   {
@@ -5370,18 +5340,6 @@
     ]
   },
   {
-    "name": "EVANGELION:2.22 YOU CAN (NOT) ADVANCE (BD)",
-    "names": {
-      "en_us": "EVANGELION:2.22 YOU CAN (NOT) ADVANCE (BD)",
-      "ja_jp": "ヱヴァンゲリヲン新劇場版:破",
-      "zh_cn": "福音战士新剧场版：破",
-      "zh_tw": "福音戰士新劇場版：破"
-    },
-    "aliases": [
-      "evangelion20youcannotadvance剧场上映"
-    ]
-  },
-  {
     "name": "Egumi Legacy",
     "names": {
       "en_us": "Egumi Legacy",
@@ -5637,6 +5595,16 @@
       "ja_jp": "ファイナルファンタジーIX",
       "zh_cn": "最终幻想9",
       "zh_tw": "最終幻想9"
+    },
+    "aliases": []
+  },
+  {
+    "name": "FINAL FANTASY V",
+    "names": {
+      "en_us": "FINAL FANTASY V",
+      "ja_jp": "ファイナルファンタジーV",
+      "zh_cn": "最终幻想5",
+      "zh_tw": "最終幻想5"
     },
     "aliases": []
   },
@@ -6147,16 +6115,6 @@
     "aliases": [
       "enennoshouboutai"
     ]
-  },
-  {
-    "name": "Fireball",
-    "names": {
-      "en_us": "Fireball",
-      "ja_jp": "ファイアボール",
-      "zh_cn": "火球",
-      "zh_tw": "火球"
-    },
-    "aliases": []
   },
   {
     "name": "Fireworks",
@@ -7392,16 +7350,6 @@
     ]
   },
   {
-    "name": "Gokujou Seitokai",
-    "names": {
-      "en_us": "Gokujou Seitokai",
-      "ja_jp": "極上生徒会",
-      "zh_cn": "极上生徒会",
-      "zh_tw": "極上生徒會"
-    },
-    "aliases": []
-  },
-  {
     "name": "Golden Kamuy",
     "names": {
       "en_us": "Golden Kamuy",
@@ -7990,6 +7938,19 @@
     "aliases": [
       "haibarakunnotsuyokuteseishunnewgame",
       "灰原君的青春二周目newgame"
+    ]
+  },
+  {
+    "name": "Hajime no Ippo: The Fighting!",
+    "names": {
+      "en_us": "Hajime no Ippo: The Fighting!",
+      "ja_jp": "はじめの一歩",
+      "zh_cn": "第一神拳",
+      "zh_tw": "第一神拳"
+    },
+    "aliases": [
+      "fightingspirit",
+      "はじめの一歩thefighting"
     ]
   },
   {
@@ -8729,20 +8690,6 @@
     ]
   },
   {
-    "name": "Humanity Has Declined",
-    "names": {
-      "en_us": "Humanity Has Declined",
-      "ja_jp": "人類は衰退しました",
-      "zh_cn": "人类衰退之后",
-      "zh_tw": "人類衰退之後"
-    },
-    "aliases": [
-      "人类衰退以后",
-      "人衰退",
-      "人退"
-    ]
-  },
-  {
     "name": "Hyakko",
     "names": {
       "en_us": "Hyakko",
@@ -8788,18 +8735,6 @@
     },
     "aliases": [
       "冰果"
-    ]
-  },
-  {
-    "name": "I Can't Understand What My Husband Is Saying",
-    "names": {
-      "en_us": "I Can't Understand What My Husband Is Saying",
-      "ja_jp": "旦那が何を言っているかわからない件",
-      "zh_cn": "关于完全听不懂老公在说什么的事",
-      "zh_tw": "關於完全聽不懂老公在說什麼的事"
-    },
-    "aliases": [
-      "关公说事"
     ]
   },
   {
@@ -9261,14 +9196,6 @@
     ]
   },
   {
-    "name": "Infini-T Force",
-    "names": {
-      "en_us": "Infini-T Force",
-      "ja_jp": "Infini-T Force"
-    },
-    "aliases": []
-  },
-  {
     "name": "Infinite Stratos",
     "names": {
       "en_us": "Infinite Stratos",
@@ -9462,6 +9389,20 @@
       "攀岩",
       "攀岩少女",
       "攀巖"
+    ]
+  },
+  {
+    "name": "Izetta, Die Letzte Hexe",
+    "names": {
+      "en_us": "Izetta, Die Letzte Hexe",
+      "ja_jp": "終末のイゼッタ",
+      "zh_cn": "终末的伊泽塔",
+      "zh_tw": "終末的伊澤塔"
+    },
+    "aliases": [
+      "izettathelastwitch",
+      "shuumatsunoizetta",
+      "イゼッタフィーネ"
     ]
   },
   {
@@ -10424,19 +10365,6 @@
     "aliases": []
   },
   {
-    "name": "Koi wa Ameagari no You ni",
-    "names": {
-      "en_us": "Koi wa Ameagari no You ni",
-      "ja_jp": "恋は雨上がりのように",
-      "zh_cn": "恋如雨止",
-      "zh_tw": "戀如雨止"
-    },
-    "aliases": [
-      "aftertherain",
-      "爱在雨过天晴时"
-    ]
-  },
-  {
     "name": "Kokoro Connect",
     "names": {
       "en_us": "Kokoro Connect",
@@ -10461,18 +10389,6 @@
     },
     "aliases": [
       "komisanwakomyushoudesu"
-    ]
-  },
-  {
-    "name": "Komori-san wa Kotowarenai",
-    "names": {
-      "en_us": "Komori-san wa Kotowarenai",
-      "ja_jp": "小森さんは断れない！",
-      "zh_cn": "小森同学拒绝不了！",
-      "zh_tw": "小森同學拒絕不了！"
-    },
-    "aliases": [
-      "小森拒不了"
     ]
   },
   {
@@ -10538,6 +10454,18 @@
     },
     "aliases": [
       "钢铁神杰克"
+    ]
+  },
+  {
+    "name": "Kotoura-San",
+    "names": {
+      "en_us": "Kotoura-San",
+      "ja_jp": "琴浦さん",
+      "zh_cn": "琴浦小姐",
+      "zh_tw": "琴浦小姐"
+    },
+    "aliases": [
+      "琴浦桑"
     ]
   },
   {
@@ -10734,19 +10662,6 @@
     ]
   },
   {
-    "name": "LIVE A LIVE",
-    "names": {
-      "en_us": "LIVE A LIVE",
-      "ja_jp": "LIVE A LIVE",
-      "zh_cn": "时空勇士",
-      "zh_tw": "時空勇士"
-    },
-    "aliases": [
-      "ライブアライブ",
-      "狂飆騎士"
-    ]
-  },
-  {
     "name": "LONGRIDERS!",
     "names": {
       "en_us": "LONGRIDERS!",
@@ -10796,18 +10711,6 @@
     },
     "aliases": [
       "honoonolabyrinth"
-    ]
-  },
-  {
-    "name": "Labyrinth of Refrain: Coven of Dusk",
-    "names": {
-      "en_us": "Labyrinth of Refrain: Coven of Dusk",
-      "ja_jp": "ルフランの地下迷宮と魔女ノ旅団",
-      "zh_cn": "鲁弗兰的地下迷宫与魔女的旅团",
-      "zh_tw": "魯弗蘭的地下迷宮與魔女的旅團"
-    },
-    "aliases": [
-      "covenandlabyrinthofrefrain"
     ]
   },
   {
@@ -10958,6 +10861,16 @@
       "烧窑的话也要马克杯",
       "电视动画实拍如果烧陶的话也做个马克杯吧"
     ]
+  },
+  {
+    "name": "Let’s go KAIKIGUMI",
+    "names": {
+      "en_us": "Let’s go KAIKIGUMI",
+      "ja_jp": "レッツゴー怪奇組",
+      "zh_cn": "Let's Go 怪奇组",
+      "zh_tw": "Let's Go 怪奇組"
+    },
+    "aliases": []
   },
   {
     "name": "Level 1 Demon Lord and One Room Hero",
@@ -11806,18 +11719,6 @@
     ]
   },
   {
-    "name": "MYSTERIOUS JOKER",
-    "names": {
-      "en_us": "MYSTERIOUS JOKER",
-      "ja_jp": "怪盗ジョーカー",
-      "zh_cn": "怪盗Joker",
-      "zh_tw": "怪盜Joker"
-    },
-    "aliases": [
-      "怪盜喬克"
-    ]
-  },
-  {
     "name": "Maburaho",
     "names": {
       "en_us": "Maburaho",
@@ -12518,21 +12419,6 @@
       "kobayashisanchinomeidoragon",
       "小林家的女仆龙",
       "小林家的妹抖龙"
-    ]
-  },
-  {
-    "name": "Miss Kobayashi's Dragon Maid S",
-    "names": {
-      "en_us": "Miss Kobayashi's Dragon Maid S",
-      "ja_jp": "小林さんちのメイドラゴンS",
-      "zh_cn": "小林家的龙女仆S",
-      "zh_tw": "小林家的龍女僕S"
-    },
-    "aliases": [
-      "kobayashisanchinomaidragons",
-      "小林家的女仆龙s",
-      "小林家的妹抖龙s",
-      "小林家的龙女仆第二季"
     ]
   },
   {
@@ -13578,16 +13464,6 @@
       "魔法先生涅吉",
       "魔葱"
     ]
-  },
-  {
-    "name": "Nekogami Yaoyorozu",
-    "names": {
-      "en_us": "Nekogami Yaoyorozu",
-      "ja_jp": "猫神やおよろず",
-      "zh_cn": "猫神八百万",
-      "zh_tw": "貓神八百萬"
-    },
-    "aliases": []
   },
   {
     "name": "Neon Genesis Evangelion",
@@ -14921,6 +14797,16 @@
     "aliases": []
   },
   {
+    "name": "Pokémon Scarlet",
+    "names": {
+      "en_us": "Pokémon Scarlet",
+      "ja_jp": "ポケットモンスター スカーレット",
+      "zh_cn": "宝可梦 朱",
+      "zh_tw": "寶可夢 朱"
+    },
+    "aliases": []
+  },
+  {
     "name": "Polyphonica",
     "names": {
       "en_us": "Polyphonica",
@@ -14977,19 +14863,6 @@
       "zh_tw": "飛天小女警Z"
     },
     "aliases": []
-  },
-  {
-    "name": "Pretty Guardian Sailor Moon Crystal",
-    "names": {
-      "en_us": "Pretty Guardian Sailor Moon Crystal",
-      "ja_jp": "美少女戦士セーラームーンCrystal",
-      "zh_cn": "美少女战士Crystal",
-      "zh_tw": "美少女戰士Crystal"
-    },
-    "aliases": [
-      "美少女战士sailormooncrystal黑暗王国篇",
-      "美少女戦士セーラームーンcrystalダークキングダム編"
-    ]
   },
   {
     "name": "Prima Doll",
@@ -16446,19 +16319,6 @@
     ]
   },
   {
-    "name": "SHOW BY ROCK!! Mashumairesh!!",
-    "names": {
-      "en_us": "SHOW BY ROCK!! Mashumairesh!!",
-      "ja_jp": "SHOW BY ROCK!! ましゅまいれっしゅ!!",
-      "zh_cn": "SHOW BY ROCK!! Mashumairesh!!",
-      "zh_tw": "SHOW BY ROCK!! Mashumairesh!!"
-    },
-    "aliases": [
-      "showbyrock第三季",
-      "摇滚少女活力棉花糖"
-    ]
-  },
-  {
     "name": "SHUFFLE!",
     "names": {
       "en_us": "SHUFFLE!",
@@ -16878,6 +16738,18 @@
     ]
   },
   {
+    "name": "SYMPHOGEAR AXZ",
+    "names": {
+      "en_us": "SYMPHOGEAR AXZ",
+      "ja_jp": "戦姫絶唱シンフォギアAXZ",
+      "zh_cn": "战姬绝唱SYMPHOGEAR AXZ",
+      "zh_tw": "戰姬絕唱SYMPHOGEAR AXZ"
+    },
+    "aliases": [
+      "senkizesshōsymphogearaxz"
+    ]
+  },
+  {
     "name": "SYNDUALITY Noir",
     "names": {
       "en_us": "SYNDUALITY Noir",
@@ -16949,19 +16821,6 @@
       "zh_tw": "美少女戰士"
     },
     "aliases": []
-  },
-  {
-    "name": "Sailor Moon Crystal",
-    "names": {
-      "en_us": "Sailor Moon Crystal",
-      "ja_jp": "美少女戦士セーラームーンCrystal 第2期",
-      "zh_cn": "美少女战士Crystal 第二季",
-      "zh_tw": "美少女戰士Crystal 第二季"
-    },
-    "aliases": [
-      "美少女战士sailormooncrystal黑色月亮篇",
-      "美少女戦士セーラームーンcrystalブラックムーン編"
-    ]
   },
   {
     "name": "Sailor Moon S",
@@ -17078,18 +16937,6 @@
     },
     "aliases": [
       "thepetgirlofsakurasou"
-    ]
-  },
-  {
-    "name": "Samurai Pizza Cats",
-    "names": {
-      "en_us": "Samurai Pizza Cats",
-      "ja_jp": "キャッ党忍伝てやんでえ",
-      "zh_cn": "忍者猫",
-      "zh_tw": "忍者貓"
-    },
-    "aliases": [
-      "功夫猫党"
     ]
   },
   {
@@ -17255,16 +17102,6 @@
     "aliases": [
       "kuzunohonkai"
     ]
-  },
-  {
-    "name": "Secret of Mana",
-    "names": {
-      "en_us": "Secret of Mana",
-      "ja_jp": "聖剣伝説2",
-      "zh_cn": "圣剑传说2",
-      "zh_tw": "聖劍傳說2"
-    },
-    "aliases": []
   },
   {
     "name": "Secrets of the Silent Witch",
@@ -17536,6 +17373,18 @@
       "kerorogunsō",
       "sergeantfrog",
       "青蛙军曹"
+    ]
+  },
+  {
+    "name": "Shadow of the Colossus",
+    "names": {
+      "en_us": "Shadow of the Colossus",
+      "ja_jp": "ワンダと巨像",
+      "zh_cn": "汪达与巨像",
+      "zh_tw": "汪達與巨像"
+    },
+    "aliases": [
+      "旺达与巨像"
     ]
   },
   {
@@ -18141,19 +17990,6 @@
     },
     "aliases": [
       "灵魂黑客2"
-    ]
-  },
-  {
-    "name": "Sound of the Sky",
-    "names": {
-      "en_us": "Sound of the Sky",
-      "ja_jp": "ソ・ラ・ノ・ヲ・ト",
-      "zh_cn": "空之音",
-      "zh_tw": "空之音"
-    },
-    "aliases": [
-      "soranooto",
-      "soranowoto"
     ]
   },
   {
@@ -18836,6 +18672,19 @@
     ]
   },
   {
+    "name": "TO THE ABANDONED SACRED BEASTS",
+    "names": {
+      "en_us": "TO THE ABANDONED SACRED BEASTS",
+      "ja_jp": "かつて神だった獣たちへ",
+      "zh_cn": "致曾为神之众兽",
+      "zh_tw": "致曾為神之眾獸"
+    },
+    "aliases": [
+      "katsutekamidattakemonotachie",
+      "猎兽神兵"
+    ]
+  },
+  {
     "name": "TOKYO RAVENS",
     "names": {
       "en_us": "TOKYO RAVENS",
@@ -18845,18 +18694,6 @@
     },
     "aliases": [
       "东京乌鸦"
-    ]
-  },
-  {
-    "name": "TOKYO UNDERGROUND",
-    "names": {
-      "en_us": "TOKYO UNDERGROUND",
-      "ja_jp": "東京アンダーグラウンド",
-      "zh_cn": "东京地下城",
-      "zh_tw": "東京地下城"
-    },
-    "aliases": [
-      "东京地底奇兵"
     ]
   },
   {
@@ -19340,18 +19177,6 @@
       "zh_tw": "天地無用! GXP"
     },
     "aliases": []
-  },
-  {
-    "name": "Tenchi Souzou Design bu",
-    "names": {
-      "en_us": "Tenchi Souzou Design bu",
-      "ja_jp": "天地創造デザイン部",
-      "zh_cn": "天地创造设计部",
-      "zh_tw": "天地創造設計部"
-    },
-    "aliases": [
-      "heavensdesignteam"
-    ]
   },
   {
     "name": "Tengoku Daimakyo",
@@ -22378,6 +22203,23 @@
     ]
   },
   {
+    "name": "Wakaokami wa Shougakusei!",
+    "names": {
+      "en_us": "Wakaokami wa Shougakusei!",
+      "ja_jp": "若おかみは小学生！",
+      "zh_cn": "年轻老板娘是小学生！",
+      "zh_tw": "年輕老闆娘是小學生！"
+    },
+    "aliases": [
+      "小学生老板娘",
+      "温泉屋小女将",
+      "温泉屋小女管家b站爱奇艺优酷",
+      "温泉屋小老板娘",
+      "温泉屋少掌柜",
+      "温泉屋的小老板娘"
+    ]
+  },
+  {
     "name": "Walkure Romanze",
     "names": {
       "en_us": "Walkure Romanze",
@@ -22910,20 +22752,6 @@
     },
     "aliases": [
       "ゼノギアス"
-    ]
-  },
-  {
-    "name": "YAIBA: Samurai Legend",
-    "names": {
-      "en_us": "YAIBA: Samurai Legend",
-      "ja_jp": "真･侍伝 YAIBA",
-      "zh_cn": "真･武士传 剑勇传说",
-      "zh_tw": "真･武士傳 劍勇傳說"
-    },
-    "aliases": [
-      "shinsamuraidenyaiba",
-      "yaiba",
-      "城市风云儿"
     ]
   },
   {
@@ -25013,18 +24841,6 @@
     ]
   },
   {
-    "name": "トリコ",
-    "names": {
-      "ja_jp": "トリコ",
-      "zh_cn": "美食的俘虏",
-      "zh_tw": "美食的俘虜"
-    },
-    "aliases": [
-      "為食獵人",
-      "美食猎人toriko"
-    ]
-  },
-  {
     "name": "ドロロンえん魔くん",
     "names": {
       "ja_jp": "ドロロンえん魔くん",
@@ -25232,17 +25048,6 @@
       "zh_tw": "妙手小廚師"
     },
     "aliases": []
-  },
-  {
-    "name": "ムシウタ",
-    "names": {
-      "ja_jp": "ムシウタ",
-      "zh_cn": "虫之歌",
-      "zh_tw": "蟲之歌"
-    },
-    "aliases": [
-      "虫歌"
-    ]
   },
   {
     "name": "ムルシエラゴ",
@@ -25547,6 +25352,15 @@
       "ja_jp": "勇者王ガオガイガーFINAL",
       "zh_cn": "勇者王GaoGaiGar Final",
       "zh_tw": "勇者王GaoGaiGar Final"
+    },
+    "aliases": []
+  },
+  {
+    "name": "勇者警察ジェイデッカー",
+    "names": {
+      "ja_jp": "勇者警察ジェイデッカー",
+      "zh_cn": "勇者警察",
+      "zh_tw": "勇者警察"
     },
     "aliases": []
   },
@@ -25898,6 +25712,17 @@
     "aliases": []
   },
   {
+    "name": "彼女がセパレートをまとう理由",
+    "names": {
+      "ja_jp": "彼女がセパレートをまとう理由",
+      "zh_cn": "女友穿上两截式的原因",
+      "zh_tw": "女友穿上兩截式的原因"
+    },
+    "aliases": [
+      "カノセパ"
+    ]
+  },
+  {
     "name": "彼女催眠",
     "names": {
       "ja_jp": "彼女催眠"
@@ -26174,6 +25999,17 @@
       "zh_tw": "武裝神姬"
     },
     "aliases": []
+  },
+  {
+    "name": "武装錬金",
+    "names": {
+      "ja_jp": "武装錬金",
+      "zh_cn": "武装炼金",
+      "zh_tw": "武裝鍊金"
+    },
+    "aliases": [
+      "武裝煉金"
+    ]
   },
   {
     "name": "波打際のむろみさん",
@@ -26556,15 +26392,6 @@
     "aliases": []
   },
   {
-    "name": "蒼天の拳",
-    "names": {
-      "ja_jp": "蒼天の拳",
-      "zh_cn": "苍天之拳",
-      "zh_tw": "蒼天之拳"
-    },
-    "aliases": []
-  },
-  {
     "name": "蒼穹のファフナー",
     "names": {
       "ja_jp": "蒼穹のファフナー",
@@ -26859,6 +26686,15 @@
     "aliases": [
       "まじぽか"
     ]
+  },
+  {
+    "name": "鍋に弾丸を受けながら",
+    "names": {
+      "ja_jp": "鍋に弾丸を受けながら",
+      "zh_cn": "用锅子挡子弹的同时",
+      "zh_tw": "用鍋子擋子彈的同時"
+    },
+    "aliases": []
   },
   {
     "name": "陰陽大戦記",
