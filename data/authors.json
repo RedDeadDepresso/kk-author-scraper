@@ -4201,9 +4201,11 @@
     }
   },
   {
-    "name": "Chris",
+    "name": "Chris2",
     "telegram": [],
-    "alias": [],
+    "alias": [
+      "chrisflandre"
+    ],
     "series": [
       "Honkai: Star Rail",
       "Genshin Impact",
@@ -4231,7 +4233,7 @@
       "Sangonomiya Kokomi": "珊瑚宮心海"
     },
     "isRecommended": false,
-    "inSceneArchive": true,
+    "inSceneArchive": false,
     "makesScenes": true,
     "favorited": 2778,
     "icon": "https://pawchive.pw/icons/fanbox/35768952",
@@ -10597,7 +10599,7 @@
       "Arpeggio of Blue Steel -Ars Nova-": "蒼き鋼のアルペジオ",
       "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World": "転生貴族、鑑定スキルで成り上がる",
       "Azur Lane": "AzurLane",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "BLACK CAT": "BLACKCAT",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
@@ -71273,59 +71275,6 @@
     }
   },
   {
-    "name": "Eros",
-    "telegram": [],
-    "alias": [],
-    "series": [
-      "Honkai: Star Rail",
-      "Genshin Impact",
-      "VTubers",
-      "Blue Archive",
-      "Wuthering Waves",
-      "Zenless Zone Zero",
-      "Azur Lane",
-      "Comic Girls",
-      "Kaguya-sama: Love Is War",
-      "Umamusume: Pretty Derby"
-    ],
-    "seriesTags": {
-      "Azur Lane": "アズールレーン",
-      "Blue Archive": "ブルーアーカイブ",
-      "Comic Girls": "こみっくがーるず",
-      "Genshin Impact": "原神",
-      "Honkai: Star Rail": "崩壊スターレイル",
-      "Kaguya-sama: Love Is War": "かぐや様は告らせたい",
-      "Umamusume: Pretty Derby": "ウマ娘プリティーダービー",
-      "VTubers": "VTuber",
-      "Wuthering Waves": "鸣潮",
-      "Zenless Zone Zero": "ゼンレスゾーンゼロ"
-    },
-    "characters": [
-      "Huohuo"
-    ],
-    "characterTags": {
-      "Huohuo": "フォフォ"
-    },
-    "isRecommended": false,
-    "inSceneArchive": false,
-    "makesScenes": true,
-    "favorited": 0,
-    "icon": "https://i.pximg.net/user-profile/img/2024/04/25/04/06/39/25805264_c37fcdb46c143aa228f05e6a5bf7440e_170.jpg",
-    "banner": "",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/28009976",
-      "download": {
-        "mega": "https://mega.nz/folder/KyxyGYTa#tbsV-JP507LTZEYIyoYrYA",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Eros",
-      "koikatsucards": "https://koikatsucards.com/search?author=author-eros"
-    }
-  },
-  {
     "name": "Hitori",
     "telegram": [
       "#hitori"
@@ -73092,6 +73041,59 @@
       "pawchive": "",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Envenenad0",
       "koikatsucards": "https://koikatsucards.com/search?author=author-envenenad0"
+    }
+  },
+  {
+    "name": "Eros2",
+    "telegram": [],
+    "alias": [],
+    "series": [
+      "Honkai: Star Rail",
+      "Genshin Impact",
+      "VTubers",
+      "Blue Archive",
+      "Wuthering Waves",
+      "Zenless Zone Zero",
+      "Azur Lane",
+      "Comic Girls",
+      "Kaguya-sama: Love Is War",
+      "Umamusume: Pretty Derby"
+    ],
+    "seriesTags": {
+      "Azur Lane": "アズールレーン",
+      "Blue Archive": "ブルーアーカイブ",
+      "Comic Girls": "こみっくがーるず",
+      "Genshin Impact": "原神",
+      "Honkai: Star Rail": "崩壊スターレイル",
+      "Kaguya-sama: Love Is War": "かぐや様は告らせたい",
+      "Umamusume: Pretty Derby": "ウマ娘プリティーダービー",
+      "VTubers": "VTuber",
+      "Wuthering Waves": "鸣潮",
+      "Zenless Zone Zero": "ゼンレスゾーンゼロ"
+    },
+    "characters": [
+      "Huohuo"
+    ],
+    "characterTags": {
+      "Huohuo": "フォフォ"
+    },
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": true,
+    "favorited": 0,
+    "icon": "https://i.pximg.net/user-profile/img/2024/04/25/04/06/39/25805264_c37fcdb46c143aa228f05e6a5bf7440e_170.jpg",
+    "banner": "",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/28009976",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Eros",
+      "koikatsucards": "https://koikatsucards.com/search?author=author-eros"
     }
   },
   {
@@ -81739,6 +81741,69 @@
     }
   },
   {
+    "name": "Eros2",
+    "telegram": [],
+    "alias": [],
+    "series": [
+      "Fate/stay night",
+      "捏造トラップ -NTR-",
+      "Fate/Grand Order -First Order-",
+      "BLEACH",
+      "Fate/Grand Order",
+      "My Dress-Up Darling",
+      "Zenless Zone Zero",
+      "Ookami to Koushinryou"
+    ],
+    "seriesTags": {
+      "BLEACH": "ブリーチ",
+      "Fate/Grand Order": "FGO",
+      "Fate/Grand Order -First Order-": "Fate/GrandOrder",
+      "Fate/stay night": "Fate/staynight",
+      "My Dress-Up Darling": "着せ恋",
+      "Ookami to Koushinryou": "狼と香辛料",
+      "Zenless Zone Zero": "ゼンレスゾーンゼロ",
+      "捏造トラップ -NTR-": "NTR"
+    },
+    "characters": [
+      "Matou, Sakura",
+      "Toosaka, Rin",
+      "Matou, Shinji",
+      "Altria Pendragon (Fate/stay night)",
+      "Gilgamesh",
+      "Emiya, Shirou",
+      "Shihouin, Yoruichi",
+      "Mash Kyrielight"
+    ],
+    "characterTags": {
+      "Altria Pendragon (Fate/stay night)": "アルトリア・ペンドラゴン",
+      "Emiya, Shirou": "衛宮士郎",
+      "Gilgamesh": "ギルガメッシュ",
+      "Mash Kyrielight": "マシュ・キリエライト",
+      "Matou, Sakura": "間桐桜",
+      "Matou, Shinji": "間桐慎二",
+      "Shihouin, Yoruichi": "四楓院夜一",
+      "Toosaka, Rin": "遠坂凛"
+    },
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "https://i.pximg.net/user-profile/img/2025/10/25/09/45/24/28057135_59d7da23a2adc1a46c49073794d8808c_170.jpg",
+    "banner": "",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/85020547",
+      "download": {
+        "mega": "https://mega.nz/folder/KyxyGYTa#tbsV-JP507LTZEYIyoYrYA",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "",
+      "koikatsucards": ""
+    }
+  },
+  {
     "name": "EtcaRepha",
     "telegram": [],
     "alias": [],
@@ -88609,6 +88674,61 @@
       },
       "pawchive": "",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=OVERMAN",
+      "koikatsucards": ""
+    }
+  },
+  {
+    "name": "Owl",
+    "telegram": [
+      "#Owl"
+    ],
+    "alias": [],
+    "series": [
+      "Genshin Impact",
+      "Honkai: Star Rail"
+    ],
+    "seriesTags": {
+      "Genshin Impact": "原神",
+      "Honkai: Star Rail": "崩壊スターレイル"
+    },
+    "characters": [
+      "Hakurei, Reimu",
+      "Remilia, Sukāretto",
+      "Flandre Scarlet",
+      "Konpaku, Youmu",
+      "Izayoi, Sakuya",
+      "Kirisame, Marisa",
+      "Alice Margatroid",
+      "Shameimaru, Aya",
+      "Patchouli Knowledge"
+    ],
+    "characterTags": {
+      "Alice Margatroid": "アリス・マーガトロイド",
+      "Flandre Scarlet": "フランドール・スカーレット",
+      "Hakurei, Reimu": "博麗霊夢",
+      "Izayoi, Sakuya": "十六夜咲夜",
+      "Kirisame, Marisa": "霧雨魔理沙",
+      "Konpaku, Youmu": "魂魄妖夢",
+      "Patchouli Knowledge": "パチュリー・ノーレッジ",
+      "Remilia, Sukāretto": "レミリア・スカーレット",
+      "Shameimaru, Aya": "射命丸文"
+    },
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "https://i.pximg.net/user-profile/img/2025/12/04/20/39/38/28216797_054c02464c3fa1f38fb2bf382fd36b7f_170.png",
+    "banner": "",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/20641842",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "",
       "koikatsucards": ""
     }
   },
@@ -95598,7 +95718,7 @@
       "SWORD ART ONLINE": "ソードアート・オンライン",
       "Saint Cecilia and Pastor Lawrence": "白聖女と黒牧師",
       "Saving 80,000 Gold in Another World for my Retirement": "老後に備えて異世界で8万枚の金貨を貯めます",
-      "Sound!Euphonium": "響け!ユーフォニアム",
+      "Sound!Euphonium": "響け!ユーフォニアム2",
       "Sword Oratoria": "ソード・オラトリア",
       "TOOOOOO MANY LOSING HEROINES": "負けヒロインが多すぎる!",
       "That Time I Got Reincarnated as a Slime": "転生したらスライムだった件",

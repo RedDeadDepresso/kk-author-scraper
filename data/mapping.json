@@ -1,6 +1,6 @@
 {
   "newest_post": "143080849",
-  "updated_at": "2026-12-03T02:36:57Z",
+  "updated_at": "2026-12-03T03:15:35Z",
   "posts": {
     "100103318": {
       "pixiv_id": "100103318",
@@ -42070,8 +42070,7 @@
       "slug": "author-eros",
       "koikatsu_url": "https://koikatsucards.com/search?author=author-eros",
       "pixiv_user_ids": [
-        "28009976",
-        "85020547"
+        "28009976"
       ],
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/28009976",
@@ -44939,9 +44938,6 @@
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/107782781",
         "https://www.pixiv.net/users/20641842"
-      ],
-      "creator_links": [
-        "https://www.patreon.com/user?u=106214407"
       ],
       "bepis": [
         {
@@ -52392,7 +52388,7 @@
         "url": "https://pawchive.pw/patreon/user/106214407",
         "name": "Owl",
         "favorited": 388,
-        "match": "link",
+        "match": "name",
         "candidates": [
           {
             "service": "patreon",
@@ -52400,7 +52396,7 @@
             "url": "https://pawchive.pw/patreon/user/106214407",
             "name": "Owl",
             "favorited": 388,
-            "match": "link"
+            "match": "name"
           },
           {
             "service": "fanbox",
@@ -57814,19 +57810,6 @@
       "sources": [
         "authors.json",
         "pixiv_api"
-      ]
-    },
-    "85020547": {
-      "id": "85020547",
-      "url": "https://www.pixiv.net/users/85020547",
-      "author_slugs": [
-        "author-eros"
-      ],
-      "koikatsu_author_urls": [
-        "https://koikatsucards.com/search?author=author-eros"
-      ],
-      "sources": [
-        "authors.json"
       ]
     },
     "85088086": {
@@ -87400,7 +87383,7 @@
     "Allithean": {
       "name": "Allithean",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Allithean",
-      "card_count": 904,
+      "card_count": 906,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -94679,7 +94662,7 @@
     "DPB": {
       "name": "DPB",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=DPB",
-      "card_count": 1130,
+      "card_count": 1133,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-dpb"
       ],
@@ -98187,7 +98170,7 @@
     "Evaan": {
       "name": "Evaan",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Evaan",
-      "card_count": 5976,
+      "card_count": 5979,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -106365,7 +106348,7 @@
     "Kid Kaos": {
       "name": "Kid Kaos",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Kid%20Kaos",
-      "card_count": 781,
+      "card_count": 782,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -113495,7 +113478,7 @@
     "Nakadashi": {
       "name": "Nakadashi",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Nakadashi",
-      "card_count": 42,
+      "card_count": 45,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -118261,7 +118244,7 @@
     "R[OH]ss": {
       "name": "R[OH]ss",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=R%5BOH%5Dss",
-      "card_count": 2623,
+      "card_count": 2625,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-rohss"
       ],
@@ -134108,7 +134091,7 @@
     "higashi": {
       "name": "higashi",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=higashi",
-      "card_count": 54,
+      "card_count": 57,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-unknown-16"
       ],
@@ -135530,7 +135513,7 @@
     "kyonko": {
       "name": "kyonko",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=kyonko",
-      "card_count": 273,
+      "card_count": 278,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-unknown-17"
       ],
@@ -138129,7 +138112,7 @@
     "rurri00": {
       "name": "rurri00",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=rurri00",
-      "card_count": 90,
+      "card_count": 91,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-rurri"
       ],
@@ -142191,7 +142174,7 @@
     "マキス": {
       "name": "マキス",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=%E3%83%9E%E3%82%AD%E3%82%B9",
-      "card_count": 372,
+      "card_count": 373,
       "koikatsu_author_urls": [
         "https://koikatsucards.com/search?author=author-unknown-20"
       ],
@@ -144038,7 +144021,7 @@
     "鸢": {
       "name": "鸢",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=%E9%B8%A2",
-      "card_count": 268,
+      "card_count": 270,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
