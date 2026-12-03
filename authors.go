@@ -564,9 +564,9 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 	// authors.json entries that already have a row (matched by name/alias or by pixiv account)
 	usedEntries := map[*fileAuthor]bool{}
 	knownPixiv := map[string]bool{}
-	markUsed := func(name string) {
+	markUsed := func(name string, ids ...string) {
 		if a.fileIdx != nil {
-			for _, e := range a.fileIdx.findAll(name) {
+			for _, e := range a.fileIdx.findAllFor(name, ids) {
 				usedEntries[e] = true
 			}
 		}
@@ -580,7 +580,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 
 	for _, slug := range slugs {
 		au := m.Authors[slug]
-		markUsed(au.Name)
+		markUsed(au.Name, au.PixivUserIDs...)
 		for _, id := range au.PixivUserIDs {
 			knownPixiv[id] = true
 		}
@@ -733,15 +733,10 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 	sort.Strings(keys)
 	for _, k := range keys {
 		names := m.bepisByCards(groups[k])
-		for _, n := range names {
-			markUsed(n)
-		}
-		// a single matching authors.json entry that only knows the bepis name as an alias
-		// (the author was renamed) decides the name; a bepis name that matches the entry's own
-		// name keeps its bepis spelling. The bepis names become aliases.
-		rowName := names[0]
+		// the authors.json entries of the group; entries of another pixiv account are other
+		// authors with the same name: they are not merged into this row and keep their own
+		var entries []*fileAuthor
 		if a.fileIdx != nil {
-			var entries []*fileAuthor
 			for _, n := range names {
 				for _, e := range a.fileIdx.findAll(n) {
 					dup := false
@@ -753,6 +748,16 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 					}
 				}
 			}
+			entries = sameAuthor(entries, nil, names...)
+			for _, e := range entries {
+				usedEntries[e] = true
+			}
+		}
+		// a single matching authors.json entry that only knows the bepis name as an alias
+		// (the author was renamed) decides the name; a bepis name that matches the entry's own
+		// name keeps its bepis spelling. The bepis names become aliases.
+		rowName := names[0]
+		if a.fileIdx != nil {
 			if len(entries) == 1 && strings.TrimSpace(entries[0].Name) != "" {
 				sameName := false
 				for _, n := range names {
@@ -775,16 +780,14 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 		}
 		if a.fileIdx != nil { // keep what the file already has for this author: names, aliases, pixiv account
 			var ids, entryLinks []string
-			for _, n := range names {
-				for _, e := range a.fileIdx.findAll(n) {
-					aliases.add(e.Name)
-					for _, al := range e.Alias {
-						aliases.add(al)
-					}
-					u, _ := pixivRefs(e.Links)
-					ids = append(ids, u...)
-					entryLinks = append(entryLinks, e.Links...)
+			for _, e := range entries {
+				aliases.add(e.Name)
+				for _, al := range e.Alias {
+					aliases.add(al)
 				}
+				u, _ := pixivRefs(e.Links)
+				ids = append(ids, u...)
+				entryLinks = append(entryLinks, e.Links...)
 			}
 			if len(ids) > 0 {
 				row.Links.Pixiv = pixivBase + "/users/" + ids[0]

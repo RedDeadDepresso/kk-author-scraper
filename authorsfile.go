@@ -53,6 +53,79 @@ func (r *AuthorRow) accountLinks() []string {
 	return links
 }
 
+// pixivIDs returns the pixiv account ids found in the links of the entry.
+func (e *fileAuthor) pixivIDs() []string {
+	users, _ := pixivRefs(e.Links)
+	return users
+}
+
+// sameAccount reports whether two entries can be the same author as far as their pixiv
+// accounts tell: true when either has no pixiv account (nothing says they differ) or when
+// they share one. Two entries with the same name but different pixiv accounts are different
+// authors.
+func sameAccount(a, b *fileAuthor) bool {
+	ia, ib := a.pixivIDs(), b.pixivIDs()
+	if len(ia) == 0 || len(ib) == 0 {
+		return true
+	}
+	for _, x := range ia {
+		for _, y := range ib {
+			if x == y {
+				return true
+			}
+		}
+	}
+	return false
+}
+
+// sameAuthor keeps, out of entries that matched one name, only those that can be the same
+// author: the entries of other pixiv accounts are dropped, so they keep their own row
+// instead of being merged into another author's. The account that stays is the one with a pixiv
+// id from ids, else the one whose entry name is exactly one of names, else the first with
+// a pixiv account. Entries without a pixiv account are never told apart.
+func sameAuthor(entries []*fileAuthor, ids []string, names ...string) []*fileAuthor {
+	if len(entries) < 2 {
+		return entries
+	}
+	var lead *fileAuthor
+	choose := func(ok func(e *fileAuthor) bool) {
+		for _, e := range entries {
+			if lead == nil && len(e.pixivIDs()) > 0 && ok(e) {
+				lead = e
+			}
+		}
+	}
+	choose(func(e *fileAuthor) bool {
+		for _, id := range e.pixivIDs() {
+			for _, want := range ids {
+				if id == want {
+					return true
+				}
+			}
+		}
+		return false
+	})
+	choose(func(e *fileAuthor) bool {
+		for _, n := range names {
+			if strings.TrimSpace(e.Name) == strings.TrimSpace(n) {
+				return true
+			}
+		}
+		return false
+	})
+	choose(func(e *fileAuthor) bool { return true })
+	if lead == nil { // none of them has a pixiv account
+		return entries
+	}
+	var out []*fileAuthor
+	for _, e := range entries {
+		if e == lead || sameAccount(e, lead) {
+			out = append(out, e)
+		}
+	}
+	return out
+}
+
 // authorIndex looks up authors.json entries by normalized name or alias.
 type authorIndex struct {
 	byName  map[string][]*fileAuthor
@@ -146,8 +219,16 @@ func (ix *authorIndex) find(name string) (entry *fileAuthor, ambiguous bool) {
 }
 
 // findAll is like find but returns every entry of the best matching tier, so callers
-// can tell which entries a name touches even when the match is ambiguous.
+// can tell which entries a name touches even when the match is ambiguous. Entries of the
+// same name but a different pixiv account are other authors: only the entries of one account
+// are returned (see sameAuthor).
 func (ix *authorIndex) findAll(name string) []*fileAuthor {
+	return ix.findAllFor(name, nil)
+}
+
+// findAllFor is findAll for a caller that already knows pixiv accounts of the author: when
+// the name touches entries of several accounts, the entries of one of those accounts win.
+func (ix *authorIndex) findAllFor(name string, ids []string) []*fileAuthor {
 	key := normName(name)
 	for _, synthetic := range []bool{false, true} {
 		var tiers []map[string][]*fileAuthor
@@ -158,7 +239,7 @@ func (ix *authorIndex) findAll(name string) []*fileAuthor {
 		}
 		for _, tier := range tiers {
 			if matches := pick(tier[key], synthetic); len(matches) > 0 {
-				return matches
+				return sameAuthor(matches, ids, name)
 			}
 		}
 	}
