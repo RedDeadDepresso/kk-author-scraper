@@ -495,8 +495,7 @@ func (a *App) kknowAccounts() []string {
 }
 
 // extraAccounts lists the pixiv accounts that have no koikatsucards author and come from outside
-// the crawl: those found on kknow.cc, in Telegram chats (tgsource.go) and through pixiv's
-// "similar authors" (recommends.go).
+// the crawl: those found on kknow.cc and in Telegram chats (tgsource.go).
 func (a *App) extraAccounts() []string {
 	set := map[string]bool{}
 	for _, id := range a.kknowAccounts() {
@@ -506,9 +505,6 @@ func (a *App) extraAccounts() []string {
 		for id := range a.tgPixiv.PixivUsers {
 			set[id] = true
 		}
-	}
-	for _, id := range a.recommendFoundAccounts() {
-		set[id] = true
 	}
 	ids := make([]string, 0, len(set))
 	for id := range set {
@@ -543,23 +539,9 @@ func (a *App) addKknowAuthors() int {
 			}
 		}
 	}
-	kk := map[string]bool{}
-	for _, id := range a.kknowAccounts() {
-		kk[id] = true
-	}
-	tg := map[string]bool{}
-	if a.tgPixiv != nil {
-		for id := range a.tgPixiv.PixivUsers {
-			tg[id] = true
-		}
-	}
 	added := 0
 	for _, id := range ids {
 		if have[id] {
-			continue
-		}
-		// accounts found only through pixiv's recommendations must have a koikatsu tag
-		if !a.recommendOnlyOK(id, kk, tg) {
 			continue
 		}
 		pe, ok := a.profileCache[id]
@@ -606,34 +588,4 @@ func (a *App) storeKknowProfile(id string, pe ProfileEntry) {
 		pp.Links = []ProfileLink{}
 	}
 	a.mapping.PixivProfiles[id] = pp
-}
-
-// koikatsuTags are the pixiv tags (compared case-insensitively) that mark a koikatsu author.
-var koikatsuTags = []string{"コイカツ!", "Koikatsu!", "Koikatsu", "キャラ配布(コイカツ)"}
-
-// hasKoikatsuTag reports whether the cached pixiv tags of the account include a koikatsu tag.
-func (a *App) hasKoikatsuTag(id string) bool {
-	for _, t := range a.tagCache[id].Tags {
-		for _, k := range koikatsuTags {
-			if strings.EqualFold(t.Tag, k) {
-				return true
-			}
-		}
-	}
-	return false
-}
-
-// recommendOnlyOK is true unless the account was found only through pixiv's recommendations
-// and does not (yet) have a koikatsu tag; kknow.cc and Telegram accounts are always fine.
-func (a *App) recommendOnlyOK(id string, kk, tg map[string]bool) bool {
-	if kk[id] || tg[id] {
-		return true
-	}
-	if a.recs == nil {
-		return true
-	}
-	if _, ok := a.recs.Found[id]; !ok {
-		return true
-	}
-	return a.hasKoikatsuTag(id)
 }
