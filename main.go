@@ -259,6 +259,8 @@ type App struct {
 	pixivPath   string
 	kknowPath   string
 	kknow       *KknowCache // pixiv accounts found on kknow.cc
+	searchPath  string
+	search      *SearchCache // pixiv accounts found through the artwork search (pixivsearch.go)
 	tgPixiv     *tgExport       // pixiv accounts and posts found in Telegram chats (tgsource.go)
 
 	pawOverrides pawchiveOverrides // manual pawchive matches by authors.json row name
@@ -362,6 +364,7 @@ func (a *App) saveAll() error {
 		saveJSON(a.pixivPath, a.pixivCache),
 		saveJSON(a.profilePath, a.profileCache),
 		a.saveKknow(),
+		a.saveSearch(),
 		a.saveTags(),
 	)
 }
@@ -801,6 +804,11 @@ func run() (err error) {
 	kknowURL := flag.String("kknow-search", kknowSearchURL, "kknow.cc search whose posts are read for pixiv user links (only its query and ordering are used)")
 	kknowPages := flag.Int("kknow-max-pages", 30, "most result pages read per kknow.cc search")
 	kknowDelay := flag.Duration("kknow-delay", 1500*time.Millisecond, "pause between requests to kknow.cc")
+	pixivSearch := flag.Bool("pixiv-search", true, "read the pixiv artwork search for the koikatsu tag (oldest first), one date window after the other, and add the authors that are not known yet to the authors list; resumes where it stopped")
+	pixivSearchSrc := flag.String("pixiv-search-url", pixivSearchDefaultURL, "pixiv artwork search to read (only its page number, p, and the date window, scd and ecd, are changed)")
+	pixivSearchFrom := flag.String("pixiv-search-from", "2014-01-01", "first day (YYYY-MM-DD) of the first search window; only used until the search has been started")
+	pixivSearchMonths := flag.Int("pixiv-search-window-months", 12, "length of a search window in months (pixiv serves at most 60000 artworks per search; a longer window shrinks by itself when it hits that limit)")
+	pixivSearchMax := flag.Int("pixiv-search-max-pages", 0, "read at most this many search pages per run (0 = no limit)")
 	noKknow := flag.Bool("no-kknow", false, "skip searching kknow.cc for pixiv accounts and artworks")
 	noKknowArt := flag.Bool("no-kknow-artworks", false, "skip the kknow.cc search for pixiv artworks (the lookup file's Telegram links)")
 	noBepis := flag.Bool("no-bepis", false, "skip the bepis step (fetching the cards and matching authors)")
@@ -827,6 +835,10 @@ func run() (err error) {
 	noTelegram := flag.Bool("no-telegram", false, "skip the Telegram chat export")
 	tgOnly := flag.Bool("telegram-only", false, "only run the Telegram chat export, then exit")
 	flag.Parse()
+	searchFrom, err := time.Parse(searchDateLayout, *pixivSearchFrom)
+	if err != nil {
+		return fmt.Errorf("-pixiv-search-from: want a date like 2014-01-01: %w", err)
+	}
 	if *kknowArtworksOnly {
 		loadEnv(*envFile)
 		tctx, tstop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
@@ -908,6 +920,8 @@ func run() (err error) {
 		tagCache:      map[string]PixivTagsEntry{},
 		kknowPath:     filepath.Join(*cacheDir, "pixiv", "kknow.json"),
 		kknow:         &KknowCache{},
+		searchPath:    filepath.Join(*cacheDir, "pixiv", "search.json"),
+		search:        &SearchCache{},
 		tgPixiv:       &tgExport{},
 	}
 	if a.session == "" {
@@ -920,12 +934,14 @@ func run() (err error) {
 		loadJSON(a.profilePath, &a.profileCache),
 		loadTagsFile(a.tagPath, &a.tagCache),
 		loadJSON(a.kknowPath, a.kknow),
+		loadJSON(a.searchPath, a.search),
 		loadJSON(*tgOut, a.tgPixiv),
 	); err != nil {
 		return fmt.Errorf("loading state: %w", err)
 	}
 	a.mapping.init()
 	a.tgPixiv.init()
+	a.search.init()
 	a.fileMemo = map[string]fileResult{}
 	if *authorsFile == "" {
 		*authorsFile = filepath.Join(*dataDir, "authors.json")
@@ -1067,13 +1083,18 @@ pages:
 			log.Printf("warning: kknow artworks step failed: %v", err)
 		}
 	}
+	// Authors of the pixiv artwork search: runs before the profiles are read so that the
+	// accounts it finds get their profile read in the same run.
+	if *pixivSearch && ctx.Err() == nil {
+		a.runSearch(ctx, searchOptions{BaseURL: *pixivSearchSrc, From: searchFrom, Months: *pixivSearchMonths, MaxPages: *pixivSearchMax})
+	}
 	if *pixivLinks && ctx.Err() == nil {
 		a.runPixivLinks(ctx, *pixivLinksAge, *pixivLinksMax)
 	}
 	// The accounts found on kknow.cc and in Telegram chats, whose profile is known now, become
 	// authors.json entries before the pawchive and bepis matching, which use that list.
 	if n := a.addKknowAuthors(); n > 0 {
-		log.Printf("kknow/telegram: %d pixiv accounts added to the authors list", n)
+		log.Printf("kknow/telegram/search: %d pixiv accounts added to the authors list", n)
 	}
 	// Pawchive matching is recomputed over the whole mapping every run
 	// (favorited counts change), so it also covers posts from earlier runs.

@@ -44,7 +44,7 @@ jobs:
         timeout-minutes: 330
         env:
           PIXIV_PHPSESSID: ${{ secrets.PIXIV_PHPSESSID }}
-        run: go run .
+        run: go run . -pixiv-search-max-pages=1000
 
       # Also runs after a failed or timed-out scrape: the scraper saves its progress after
       # every page, so committing it lets the next run resume instead of starting over.
