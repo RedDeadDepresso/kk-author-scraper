@@ -37,6 +37,11 @@ import (
 //   - A closed window that has ended is done and the next one starts the day after it. The
 //     open window (To == "", the one that reaches today) is never done: the next run reads it
 //     again from its saved page, which is how artworks that were posted since are found.
+//   - An end that comes with an empty or tiny page is not believed on its own: pixiv has been
+//     seen answering with empty pages, which would make a whole year look finished. Such a
+//     page is checked against the canary, the closed window with the most artworks seen so far.
+//     If the canary does not answer as before either, pixiv is throttling: the step waits,
+//     tries again, and when that fails stops without moving on, so the next run retries it.
 //   - A window of more than 60000 artworks hits the page limit. It then starts again at the
 //     date of the last artwork read (that day is read twice, which costs nothing), so no
 //     artwork is lost.
@@ -65,9 +70,22 @@ type SearchWindow struct {
 	Page int    `json:"page"` // the last page of the window that held 60 artworks (0 = none yet)
 }
 
+// SearchCanary is a closed window that is known to have artworks, and how many pixiv
+// announced for it.
+type SearchCanary struct {
+	From  string `json:"from"`
+	To    string `json:"to"`
+	Total int    `json:"total"`
+}
+
 // SearchCache is cache/pixiv/search.json.
 type SearchCache struct {
-	Window *SearchWindow          `json:"window,omitempty"` // nil before the first run
+	Window *SearchWindow `json:"window,omitempty"` // nil before the first run
+	// Then is written by hand to skip a range: when the current closed window is done, the
+	// search goes on at Then instead of the day after it (if Then starts later), and Then is
+	// cleared.
+	Then   *SearchWindow          `json:"then,omitempty"`
+	Canary *SearchCanary          `json:"canary,omitempty"`
 	Users  map[string]SearchFound `json:"users"`
 }
 
@@ -268,9 +286,80 @@ type searchOptions struct {
 	Today    time.Time // zero = today (UTC); for tests
 }
 
+// searchRetryWaits are the pauses before a page that pixiv answered suspiciously is asked
+// for again (a variable for the tests).
+var searchRetryWaits = []time.Duration{10 * time.Second, 30 * time.Second}
+
+// searchSuspicious reports whether the answer for a page of a closed window may be pixiv
+// throttling instead of the truth: nothing or little on the first page, or an empty page that
+// the announced total does not explain. (The open window is never suspicious: ending early
+// there costs nothing, it is read again next run.)
+func searchSuspicious(pg searchPage, page int, closed bool) bool {
+	switch {
+	case !closed:
+		return false
+	case page == 1:
+		return len(pg.Works) < pixivSearchPageSize
+	case len(pg.Works) == 0:
+		return !(pg.Total > 0 && page >= (pg.Total+pixivSearchPageSize-1)/pixivSearchPageSize)
+	}
+	return false
+}
+
+// searchCanaryHealthy asks for the first page of the canary window and reports whether pixiv
+// answers as it did when the canary was set. Without a canary there is nothing to compare
+// with, and the answer is believed.
+func (a *App) searchCanaryHealthy(ctx context.Context, base string) (healthy bool, err error) {
+	c := a.search.Canary
+	if c == nil {
+		return true, nil
+	}
+	pg, err := a.fetchSearchPage(ctx, base, &SearchWindow{From: c.From, To: c.To}, 1)
+	if err != nil {
+		return false, err
+	}
+	return len(pg.Works) > 0 && (c.Total == 0 || pg.Total*10 >= c.Total*9), nil
+}
+
+// fetchSearchChecked reads a page and checks a suspicious answer against the canary, waiting
+// and asking again while pixiv looks throttled. ok is false when the answer could not be
+// believed; requests counts the requests made.
+func (a *App) fetchSearchChecked(ctx context.Context, base string, w *SearchWindow, page int) (pg searchPage, requests int, ok bool, err error) {
+	for attempt := 0; ; attempt++ {
+		pg, err = a.fetchSearchPage(ctx, base, w, page)
+		requests++
+		if err != nil {
+			return pg, requests, false, err
+		}
+		if !searchSuspicious(pg, page, w.To != "") {
+			return pg, requests, true, nil
+		}
+		healthy, err := a.searchCanaryHealthy(ctx, base)
+		if a.search.Canary != nil {
+			requests++
+		}
+		if err != nil {
+			return pg, requests, false, err
+		}
+		if healthy {
+			return pg, requests, true, nil
+		}
+		if attempt >= len(searchRetryWaits) {
+			return pg, requests, false, nil
+		}
+		wait := searchRetryWaits[attempt]
+		log.Printf("pixiv search: window %s..%s page %d has %d artworks, but the canary window answers differently: pixiv looks throttled, waiting %s", w.From, w.To, page, len(pg.Works), wait)
+		select {
+		case <-ctx.Done():
+			return pg, requests, false, ctx.Err()
+		case <-time.After(wait):
+		}
+	}
+}
+
 // runSearch reads the windows from the saved one on and remembers the authors that are not
 // known yet. Returns how many new accounts were found. A failure only warns: what was found
-// so far is kept, and the saved window and page stay where the last full page was.
+// so far is kept, and the saved window and page stay where the last page that went on was.
 func (a *App) runSearch(ctx context.Context, o searchOptions) int {
 	if a.search == nil {
 		a.search = &SearchCache{}
@@ -298,17 +387,29 @@ outer:
 			break
 		}
 		settleWindow(w, today, o.Months)
+		log.Printf("pixiv search: reading window %s..%s from page %d", w.From, w.To, max(1, w.Page))
+		winPages, winTotal := 0, 0
 		done := false // the window is read to its end
 		for page := max(1, w.Page); ctx.Err() == nil; page++ {
 			if o.MaxPages > 0 && fetched >= o.MaxPages {
 				break outer
 			}
-			pg, err := a.fetchSearchPage(ctx, o.BaseURL, w, page)
+			pg, n, ok, err := a.fetchSearchChecked(ctx, o.BaseURL, w, page)
+			fetched += n
 			if err != nil {
 				log.Printf("warning: pixiv search stopped in window %s..%s: %v", w.From, w.To, err)
 				break outer
 			}
-			fetched++
+			if !ok {
+				log.Printf("warning: pixiv search stopped: window %s..%s page %d came back with %d artworks (announced total %d) while the canary window answered differently; the window stays where it is and is tried again next run",
+					w.From, w.To, page, len(pg.Works), pg.Total)
+				break outer
+			}
+			winPages++
+			winTotal = max(winTotal, pg.Total)
+			if page == 1 && w.To != "" && len(pg.Works) > 0 && (a.search.Canary == nil || pg.Total > a.search.Canary.Total) {
+				a.search.Canary = &SearchCanary{From: w.From, To: w.To, Total: pg.Total}
+			}
 			for _, wk := range pg.Works {
 				if known[wk.UserID] {
 					continue
@@ -326,7 +427,7 @@ outer:
 				if err := a.saveAll(); err != nil {
 					log.Printf("warning: saving progress: %v", err)
 				}
-				log.Printf("pixiv search: window %s..%s page %d, %d new accounts so far", w.From, w.To, page, found)
+				log.Printf("pixiv search: window %s..%s page %d of %d, %d new accounts so far", w.From, w.To, page, (winTotal+pixivSearchPageSize-1)/pixivSearchPageSize, found)
 			}
 			if pg.Last > 0 && page >= pg.Last {
 				// more artworks than pixiv serves: go on from the last date read
@@ -342,6 +443,7 @@ outer:
 		if !done {
 			continue // the window moved: read it again from its new start
 		}
+		log.Printf("pixiv search: window %s..%s read to its end: %d pages this time, pixiv announced %d artworks", w.From, w.To, winPages, winTotal)
 		if w.To == "" {
 			break // the open window is up to date; it is read again from its saved page next run
 		}
@@ -351,10 +453,20 @@ outer:
 			break
 		}
 		windows++
-		a.search.Window = &SearchWindow{From: to.AddDate(0, 0, 1).Format(searchDateLayout)}
+		next := &SearchWindow{From: to.AddDate(0, 0, 1).Format(searchDateLayout)}
+		if t := a.search.Then; t != nil {
+			if _, err := time.Parse(searchDateLayout, t.From); err != nil {
+				log.Printf("warning: pixiv search: bad \"then\" start %q in the cache, ignored", t.From)
+			} else if t.From > next.From {
+				log.Printf("pixiv search: jumping to %s as the cache says", t.From)
+				next = &SearchWindow{From: t.From, To: t.To, Page: t.Page}
+			}
+			a.search.Then = nil
+		}
+		a.search.Window = next
 	}
 	w := a.search.Window
-	log.Printf("pixiv search: %d pages read this run, %d windows finished, %d new accounts (%d found in total); now at %s..%s page %d",
+	log.Printf("pixiv search: %d requests this run, %d windows finished, %d new accounts (%d found in total); now at %s..%s page %d",
 		fetched, windows, found, len(a.search.Users), w.From, w.To, w.Page)
 	return found
 }

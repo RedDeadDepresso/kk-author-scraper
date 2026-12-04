@@ -173,7 +173,7 @@ func TestRunSearchWindows(t *testing.T) {
 	a.search.Users["2"] = SearchFound{Artwork: "old"} // found by an earlier run
 	found := a.runSearch(context.Background(), opts("2018-01-01", "2020-06-15", 12, 0))
 
-	want := []req{{"2018-01-01", "2018-12-31", 1}, {"2019-01-01", "2019-12-31", 1}, {"2020-01-01", "", 1}}
+	want := []req{{"2018-01-01", "2018-12-31", 1}, {"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1} /* canary */, {"2020-01-01", "", 1}}
 	if !reflect.DeepEqual(reqs, want) {
 		t.Fatalf("requests = %+v", reqs)
 	}
@@ -239,7 +239,7 @@ func TestRunSearchResumesInsideAWindow(t *testing.T) {
 	// the next run starts at the saved page, finishes the window and goes on to the next ones
 	reqs = nil
 	a.runSearch(context.Background(), opts("2018-01-01", "2020-06-15", 12, 0))
-	want := []req{{"2018-01-01", "2018-12-31", 2}, {"2018-01-01", "2018-12-31", 3}, {"2019-01-01", "2019-12-31", 1}, {"2020-01-01", "", 1}}
+	want := []req{{"2018-01-01", "2018-12-31", 2}, {"2018-01-01", "2018-12-31", 3}, {"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1} /* canary */, {"2020-01-01", "", 1}}
 	if !reflect.DeepEqual(reqs, want) {
 		t.Fatalf("second run requests = %+v", reqs)
 	}
@@ -247,7 +247,7 @@ func TestRunSearchResumesInsideAWindow(t *testing.T) {
 	reqs = nil
 	a.search.Window = &SearchWindow{From: "2019-01-01"}
 	a.runSearch(context.Background(), opts("2018-01-01", "2020-06-15", 12, 0))
-	if want := []req{{"2019-01-01", "2019-12-31", 1}, {"2020-01-01", "", 1}}; !reflect.DeepEqual(reqs, want) {
+	if want := []req{{"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1} /* canary */, {"2020-01-01", "", 1}}; !reflect.DeepEqual(reqs, want) {
 		t.Errorf("stale window requests = %+v", reqs)
 	}
 }
@@ -270,6 +270,7 @@ func TestRunSearchPageLimitSlidesTheWindow(t *testing.T) {
 	want := []req{
 		{"2018-01-01", "2018-12-31", 1}, {"2018-01-01", "2018-12-31", 2}, // page limit
 		{"2018-03-10", "2018-12-31", 1}, // same window, from the last date read
+		{"2018-01-01", "2018-12-31", 1}, // canary: this window has only 7 artworks
 		{"2019-01-01", "", 1},           // next window (the open one: it reaches past today)
 	}
 	if !reflect.DeepEqual(reqs, want) {
@@ -366,7 +367,7 @@ func TestRunSearchShortPageInTheMiddleDoesNotEndTheWindow(t *testing.T) {
 	}
 	reqs = nil
 	a.runSearch(context.Background(), opts("2018-01-01", "2020-06-15", 12, 0))
-	want := []req{{"2018-01-01", "2018-12-31", 2}, {"2018-01-01", "2018-12-31", 3}, {"2019-01-01", "2019-12-31", 1}, {"2020-01-01", "", 1}}
+	want := []req{{"2018-01-01", "2018-12-31", 2}, {"2018-01-01", "2018-12-31", 3}, {"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1} /* canary */, {"2020-01-01", "", 1}}
 	if !reflect.DeepEqual(reqs, want) {
 		t.Errorf("requests = %+v", reqs)
 	}
@@ -381,7 +382,8 @@ func TestRunSearchEmptyPageEndsTheWindow(t *testing.T) {
 		return 200, searchBodyTotal(nil, 1000, 500) // but there is nothing more
 	})
 	a.runSearch(context.Background(), opts("2018-01-01", "2019-06-01", 12, 0))
-	if want := []req{{"2018-01-01", "2018-12-31", 1}, {"2018-01-01", "2018-12-31", 2}, {"2019-01-01", "", 1}}; !reflect.DeepEqual(reqs, want) {
+	want := []req{{"2018-01-01", "2018-12-31", 1}, {"2018-01-01", "2018-12-31", 2}, {"2018-01-01", "2018-12-31", 1} /* canary */, {"2019-01-01", "", 1}}
+	if !reflect.DeepEqual(reqs, want) {
 		t.Errorf("requests = %+v", reqs)
 	}
 }
@@ -399,5 +401,166 @@ func TestRunSearchStopsAtTheAnnouncedLastPage(t *testing.T) {
 	want := []req{{"2018-01-01", "2018-12-31", 1}, {"2018-01-01", "2018-12-31", 2}, {"2019-01-01", "", 1}}
 	if !reflect.DeepEqual(reqs, want) {
 		t.Errorf("requests = %+v", reqs)
+	}
+}
+
+// noRetryWait makes the pauses of a throttled pixiv instant for the test.
+func noRetryWait(t *testing.T) {
+	t.Helper()
+	old := searchRetryWaits
+	searchRetryWaits = []time.Duration{0, 0}
+	t.Cleanup(func() { searchRetryWaits = old })
+}
+
+// A throttled pixiv answers every page with nothing. The windows it empties must not count
+// as read: this is what skipped 2021-2025 in the first CI run.
+func TestRunSearchThrottledPixivDoesNotSkipWindows(t *testing.T) {
+	noRetryWait(t)
+	var reqs []req
+	throttled := false
+	a := searchTestApp(t, &reqs, func(r req) (int, string) {
+		if throttled {
+			return 200, searchBody(nil, 1000)
+		}
+		return 200, searchBodyTotal(pageWorks(r.p*100, 60, "2018-06-01"), 1000, 120)
+	})
+	// 2018 is read normally (two pages of 60)
+	a.runSearch(context.Background(), opts("2018-01-01", "2019-06-01", 12, 0))
+	// ... then pixiv starts to throttle
+	a.search.Window = &SearchWindow{From: "2019-01-01"}
+	a.search.Canary = &SearchCanary{From: "2018-01-01", To: "2018-12-31", Total: 120}
+	throttled = true
+	reqs = nil
+	a.runSearch(context.Background(), opts("2018-01-01", "2021-06-15", 12, 0))
+	// the page was asked for, the canary was empty too, and the same again after each wait
+	want := []req{
+		{"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1},
+		{"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1},
+		{"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1},
+	}
+	if !reflect.DeepEqual(reqs, want) {
+		t.Fatalf("requests = %+v", reqs)
+	}
+	if w := a.search.Window; w.From != "2019-01-01" || w.To != "2019-12-31" || w.Page != 0 {
+		t.Errorf("the window must stay where it was, got %+v", w)
+	}
+	// the next run, with pixiv back to normal, reads the window
+	throttled = false
+	reqs = nil
+	a.runSearch(context.Background(), opts("2018-01-01", "2021-06-15", 12, 0))
+	if len(reqs) == 0 || reqs[0].scd != "2019-01-01" || a.search.Window.From == "2019-01-01" {
+		t.Errorf("requests = %+v, window = %+v", reqs, a.search.Window)
+	}
+}
+
+func TestRunSearchThrottledInTheMiddleOfAWindow(t *testing.T) {
+	noRetryWait(t)
+	var reqs []req
+	throttled := false
+	a := searchTestApp(t, &reqs, func(r req) (int, string) {
+		switch {
+		case r.scd == "2017-01-01" && throttled: // the canary stops answering
+			return 200, searchBody(nil, 1000)
+		case r.scd == "2017-01-01": // the canary
+			return 200, searchBody(pageWorks(900, 60, "2017-06-01"), 1000)
+		case r.scd == "2018-01-01" && r.p < 3:
+			return 200, searchBody(pageWorks(r.p*100, 60, "2018-06-01"), 1000)
+		}
+		return 200, searchBody(nil, 1000) // page 3 of 2018 and everything later: nothing, no total
+	})
+	a.search.Canary = &SearchCanary{From: "2017-01-01", To: "2017-12-31", Total: 0}
+	// pixiv is fine: an empty page 3 is the end of the window
+	a.runSearch(context.Background(), opts("2018-01-01", "2019-06-01", 12, 0))
+	if a.search.Window.From != "2019-01-01" {
+		t.Errorf("window = %+v", a.search.Window)
+	}
+	// pixiv is throttled: the same page is not the end
+	a.search = &SearchCache{Users: map[string]SearchFound{}, Canary: a.search.Canary}
+	throttled = true
+	a.runSearch(context.Background(), opts("2018-01-01", "2019-06-01", 12, 0))
+	if w := a.search.Window; w.From != "2018-01-01" || w.To != "2018-12-31" || w.Page != 2 {
+		t.Errorf("window = %+v (want it to stay at the last page that went on, 2)", w)
+	}
+}
+
+func TestRunSearchEmptyWindowIsBelievedWhenTheCanaryAnswers(t *testing.T) {
+	var reqs []req
+	a := searchTestApp(t, &reqs, func(r req) (int, string) {
+		if r.scd == "2018-01-01" {
+			return 200, searchBodyTotal(pageWorks(100, 60, "2018-06-01"), 1000, 60)
+		}
+		return 200, searchBody(nil, 1000) // nothing in 2019, but pixiv is fine
+	})
+	a.runSearch(context.Background(), opts("2018-01-01", "2020-06-15", 12, 0))
+	want := []req{{"2018-01-01", "2018-12-31", 1}, {"2019-01-01", "2019-12-31", 1}, {"2018-01-01", "2018-12-31", 1}, {"2020-01-01", "", 1}}
+	if !reflect.DeepEqual(reqs, want) {
+		t.Errorf("requests = %+v", reqs)
+	}
+	if a.search.Window.From != "2020-01-01" {
+		t.Errorf("window = %+v", a.search.Window)
+	}
+}
+
+func TestSearchCanaryIsTheBiggestClosedWindow(t *testing.T) {
+	var reqs []req
+	a := searchTestApp(t, &reqs, func(r req) (int, string) {
+		total := map[string]int{"2018-01-01": 100, "2019-01-01": 5000, "2020-01-01": 300}[r.scd]
+		return 200, searchBodyTotal(pageWorks(r.p*100, 60, "2018-06-01"), 1000, total)
+	})
+	a.runSearch(context.Background(), opts("2018-01-01", "2021-06-15", 12, 6))
+	if c := a.search.Canary; c == nil || c.From != "2019-01-01" || c.To != "2019-12-31" || c.Total != 5000 {
+		t.Errorf("canary = %+v", c)
+	}
+}
+
+func TestRunSearchThenJumpsOverARange(t *testing.T) {
+	var reqs []req
+	a := searchTestApp(t, &reqs, func(r req) (int, string) {
+		return 200, searchBodyTotal(pageWorks(r.p*100, 60, "2018-06-01"), 1000, 60) // one page per window
+	})
+	a.search.Window = &SearchWindow{From: "2020-01-01", Page: 0}
+	a.search.Then = &SearchWindow{From: "2026-09-08"}
+	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 4))
+	want := []req{{"2020-01-01", "2020-12-31", 1}, {"2026-09-08", "", 1}}
+	if !reflect.DeepEqual(reqs, want) {
+		t.Fatalf("requests = %+v", reqs)
+	}
+	if a.search.Then != nil {
+		t.Errorf("then must be cleared: %+v", a.search.Then)
+	}
+
+	// a "then" that does not lie ahead is dropped and the windows go on one after the other
+	reqs = nil
+	a.search.Window = &SearchWindow{From: "2020-01-01"}
+	a.search.Then = &SearchWindow{From: "2019-01-01"}
+	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 2))
+	want = []req{{"2020-01-01", "2020-12-31", 1}, {"2021-01-01", "2021-12-31", 1}}
+	if !reflect.DeepEqual(reqs, want) || a.search.Then != nil {
+		t.Errorf("requests = %+v, then = %+v", reqs, a.search.Then)
+	}
+}
+
+func TestSearchSuspicious(t *testing.T) {
+	full := make([]searchWork, 60)
+	cases := []struct {
+		name   string
+		pg     searchPage
+		page   int
+		closed bool
+		want   bool
+	}{
+		{"open window is never suspicious", searchPage{}, 1, false, false},
+		{"empty first page", searchPage{}, 1, true, true},
+		{"small first page", searchPage{Works: make([]searchWork, 7)}, 1, true, true},
+		{"full first page", searchPage{Works: full}, 1, true, false},
+		{"empty page the total does not explain", searchPage{Total: 900}, 4, true, true},
+		{"empty page without total", searchPage{}, 4, true, true},
+		{"empty page after the announced last one", searchPage{Total: 180}, 4, true, false},
+		{"short page in the middle", searchPage{Works: make([]searchWork, 58), Total: 900}, 4, true, false},
+	}
+	for _, c := range cases {
+		if got := searchSuspicious(c.pg, c.page, c.closed); got != c.want {
+			t.Errorf("%s: got %v, want %v", c.name, got, c.want)
+		}
 	}
 }
