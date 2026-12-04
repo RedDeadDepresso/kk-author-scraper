@@ -918,7 +918,7 @@ func run() (err error) {
 		loadJSON(a.authorPath, &a.authorCache),
 		loadJSON(a.pixivPath, &a.pixivCache),
 		loadJSON(a.profilePath, &a.profileCache),
-		loadJSON(a.tagPath, &a.tagCache),
+		loadTagsFile(a.tagPath, &a.tagCache),
 		loadJSON(a.kknowPath, a.kknow),
 		loadJSON(*tgOut, a.tgPixiv),
 	); err != nil {

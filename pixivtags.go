@@ -1,14 +1,12 @@
 package main
 
 import (
-	"bytes"
 	"context"
 	"encoding/json"
 	"fmt"
 	"log"
 	"net/http"
 	"os"
-	"path/filepath"
 	"regexp"
 	"sort"
 	"strconv"
@@ -434,52 +432,7 @@ func (a *App) saveTags() error {
 	if a.tagCache == nil || a.tagPath == "" {
 		return nil
 	}
-	return saveJSONLines(a.tagPath, a.tagCache)
-}
-
-// saveJSONLines writes a map as one JSON object with one account per line, sorted by key:
-//
-//	{
-//	"123":{"tags":[...]},
-//	"456":{"tags":[...]}
-//	}
-//
-// It is still valid JSON (loadJSON reads it as before), but much smaller than the indented
-// form and a change to one account only changes one line in a diff.
-func saveJSONLines(path string, m map[string]PixivTagsEntry) error {
-	if err := os.MkdirAll(filepath.Dir(path), 0o755); err != nil {
-		return err
-	}
-	keys := make([]string, 0, len(m))
-	for k := range m {
-		keys = append(keys, k)
-	}
-	sort.Strings(keys)
-	var buf bytes.Buffer
-	buf.WriteString("{\n")
-	for i, k := range keys {
-		kb, err := json.Marshal(k)
-		if err != nil {
-			return err
-		}
-		vb, err := json.Marshal(m[k])
-		if err != nil {
-			return err
-		}
-		buf.Write(kb)
-		buf.WriteByte(':')
-		buf.Write(vb)
-		if i < len(keys)-1 {
-			buf.WriteByte(',')
-		}
-		buf.WriteByte('\n')
-	}
-	buf.WriteString("}\n")
-	tmp := path + ".tmp"
-	if err := os.WriteFile(tmp, buf.Bytes(), 0o644); err != nil {
-		return err
-	}
-	return os.Rename(tmp, path)
+	return saveTagsFile(a.tagPath, a.tagCache)
 }
 
 // ---------------------------------------------------------------------------
