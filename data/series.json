@@ -108,6 +108,15 @@
     "aliases": []
   },
   {
+    "name": "33歳独身女騎士隊長。",
+    "names": {
+      "ja_jp": "33歳独身女騎士隊長。",
+      "zh_cn": "33岁单身女骑士队长。",
+      "zh_tw": "33歲單身女騎士隊長。"
+    },
+    "aliases": []
+  },
+  {
     "name": "4-nin wa Sorezore Uso wo Tsuku",
     "names": {
       "en_us": "4-nin wa Sorezore Uso wo Tsuku",
@@ -545,6 +554,14 @@
     "aliases": []
   },
   {
+    "name": "AKB0048",
+    "names": {
+      "en_us": "AKB0048",
+      "ja_jp": "AKB0048"
+    },
+    "aliases": []
+  },
+  {
     "name": "AKIBA'S TRIP -THE ANIMATION-",
     "names": {
       "en_us": "AKIBA'S TRIP -THE ANIMATION-",
@@ -656,6 +673,18 @@
       "zh_tw": "阿爾卡納蒂亞"
     },
     "aliases": []
+  },
+  {
+    "name": "ARIA The ANIMATION",
+    "names": {
+      "en_us": "ARIA The ANIMATION",
+      "ja_jp": "ARIA The ANIMATION",
+      "zh_cn": "水星领航员",
+      "zh_tw": "水星領航員"
+    },
+    "aliases": [
+      "アリアtheanimation"
+    ]
   },
   {
     "name": "ARIFURETA: From Commonplace to World's Strongest",
@@ -1306,6 +1335,18 @@
     "aliases": []
   },
   {
+    "name": "Angel Densetsu",
+    "names": {
+      "en_us": "Angel Densetsu",
+      "ja_jp": "エンジェル伝説",
+      "zh_cn": "冷面天使",
+      "zh_tw": "冷麵天使"
+    },
+    "aliases": [
+      "天使传说"
+    ]
+  },
+  {
     "name": "Angel Heart",
     "names": {
       "en_us": "Angel Heart",
@@ -1414,6 +1455,18 @@
     "aliases": [
       "アナザー",
       "替身"
+    ]
+  },
+  {
+    "name": "Another Lady Innocent",
+    "names": {
+      "en_us": "Another Lady Innocent",
+      "ja_jp": "フロントイノセント",
+      "zh_cn": "Front Innocent",
+      "zh_tw": "Front Innocent"
+    },
+    "aliases": [
+      "前无辜"
     ]
   },
   {
@@ -1728,6 +1781,18 @@
       "zh_tw": "玩伴貓耳娘"
     },
     "aliases": []
+  },
+  {
+    "name": "Assault Lily BOUQUET",
+    "names": {
+      "en_us": "Assault Lily BOUQUET",
+      "ja_jp": "アサルトリリィ BOUQUET",
+      "zh_cn": "突击莉莉 BOUQUET",
+      "zh_tw": "突擊莉莉 BOUQUET"
+    },
+    "aliases": [
+      "突击莉莉花束"
+    ]
   },
   {
     "name": "Asteroid in Love",
@@ -2783,6 +2848,18 @@
       "zh_tw": "戰鬥之魂 Sword Eyes"
     },
     "aliases": []
+  },
+  {
+    "name": "BattleSpirits Double Drive",
+    "names": {
+      "en_us": "BattleSpirits Double Drive",
+      "ja_jp": "バトルスピリッツ ダブルドライブ",
+      "zh_cn": "战斗之魂 双重驱动",
+      "zh_tw": "戰鬥之魂 雙重驅動"
+    },
+    "aliases": [
+      "战魂王双子神驭"
+    ]
   },
   {
     "name": "Beautiful Word Beautiful World",
@@ -4273,6 +4350,19 @@
     "aliases": [
       "demonkingdaimao",
       "ichibanushironodaimaou"
+    ]
+  },
+  {
+    "name": "Colorful·Pastrale ～from Bermuda△～",
+    "names": {
+      "en_us": "Colorful·Pastrale ～from Bermuda△～",
+      "ja_jp": "バミューダトライアングル ～カラフル・パストラーレ～",
+      "zh_cn": "百慕大三角～Colorful Pastrale～",
+      "zh_tw": "百慕大三角～Colorful Pastrale～"
+    },
+    "aliases": [
+      "多彩田园曲来自百慕大三角",
+      "百慕大三角多彩田园曲"
     ]
   },
   {
@@ -7694,6 +7784,14 @@
     ]
   },
   {
+    "name": "G-taste",
+    "names": {
+      "en_us": "G-taste",
+      "ja_jp": "G-taste"
+    },
+    "aliases": []
+  },
+  {
     "name": "GA Geijutsuka Art Design Class",
     "names": {
       "en_us": "GA Geijutsuka Art Design Class",
@@ -7813,6 +7911,20 @@
     "aliases": [
       "gensui",
       "幻水"
+    ]
+  },
+  {
+    "name": "GIANT BEAST OF ARS",
+    "names": {
+      "en_us": "GIANT BEAST OF ARS",
+      "ja_jp": "アルスの巨獣",
+      "zh_cn": "阿鲁斯的巨兽",
+      "zh_tw": "阿魯斯的巨獸"
+    },
+    "aliases": [
+      "arsnokyojuu",
+      "giantbeastsofars",
+      "阿尔斯的巨兽"
     ]
   },
   {
@@ -8312,6 +8424,16 @@
     ]
   },
   {
+    "name": "Gakuen Utopia Manabi Straight!",
+    "names": {
+      "en_us": "Gakuen Utopia Manabi Straight!",
+      "ja_jp": "がくえんゆーとぴあ まなびストレート!",
+      "zh_cn": "校园乌托邦 学美向前冲！",
+      "zh_tw": "校園烏托邦 學美向前衝！"
+    },
+    "aliases": []
+  },
+  {
     "name": "Gakusen Toshi Asterisk",
     "names": {
       "en_us": "Gakusen Toshi Asterisk",
@@ -8433,6 +8555,19 @@
     "aliases": [
       "牙狼",
       "紅蓮ノ月"
+    ]
+  },
+  {
+    "name": "Gekidol",
+    "names": {
+      "en_us": "Gekidol",
+      "ja_jp": "ゲキドル",
+      "zh_cn": "剧偶像",
+      "zh_tw": "劇偶像"
+    },
+    "aliases": [
+      "劇ドル",
+      "演剧偶像"
     ]
   },
   {
@@ -8887,6 +9022,16 @@
       "新铁甲万能侠",
       "铁甲万能侠2号"
     ]
+  },
+  {
+    "name": "Green Green",
+    "names": {
+      "en_us": "Green Green",
+      "ja_jp": "グリーングリーン",
+      "zh_cn": "钟之音学园",
+      "zh_tw": "鍾之音學園"
+    },
+    "aliases": []
   },
   {
     "name": "Grendizer",
@@ -10404,6 +10549,18 @@
     ]
   },
   {
+    "name": "I Can't Understand What My Husband Is Saying",
+    "names": {
+      "en_us": "I Can't Understand What My Husband Is Saying",
+      "ja_jp": "旦那が何を言っているかわからない件",
+      "zh_cn": "关于完全听不懂老公在说什么的事",
+      "zh_tw": "關於完全聽不懂老公在說什麼的事"
+    },
+    "aliases": [
+      "关公说事"
+    ]
+  },
+  {
     "name": "I Have a Crush at Work",
     "names": {
       "en_us": "I Have a Crush at Work",
@@ -10459,6 +10616,19 @@
       "guildnouketsukejoudesugazangyouwaiyananodebossosolotoubatsushiyoutoomoimasu",
       "虽然是公会的前台小姐因为讨厌加班所以打算自己讨伐boss",
       "雖然是公會的櫃檯小姐但因為不想加班所以打算獨自討伐迷宮頭目"
+    ]
+  },
+  {
+    "name": "I My Me! Strawberry Eggs",
+    "names": {
+      "en_us": "I My Me! Strawberry Eggs",
+      "ja_jp": "あぃまぃみぃ! ストロベリー・エッグ",
+      "zh_cn": "青春草莓蛋",
+      "zh_tw": "青春草莓蛋"
+    },
+    "aliases": [
+      "imymestrawberryegg",
+      "imyme草莓蛋"
     ]
   },
   {
@@ -17609,6 +17779,18 @@
     ]
   },
   {
+    "name": "Patema Inverted",
+    "names": {
+      "en_us": "Patema Inverted",
+      "ja_jp": "サカサマのパテマ",
+      "zh_cn": "颠倒的帕特玛",
+      "zh_tw": "顛倒的帕特瑪"
+    },
+    "aliases": [
+      "翻转的patema"
+    ]
+  },
+  {
     "name": "Penguin Highway",
     "names": {
       "en_us": "Penguin Highway",
@@ -18138,6 +18320,16 @@
       "星光少女彩虹舞台",
       "美妙旋律彩虹演奏会"
     ]
+  },
+  {
+    "name": "PriPri Chi-chan!!",
+    "names": {
+      "en_us": "PriPri Chi-chan!!",
+      "ja_jp": "プリプリちぃちゃん!!",
+      "zh_cn": "噗利噗利奇!!",
+      "zh_tw": "噗利噗利奇!!"
+    },
+    "aliases": []
   },
   {
     "name": "Prima Doll",
@@ -18945,6 +19137,21 @@
     "aliases": [
       "koukyuunokarasu",
       "ravenoftheinnerpalace"
+    ]
+  },
+  {
+    "name": "Raw Anime Q Transformers: Kaette Kita Convoy no Nazo",
+    "names": {
+      "en_us": "Raw Anime Q Transformers: Kaette Kita Convoy no Nazo",
+      "ja_jp": "赤髪の白雪姫",
+      "zh_cn": "赤发白雪姬",
+      "zh_tw": "赤發白雪姬"
+    },
+    "aliases": [
+      "akagaminoshirayukihime",
+      "snowwhitewiththeredhair",
+      "红发的白雪公主",
+      "赤髮白雪姬"
     ]
   },
   {
@@ -20817,6 +21024,19 @@
     ]
   },
   {
+    "name": "Seikai no Monshō",
+    "names": {
+      "en_us": "Seikai no Monshō",
+      "ja_jp": "星界の紋章",
+      "zh_cn": "星界的纹章",
+      "zh_tw": "星界的紋章"
+    },
+    "aliases": [
+      "星界之纹章",
+      "星界纹章"
+    ]
+  },
+  {
     "name": "Seikimatsu Occult Gakuin",
     "names": {
       "en_us": "Seikimatsu Occult Gakuin",
@@ -21788,6 +22008,19 @@
     },
     "aliases": [
       "灵魂黑客2"
+    ]
+  },
+  {
+    "name": "Sound of the Sky",
+    "names": {
+      "en_us": "Sound of the Sky",
+      "ja_jp": "ソ・ラ・ノ・ヲ・ト",
+      "zh_cn": "空之音",
+      "zh_tw": "空之音"
+    },
+    "aliases": [
+      "soranooto",
+      "soranowoto"
     ]
   },
   {
@@ -23209,6 +23442,19 @@
     "aliases": [
       "tasokarehoteltheanimation",
       "黄昏旅馆"
+    ]
+  },
+  {
+    "name": "Tearmoon Empire",
+    "names": {
+      "en_us": "Tearmoon Empire",
+      "ja_jp": "ティアムーン帝国物語～断頭台から始まる、姫の転生逆転ストーリー～",
+      "zh_cn": "迪阿姆帝国物语～从断头台开始的，公主转生逆转传～",
+      "zh_tw": "迪阿姆帝國物語～從斷頭臺開始的，公主轉生逆轉傳～"
+    },
+    "aliases": [
+      "tearmoonteikokumonogataridantoudaikarahajimaruhimenotenseigyakutenstory",
+      "堤亚穆帝国物语从断头台开始公主重生后的逆转人生"
     ]
   },
   {
@@ -27950,6 +28196,18 @@
     ]
   },
   {
+    "name": "Yugo",
+    "names": {
+      "en_us": "Yugo",
+      "ja_jp": "勇午 ～交渉人～",
+      "zh_cn": "交涉人勇午",
+      "zh_tw": "交涉人勇午"
+    },
+    "aliases": [
+      "勇午交涉人"
+    ]
+  },
+  {
     "name": "Yumeiro Patissiere",
     "names": {
       "en_us": "Yumeiro Patissiere",
@@ -28022,6 +28280,33 @@
       "zh_tw": "遊戲王 Go Rush！！"
     },
     "aliases": []
+  },
+  {
+    "name": "Z/X Code reunion",
+    "names": {
+      "en_us": "Z/X Code reunion",
+      "ja_jp": "Z/X Code reunion",
+      "zh_cn": "Z/X Code reunion",
+      "zh_tw": "Z/X Code reunion"
+    },
+    "aliases": [
+      "ゼクスコードリユニオン",
+      "异界群敌代码重组"
+    ]
+  },
+  {
+    "name": "Z/X IGNITION",
+    "names": {
+      "en_us": "Z/X IGNITION",
+      "ja_jp": "Z/X IGNITION",
+      "zh_cn": "Z/X IGNITION",
+      "zh_tw": "Z/X IGNITION"
+    },
+    "aliases": [
+      "zxzillionsofenemyx",
+      "zxゼクスignition",
+      "ゼクスイグニッション"
+    ]
   },
   {
     "name": "ZEGAPAIN",
@@ -28186,6 +28471,16 @@
       "blastoftempest",
       "forsakentempestzetsuennotempest"
     ]
+  },
+  {
+    "name": "Zipang",
+    "names": {
+      "en_us": "Zipang",
+      "ja_jp": "ジパング",
+      "zh_cn": "次元舰队",
+      "zh_tw": "次元艦隊"
+    },
+    "aliases": []
   },
   {
     "name": "Zoids Genesis",
@@ -28363,6 +28658,30 @@
     },
     "aliases": [
       "girlishnumber"
+    ]
+  },
+  {
+    "name": "il sole penetra le illusioni",
+    "names": {
+      "en_us": "il sole penetra le illusioni",
+      "ja_jp": "幻影ヲ駆ケル太陽",
+      "zh_cn": "穿透幻影的太阳",
+      "zh_tw": "穿透幻影的太陽"
+    },
+    "aliases": [
+      "驱影之阳"
+    ]
+  },
+  {
+    "name": "itsuka tenma no kurousagi",
+    "names": {
+      "en_us": "itsuka tenma no kurousagi",
+      "ja_jp": "いつか天魔の黒ウサギ",
+      "zh_cn": "曾几何时天魔的黑兔",
+      "zh_tw": "曾幾何時天魔的黑兔"
+    },
+    "aliases": [
+      "天魔黑兔"
     ]
   },
   {
@@ -28577,6 +28896,19 @@
     },
     "aliases": [
       "ピューパ"
+    ]
+  },
+  {
+    "name": "revisions",
+    "names": {
+      "en_us": "revisions",
+      "ja_jp": "revisions リヴィジョンズ",
+      "zh_cn": "涩谷保卫战",
+      "zh_tw": "澀谷保衛戰"
+    },
+    "aliases": [
+      "新世纪涉谷战港",
+      "涩谷新视界台"
     ]
   },
   {
@@ -29105,6 +29437,17 @@
     ]
   },
   {
+    "name": "かなめも",
+    "names": {
+      "ja_jp": "かなめも",
+      "zh_cn": "加奈日记",
+      "zh_tw": "加奈日記"
+    },
+    "aliases": [
+      "卡娜笔记"
+    ]
+  },
+  {
     "name": "きまぐれオレンジ☆ロード",
     "names": {
       "ja_jp": "きまぐれオレンジ☆ロード",
@@ -29582,6 +29925,18 @@
     ]
   },
   {
+    "name": "ふたりはミルキィホームズ",
+    "names": {
+      "ja_jp": "ふたりはミルキィホームズ",
+      "zh_cn": "两个人是少女福尔摩斯",
+      "zh_tw": "兩個人是少女福爾摩斯"
+    },
+    "aliases": [
+      "ミルキィホームズフェザーズ",
+      "侦探歌剧milkyholmes第三幕"
+    ]
+  },
+  {
     "name": "ぺとぺとさん",
     "names": {
       "ja_jp": "ぺとぺとさん",
@@ -29658,6 +30013,20 @@
     "aliases": []
   },
   {
+    "name": "もし高校野球の女子マネージャーがドラッカーの『マネジメント』を読んだら",
+    "names": {
+      "ja_jp": "もし高校野球の女子マネージャーがドラッカーの『マネジメント』を読んだら",
+      "zh_cn": "如果高中棒球队女子经理读了彼得·德鲁克",
+      "zh_tw": "如果高中棒球隊女子經理讀了彼得·德魯克"
+    },
+    "aliases": [
+      "もしドラ",
+      "如果杜拉",
+      "如果高中女棒球经理读了彼得杜拉克的管理学",
+      "如果高中棒球社女经理读过杜拉克的管理学的话"
+    ]
+  },
+  {
     "name": "ももくり",
     "names": {
       "ja_jp": "ももくり",
@@ -29678,11 +30047,29 @@
     ]
   },
   {
+    "name": "よくわかる現代魔法",
+    "names": {
+      "ja_jp": "よくわかる現代魔法",
+      "zh_cn": "简单易懂的现代魔法",
+      "zh_tw": "簡單易懂的現代魔法"
+    },
+    "aliases": []
+  },
+  {
     "name": "りぜるまいん",
     "names": {
       "ja_jp": "りぜるまいん",
       "zh_cn": "爆弹小新娘",
       "zh_tw": "爆彈小新娘"
+    },
+    "aliases": []
+  },
+  {
+    "name": "アキカン！",
+    "names": {
+      "ja_jp": "アキカン！",
+      "zh_cn": "空罐少女",
+      "zh_tw": "空罐少女"
     },
     "aliases": []
   },
@@ -29851,6 +30238,15 @@
     "aliases": [
       "キューティーハニーフラッシュ"
     ]
+  },
+  {
+    "name": "キョロちゃん",
+    "names": {
+      "ja_jp": "キョロちゃん",
+      "zh_cn": "福星大嘴鸟",
+      "zh_tw": "福星大嘴鳥"
+    },
+    "aliases": []
   },
   {
     "name": "キラッとプリ☆チャン",
@@ -30620,6 +31016,15 @@
     ]
   },
   {
+    "name": "俺たちに翼はない",
+    "names": {
+      "ja_jp": "俺たちに翼はない",
+      "zh_cn": "我们没有翅膀",
+      "zh_tw": "我們沒有翅膀"
+    },
+    "aliases": []
+  },
+  {
     "name": "俺の脳内選択肢が、学園ラブコメを全力で邪魔している",
     "names": {
       "ja_jp": "俺の脳内選択肢が、学園ラブコメを全力で邪魔している",
@@ -30868,6 +31273,18 @@
     },
     "aliases": [
       "只要长得可爱即使是变态你也喜欢吗"
+    ]
+  },
+  {
+    "name": "吉永さん家のガーゴイル",
+    "names": {
+      "ja_jp": "吉永さん家のガーゴイル",
+      "zh_cn": "吉永家的石像怪",
+      "zh_tw": "吉永家的石像怪"
+    },
+    "aliases": [
+      "吉永家的石怪",
+      "吉永家的石雕像"
     ]
   },
   {
@@ -31128,6 +31545,15 @@
     "aliases": [
       "女王陛下小安琪"
     ]
+  },
+  {
+    "name": "妖怪アパートの幽雅な日常",
+    "names": {
+      "ja_jp": "妖怪アパートの幽雅な日常",
+      "zh_cn": "妖怪公寓的优雅日常",
+      "zh_tw": "妖怪公寓的優雅日常"
+    },
+    "aliases": []
   },
   {
     "name": "妖怪ウォッチ シャドウサイド",
@@ -32102,6 +32528,17 @@
     "aliases": []
   },
   {
+    "name": "禍つヴァールハイト",
+    "names": {
+      "ja_jp": "禍つヴァールハイト",
+      "zh_cn": "光之战记",
+      "zh_tw": "光之戰記"
+    },
+    "aliases": [
+      "まがつ"
+    ]
+  },
+  {
     "name": "紅 Kurenai",
     "names": {
       "ja_jp": "紅 Kurenai",
@@ -32232,6 +32669,17 @@
     },
     "aliases": [
       "花之魔法使玛丽铃"
+    ]
+  },
+  {
+    "name": "花右京メイド隊",
+    "names": {
+      "ja_jp": "花右京メイド隊",
+      "zh_cn": "花右京女仆队",
+      "zh_tw": "花右京女僕隊"
+    },
+    "aliases": [
+      "花右京女佣队"
     ]
   },
   {
@@ -32581,6 +33029,19 @@
       "小飛俠阿童木",
       "小飞侠",
       "无敌小飞侠"
+    ]
+  },
+  {
+    "name": "銀河へキックオフ！！",
+    "names": {
+      "ja_jp": "銀河へキックオフ！！",
+      "zh_cn": "银河KICK OFF！！",
+      "zh_tw": "銀河KICK OFF！！"
+    },
+    "aliases": [
+      "到银河比赛",
+      "向银河开球",
+      "银河的世界杯"
     ]
   },
   {
