@@ -5239,6 +5239,18 @@
     ]
   },
   {
+    "name": "Dekin no Mogura: The Earthbound Mole",
+    "names": {
+      "en_us": "Dekin no Mogura: The Earthbound Mole",
+      "ja_jp": "出禁のモグラ",
+      "zh_cn": "禁止出入的鼹鼠",
+      "zh_tw": "禁止出入的鼴鼠"
+    },
+    "aliases": [
+      "出入禁止的鼴鼠"
+    ]
+  },
+  {
     "name": "Delicious Party♡Precure",
     "names": {
       "en_us": "Delicious Party♡Precure",
@@ -11766,6 +11778,19 @@
     ]
   },
   {
+    "name": "Kagihime Monogatari Eikyuu Alice Rondo",
+    "names": {
+      "en_us": "Kagihime Monogatari Eikyuu Alice Rondo",
+      "ja_jp": "鍵姫物語 永久アリス輪舞曲",
+      "zh_cn": "键姬物语",
+      "zh_tw": "鍵姬物語"
+    },
+    "aliases": [
+      "eternalalice",
+      "键姫物语永久爱丽丝轮舞曲"
+    ]
+  },
+  {
     "name": "Kaginado",
     "names": {
       "en_us": "Kaginado",
@@ -13743,6 +13768,20 @@
     ]
   },
   {
+    "name": "MARVEL VS. CAPCOM 2 NEW AGE OF HEROES",
+    "names": {
+      "en_us": "MARVEL VS. CAPCOM 2 NEW AGE OF HEROES",
+      "ja_jp": "MARVEL VS. CAPCOM 2 NEW AGE OF HEROES",
+      "zh_cn": "漫威VS卡普空2：英雄新纪元",
+      "zh_tw": "漫威VS卡普空2：英雄新紀元"
+    },
+    "aliases": [
+      "mvc2",
+      "マーヴルvsカプコン2ニューエイジオブヒーローズ",
+      "漫画英雄对卡普空2新时代的英雄"
+    ]
+  },
+  {
     "name": "MARVEL VS. CAPCOM 3 Fate of Two Worlds",
     "names": {
       "en_us": "MARVEL VS. CAPCOM 3 Fate of Two Worlds",
@@ -15545,6 +15584,18 @@
     ]
   },
   {
+    "name": "My Daemon",
+    "names": {
+      "en_us": "My Daemon",
+      "ja_jp": "ぼくのデーモン",
+      "zh_cn": "我的恶魔",
+      "zh_tw": "我的惡魔"
+    },
+    "aliases": [
+      "ดมอนของผม"
+    ]
+  },
+  {
     "name": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
     "names": {
       "en_us": "My Daughter Left the Nest and Returned an S-Rank Adventurer",
@@ -16412,6 +16463,16 @@
       "忍者杀手se",
       "忍者终结者se"
     ]
+  },
+  {
+    "name": "Ninjala",
+    "names": {
+      "en_us": "Ninjala",
+      "ja_jp": "ニンジャラ",
+      "zh_cn": "泡泡糖忍战",
+      "zh_tw": "泡泡糖忍戰"
+    },
+    "aliases": []
   },
   {
     "name": "Nisekoi",
@@ -18020,6 +18081,18 @@
     "aliases": [
       "美少女战士sailormooncrystal黑暗王国篇",
       "美少女戦士セーラームーンcrystalダークキングダム編"
+    ]
+  },
+  {
+    "name": "Pretty Rhythm All Star Selection",
+    "names": {
+      "en_us": "Pretty Rhythm All Star Selection",
+      "ja_jp": "プリティーリズム・オールスターセレクション",
+      "zh_cn": "美妙旋律 All Star Selection",
+      "zh_tw": "美妙旋律 All Star Selection"
+    },
+    "aliases": [
+      "美妙旋律全星选拔"
     ]
   },
   {

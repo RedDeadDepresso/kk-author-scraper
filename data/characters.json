@@ -1100,6 +1100,22 @@
     ]
   },
   {
+    "name": "Akashiya, Moka",
+    "names": {
+      "en_us": "Akashiya, Moka",
+      "ja_jp": "赤夜萌香",
+      "zh_cn": "赤夜萌香",
+      "zh_tw": "赤夜萌香"
+    },
+    "series": "Rosario + Vampire",
+    "aliases": [
+      "mokaakashiya",
+      "あかしやモカ",
+      "モカあかしや",
+      "萌香赤夜"
+    ]
+  },
+  {
     "name": "Akatsuki, Nagisa",
     "names": {
       "en_us": "Akatsuki, Nagisa",
@@ -4588,6 +4604,17 @@
     ]
   },
   {
+    "name": "Artia",
+    "names": {
+      "en_us": "Artia",
+      "ja_jp": "アティア",
+      "zh_cn": "阿媂娅",
+      "zh_tw": "阿媂婭"
+    },
+    "series": "VTubers",
+    "aliases": []
+  },
+  {
     "name": "Asada, Shino",
     "names": {
       "en_us": "Asada, Shino",
@@ -6057,6 +6084,21 @@
     ]
   },
   {
+    "name": "Azumaya, Koyuki",
+    "names": {
+      "en_us": "Azumaya, Koyuki",
+      "ja_jp": "東谷小雪",
+      "zh_cn": "东谷小雪",
+      "zh_tw": "東谷小雪"
+    },
+    "series": "Sgt. Frog",
+    "aliases": [
+      "koyukiazumaya",
+      "あずまやこゆき",
+      "こゆきあずまや"
+    ]
+  },
+  {
     "name": "Azura",
     "names": {
       "en_us": "Azura",
@@ -7365,6 +7407,19 @@
     ]
   },
   {
+    "name": "CHISA, SHIRAISHI",
+    "names": {
+      "en_us": "CHISA, SHIRAISHI",
+      "ja_jp": "白石千紗",
+      "zh_cn": "白石千纱",
+      "zh_tw": "白石千紗"
+    },
+    "series": "IDOLY PRIDE",
+    "aliases": [
+      "shiraishichisa"
+    ]
+  },
+  {
     "name": "CRYCHIC",
     "names": {
       "en_us": "CRYCHIC",
@@ -8167,6 +8222,24 @@
     ]
   },
   {
+    "name": "Chidori, Michiru",
+    "names": {
+      "en_us": "Chidori, Michiru",
+      "ja_jp": "千鳥, ミチル",
+      "ko_kr": "치도리, 미치루",
+      "zh_cn": "千鸟, 满",
+      "zh_tw": "千鳥, 三千留"
+    },
+    "series": "Blue Archive",
+    "aliases": [
+      "michiru",
+      "michiruchidori",
+      "ミチル",
+      "三千留",
+      "미치루"
+    ]
+  },
+  {
     "name": "Chihaya, Anon",
     "names": {
       "en_us": "Chihaya, Anon",
@@ -8366,6 +8439,19 @@
     ]
   },
   {
+    "name": "Chiz",
+    "names": {
+      "en_us": "Chiz",
+      "ja_jp": "ちぃちゃん",
+      "ko_kr": "치즈",
+      "ru_ru": "Чиз",
+      "zh_cn": "小吱",
+      "zh_tw": "小吱"
+    },
+    "series": "Neverness to Everness",
+    "aliases": []
+  },
+  {
     "name": "Chloé",
     "names": {
       "en_us": "Chloé",
@@ -8424,6 +8510,19 @@
     },
     "series": "Genshin Impact",
     "aliases": []
+  },
+  {
+    "name": "Choso",
+    "names": {
+      "en_us": "Choso",
+      "ja_jp": "脹相",
+      "zh_cn": "胀相",
+      "zh_tw": "脹相"
+    },
+    "series": "Jujutsu Kaisen",
+    "aliases": [
+      "ちょうそう"
+    ]
   },
   {
     "name": "Chou, Mao",
@@ -9147,6 +9246,17 @@
     ]
   },
   {
+    "name": "CompatoLilly",
+    "names": {
+      "en_us": "CompatoLilly",
+      "ja_jp": "こんぺとリリィ",
+      "zh_cn": "金平糖莉莉",
+      "zh_tw": "金平糖莉莉"
+    },
+    "series": "Mahou no Shimai Lulutto Lilly",
+    "aliases": []
+  },
+  {
     "name": "Concord",
     "names": {
       "en_us": "Concord",
@@ -9772,6 +9882,19 @@
       "伊克路西亚丹娜",
       "伊克路西亞丹娜",
       "达娜"
+    ]
+  },
+  {
+    "name": "Dangaioh",
+    "names": {
+      "en_us": "Dangaioh",
+      "ja_jp": "彈劾凰",
+      "zh_cn": "弹劾凰",
+      "zh_tw": "彈劾凰"
+    },
+    "series": "破邪大星ダンガイオー",
+    "aliases": [
+      "ダンガイオー"
     ]
   },
   {
@@ -14177,6 +14300,19 @@
       "天真珈百璃怀特",
       "天真珈百璃懷特",
       "懷特天真珈百璃"
+    ]
+  },
+  {
+    "name": "Gagaga Girl",
+    "names": {
+      "en_us": "Gagaga Girl",
+      "ja_jp": "ガガガガール",
+      "zh_cn": "我我我少女",
+      "zh_tw": "我我我少女"
+    },
+    "series": "遊☆戯☆王ZEXAL",
+    "aliases": [
+      "girlgagaga"
     ]
   },
   {
@@ -20548,6 +20684,21 @@
     ]
   },
   {
+    "name": "Ijino, Yume",
+    "names": {
+      "en_us": "Ijino, Yume",
+      "ja_jp": "虹野ゆめ",
+      "zh_cn": "虹野梦",
+      "zh_tw": "虹野夢"
+    },
+    "series": "Aikatsu Stars!",
+    "aliases": [
+      "yumeijino",
+      "いじのゆめ",
+      "ゆめいじの"
+    ]
+  },
+  {
     "name": "Ikari, Gendou",
     "names": {
       "en_us": "Ikari, Gendou",
@@ -23417,6 +23568,20 @@
     "aliases": [
       "hachisukakuin",
       "はちすかくいん"
+    ]
+  },
+  {
+    "name": "KV-2",
+    "names": {
+      "en_us": "KV-2",
+      "ja_jp": "KV-2",
+      "zh_cn": "KV-2重型坦克",
+      "zh_tw": "KV-2重型坦克"
+    },
+    "series": "GIRLS und PANZER",
+    "aliases": [
+      "ворошилов2клим",
+      "климворошилов2"
     ]
   },
   {
@@ -26621,6 +26786,20 @@
     ]
   },
   {
+    "name": "King DeDeDe",
+    "names": {
+      "en_us": "King DeDeDe",
+      "ja_jp": "デデデ大王",
+      "zh_cn": "帝帝帝大王",
+      "zh_tw": "帝帝帝大王"
+    },
+    "series": "Kirby: Right Back At Ya!",
+    "aliases": [
+      "dededeking",
+      "迪迪迪大王"
+    ]
+  },
+  {
     "name": "Kingyo Hime",
     "names": {
       "en_us": "Kingyo Hime",
@@ -27224,6 +27403,22 @@
       "きりすまふゆ",
       "まふゆきりす",
       "真冬桐須"
+    ]
+  },
+  {
+    "name": "Kiriya, Aoi",
+    "names": {
+      "en_us": "Kiriya, Aoi",
+      "ja_jp": "霧矢あおい",
+      "zh_cn": "雾矢葵",
+      "zh_tw": "霧矢葵"
+    },
+    "series": "Aikatsu! Idol Katsudou!",
+    "aliases": [
+      "aoikiriya",
+      "あおいきりや",
+      "あおい霧矢",
+      "きりやあおい"
     ]
   },
   {
@@ -32843,6 +33038,17 @@
     ]
   },
   {
+    "name": "Lubbock",
+    "names": {
+      "en_us": "Lubbock",
+      "ja_jp": "ラバック",
+      "zh_cn": "拉伯克",
+      "zh_tw": "拉伯克"
+    },
+    "series": "AKAME GA KILL!",
+    "aliases": []
+  },
+  {
     "name": "Luca",
     "names": {
       "en_us": "Luca",
@@ -33158,6 +33364,21 @@
       "露娜玛莉亚霍克",
       "露娜瑪利亞霍克",
       "露娜瑪莉亞霍克"
+    ]
+  },
+  {
+    "name": "Lunatique, Tearju",
+    "names": {
+      "en_us": "Lunatique, Tearju",
+      "ja_jp": "ティアーユ＝ルナティーク",
+      "zh_cn": "鲁纳迪克, 提亚悠",
+      "zh_tw": "魯納迪克, 提亞悠"
+    },
+    "series": "BLACK CAT",
+    "aliases": [
+      "tearjulunatique",
+      "提亚悠鲁纳迪克",
+      "提亞悠魯納迪克"
     ]
   },
   {
@@ -35596,6 +35817,23 @@
     ]
   },
   {
+    "name": "Mei-Yu Wang",
+    "names": {
+      "en_us": "Mei-Yu Wang",
+      "ja_jp": "王美雨",
+      "zh_cn": "王美雨",
+      "zh_tw": "王美雨"
+    },
+    "series": "Classroom of the Elite",
+    "aliases": [
+      "wangmeiyu",
+      "メイユイワン",
+      "ワンメイユイ",
+      "小美みーちゃん",
+      "美雨王"
+    ]
+  },
+  {
     "name": "Meido, Mei",
     "names": {
       "en_us": "Meido, Mei",
@@ -35977,6 +36215,22 @@
     "series": "Monster Musume no Iru Nichijou",
     "aliases": [
       "miia"
+    ]
+  },
+  {
+    "name": "Mia, Alice",
+    "names": {
+      "en_us": "Mia, Alice",
+      "ja_jp": "ミア・アリス",
+      "zh_cn": "艾丽丝, 米娅",
+      "zh_tw": "艾麗絲, 米婭"
+    },
+    "series": "破邪大星ダンガイオー",
+    "aliases": [
+      "alicemia",
+      "アリスミア",
+      "米娅艾丽丝",
+      "米婭艾麗絲"
     ]
   },
   {
@@ -37831,6 +38085,25 @@
     ]
   },
   {
+    "name": "Mitsuka, Souji",
+    "names": {
+      "en_us": "Mitsuka, Souji",
+      "ja_jp": "観束総二",
+      "zh_cn": "观束总二",
+      "zh_tw": "觀束總二"
+    },
+    "series": "Ore, Twintail Ni Narimasu.",
+    "aliases": [
+      "redtail",
+      "soujimitsuka",
+      "tailred",
+      "そうじみつか",
+      "みつかそうじ",
+      "テイルレッド",
+      "红马尾"
+    ]
+  },
+  {
     "name": "Mitsuki, Felicia",
     "names": {
       "en_us": "Mitsuki, Felicia",
@@ -38457,6 +38730,18 @@
     },
     "series": "Azur Lane",
     "aliases": []
+  },
+  {
+    "name": "Miyuki, Ayukawa",
+    "names": {
+      "en_us": "Miyuki, Ayukawa",
+      "ja_jp": "ミユキ・アユカワ"
+    },
+    "series": "BASQUASH",
+    "aliases": [
+      "ayukawamiyuki",
+      "アユカワミユキ"
+    ]
   },
   {
     "name": "Miyuki, Nanase",
@@ -39622,6 +39907,20 @@
       "ranmouri",
       "もうりらん",
       "らんもうり"
+    ]
+  },
+  {
+    "name": "Mr., Popo",
+    "names": {
+      "en_us": "Mr., Popo",
+      "ja_jp": "ミスター・ポポ",
+      "zh_cn": "波波先生",
+      "zh_tw": "波波先生"
+    },
+    "series": "DRAGON BALL",
+    "aliases": [
+      "popomr",
+      "ポポミスター"
     ]
   },
   {
@@ -43267,6 +43566,21 @@
       "akanenonohara",
       "あかねののはら",
       "ののはらあかね"
+    ]
+  },
+  {
+    "name": "Nonoyama, Fuu",
+    "names": {
+      "en_us": "Nonoyama, Fuu",
+      "ja_jp": "野々山風",
+      "zh_cn": "野野山风",
+      "zh_tw": "野野山風"
+    },
+    "series": "Mahou no Shimai Lulutto Lilly",
+    "aliases": [
+      "fuunonoyama",
+      "ののやまふう",
+      "ふうののやま"
     ]
   },
   {
@@ -48791,6 +49105,21 @@
     ]
   },
   {
+    "name": "Ryomen, Sukuna",
+    "names": {
+      "en_us": "Ryomen, Sukuna",
+      "ja_jp": "両面宿儺",
+      "zh_cn": "两面宿傩",
+      "zh_tw": "兩面宿儺"
+    },
+    "series": "Jujutsu Kaisen",
+    "aliases": [
+      "sukunaryomen",
+      "すくなりょうめん",
+      "りょうめんすくな"
+    ]
+  },
+  {
     "name": "Ryomou, Shimei",
     "names": {
       "en_us": "Ryomou, Shimei",
@@ -49018,6 +49347,19 @@
       "kaishimako",
       "かいしまこ",
       "しまこかい"
+    ]
+  },
+  {
+    "name": "SHIZUKU, HYODO",
+    "names": {
+      "en_us": "SHIZUKU, HYODO",
+      "ja_jp": "兵藤雫",
+      "zh_cn": "兵藤雫",
+      "zh_tw": "兵藤雫"
+    },
+    "series": "IDOLY PRIDE",
+    "aliases": [
+      "hyodoshizuku"
     ]
   },
   {
@@ -56404,6 +56746,21 @@
     "aliases": []
   },
   {
+    "name": "Suno",
+    "names": {
+      "en_us": "Suno",
+      "ja_jp": "スノ",
+      "zh_cn": "丝诺",
+      "zh_tw": "絲諾"
+    },
+    "series": "DRAGON BALL",
+    "aliases": [
+      "snow",
+      "斯诺",
+      "苏诺"
+    ]
+  },
+  {
     "name": "Sunohara, Kokona",
     "names": {
       "en_us": "Sunohara, Kokona",
@@ -58244,6 +58601,20 @@
     ]
   },
   {
+    "name": "Takeshi",
+    "names": {
+      "en_us": "Takeshi",
+      "ja_jp": "タケシ",
+      "zh_cn": "小刚",
+      "zh_tw": "小剛"
+    },
+    "series": "Pokemon",
+    "aliases": [
+      "brock",
+      "小刚动画"
+    ]
+  },
+  {
     "name": "Takeuchi, Yuka",
     "names": {
       "en_us": "Takeuchi, Yuka",
@@ -58686,6 +59057,17 @@
     "aliases": []
   },
   {
+    "name": "Tashigi",
+    "names": {
+      "en_us": "Tashigi",
+      "ja_jp": "たしぎ",
+      "zh_cn": "达斯琪",
+      "zh_tw": "達斯琪"
+    },
+    "series": "ONE PIECE",
+    "aliases": []
+  },
+  {
     "name": "Tashkent",
     "names": {
       "en_us": "Tashkent",
@@ -58710,6 +59092,19 @@
       "tornadoterrible",
       "战栗的龙卷风",
       "戰慄的龍捲風"
+    ]
+  },
+  {
+    "name": "Tatsumi",
+    "names": {
+      "en_us": "Tatsumi",
+      "ja_jp": "タツミ",
+      "zh_cn": "塔兹米",
+      "zh_tw": "塔茲米"
+    },
+    "series": "AKAME GA KILL!",
+    "aliases": [
+      "辰巳"
     ]
   },
   {
@@ -67355,6 +67750,18 @@
     ]
   },
   {
+    "name": "Zuo Le",
+    "names": {
+      "en_us": "Zuo Le",
+      "ja_jp": "ズオ・ラウ",
+      "ko_kr": "좌락",
+      "zh_cn": "左乐",
+      "zh_tw": "左樂"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Zwei",
     "names": {
       "en_us": "Zwei",
@@ -68031,6 +68438,25 @@
       "通行人",
       "閒角",
       "闲角"
+    ]
+  },
+  {
+    "name": "mugiwara no ichimi",
+    "names": {
+      "en_us": "mugiwara no ichimi",
+      "ja_jp": "麦わらの一味",
+      "zh_cn": "草帽一伙",
+      "zh_tw": "草帽一夥"
+    },
+    "series": "ONE PIECE",
+    "aliases": [
+      "hatsstraw",
+      "noichimimugiwara",
+      "strawhats",
+      "むぎわらのいちみ",
+      "草帽一行人",
+      "草帽海贼团",
+      "麦わら海賊団"
     ]
   },
   {
