@@ -1,8 +1,10 @@
 package main
 
 import (
+	"encoding/json"
 	"os"
 	"path/filepath"
+	"strings"
 	"testing"
 )
 
@@ -72,5 +74,27 @@ func TestAddKknowTelegram(t *testing.T) {
 	empty := &Lookup{}
 	if a, k := empty.addKknowTelegram("kknowcc", nil); a != 0 || k != 0 || empty.Telegram != nil {
 		t.Fatal("nothing to add must leave Telegram nil")
+	}
+}
+
+func TestAddKknowPosts(t *testing.T) {
+	l := &Lookup{}
+	if n := l.addKknowPosts("kknowcc", nil); n != 0 || l.Telegram != nil {
+		t.Fatal("nothing to add must leave Telegram nil")
+	}
+	idx := map[string]int{"92041": 8467, "92031": 8466}
+	if n := l.addKknowPosts("kknowcc", idx); n != 2 {
+		t.Fatalf("added %d", n)
+	}
+	if l.Telegram == nil || l.Telegram.Posts == nil || l.Telegram.Users == nil {
+		t.Fatal("maps must not be nil")
+	}
+	k := l.Telegram.KKnow
+	if k == nil || k.Chat != "kknowcc" || k.Posts["92041"] != 8467 || k.Posts["92031"] != 8466 {
+		t.Fatalf("kknow %+v", k)
+	}
+	b, err := json.Marshal(l)
+	if err != nil || !strings.Contains(string(b), `"kknow":{"chat":"kknowcc","posts":{"92031":8466,"92041":8467}}`) {
+		t.Fatalf("json %s (%v)", b, err)
 	}
 }

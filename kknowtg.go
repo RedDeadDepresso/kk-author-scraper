@@ -15,6 +15,9 @@ package main
 //    92041 is the kknow post id; the lowest message id wins when a post has several) and adds
 //    telegram.posts[<artwork id>] = "<chat>/<message id>", i.e. https://t.me/<chat>/<message id>.
 //    Artworks that already have a Telegram entry from telegram_pixiv.json keep it.
+//    The same index also gives telegram.kknow = {chat, posts: {<kknow post id>: <message id>}},
+//    which the extension uses to show a Telegram button on those posts on kknow.cc itself.
+//    That part needs only the export, not the artwork cache.
 //
 // The kknow login cookie, if the forum wants one for searching, is read from KKNOW_COOKIE like
 // in kknow.go.
@@ -340,23 +343,51 @@ func (l *Lookup) addKknowTelegram(chat string, art map[string]int) (added, kept 
 	return added, kept
 }
 
-// kknowTelegramExtra is the lookupExtra that adds the kknow artworks to a lookup build. The
-// files are read when it runs. A missing file is skipped (with a log line) when optional.
+// addKknowPosts adds telegram.kknow: kknow post id -> message id of the public chat.
+func (l *Lookup) addKknowPosts(chat string, idx map[string]int) int {
+	if len(idx) == 0 || chat == "" {
+		return 0
+	}
+	if l.Telegram == nil {
+		l.Telegram = &LookupTelegram{Posts: map[string]string{}, Users: map[string]string{}}
+	}
+	if l.Telegram.Posts == nil {
+		l.Telegram.Posts = map[string]string{}
+	}
+	if l.Telegram.Users == nil {
+		l.Telegram.Users = map[string]string{}
+	}
+	posts := make(map[string]int, len(idx))
+	for id, msg := range idx {
+		posts[id] = msg
+	}
+	l.Telegram.KKnow = &LookupKknow{Chat: chat, Posts: posts}
+	return len(posts)
+}
+
+// kknowTelegramExtra is the lookupExtra that adds the kknow posts and artworks to a lookup
+// build. The files are read when it runs. A missing file is skipped (with a log line) when
+// optional; a missing artwork cache only skips the pixiv artworks, not the kknow posts.
 func kknowTelegramExtra(artworksPath, exportPath, chat string, optional bool) lookupExtra {
 	return func(l *Lookup) error {
-		for _, p := range []string{artworksPath, exportPath} {
-			if _, err := os.Stat(p); errors.Is(err, os.ErrNotExist) && optional {
-				log.Printf("lookup file: kknow telegram links skipped (%s not found)", p)
-				return nil
-			}
-		}
-		cache := &kknowArtworkCache{}
-		if err := loadJSON(artworksPath, cache); err != nil {
-			return fmt.Errorf("loading %s: %w", artworksPath, err)
+		if _, err := os.Stat(exportPath); errors.Is(err, os.ErrNotExist) && optional {
+			log.Printf("lookup file: kknow telegram links skipped (%s not found)", exportPath)
+			return nil
 		}
 		idx, err := loadKknowTgIndex(exportPath)
 		if err != nil {
 			return fmt.Errorf("reading the Telegram export: %w", err)
+		}
+		n := l.addKknowPosts(chat, idx)
+		log.Printf("lookup file: kknow posts with a Telegram message: %d", n)
+
+		if _, err := os.Stat(artworksPath); errors.Is(err, os.ErrNotExist) && optional {
+			log.Printf("lookup file: kknow artwork links skipped (%s not found)", artworksPath)
+			return nil
+		}
+		cache := &kknowArtworkCache{}
+		if err := loadJSON(artworksPath, cache); err != nil {
+			return fmt.Errorf("loading %s: %w", artworksPath, err)
 		}
 		art, noMessage := kknowTelegramPosts(cache, idx)
 		added, kept := l.addKknowTelegram(chat, art)

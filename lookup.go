@@ -40,6 +40,16 @@ type Lookup struct {
 type LookupTelegram struct {
 	Posts map[string]string `json:"posts"` // pixiv post id
 	Users map[string]string `json:"users"` // pixiv user id
+	// KKnow: the kknow.cc forum posts that have a message in the public kknow Telegram chat
+	// (see kknowtg.go). Used by the extension to put a Telegram button on those forum posts.
+	KKnow *LookupKknow `json:"kknow,omitempty"`
+}
+
+// LookupKknow maps a kknow.cc post id to a message of one public Telegram chat. The link is
+// https://t.me/<Chat>/<message id>. The chat is stored once because every message is in it.
+type LookupKknow struct {
+	Chat  string         `json:"chat"`
+	Posts map[string]int `json:"posts"` // kknow post id -> message id
 }
 
 // LookupUser is one pixiv account.

@@ -87,6 +87,11 @@ that links it. Chats marked `no_lookup` are skipped; of the others a post takes 
 `telegram_chats.json` (saved as `order` in each chat's state) and a user the earliest message. The path looks like `name/123`, `c/1234567890/123`, or `name/42/123` inside forum topic 42, and the link is `https://t.me/<path>`.
 The extension then shows a **TG** badge on pixiv thumbnails of such posts and a Telegram chip on artwork and artist pages.
 
+`telegram.kknow` is a third map, built from `data/kknow_export.json` (the public kknow chat, `-kknow-telegram-chat`,
+default `kknowcc`): `{"chat": "kknowcc", "posts": {"<kknow.cc post id>": <message id>}}`, the lowest message id when a
+post has several. The extension uses it to put a Telegram button on those posts on kknow.cc; the link is
+`https://t.me/<chat>/<message id>`. It needs only the export, not `cache/pixiv/kknow_artworks.json`.
+
 `lookup.json` is published on GitHub Pages, so every chat that is not marked `"no_lookup": true` is public there:
 mark private chats (their `t.me/c/...` links only open for members, and show the chat id). A link seen in a
 private and a public chat points at the public one; one seen only in private chats is left out.
