@@ -513,30 +513,46 @@ func TestSearchCanaryIsTheBiggestClosedWindow(t *testing.T) {
 	}
 }
 
-func TestRunSearchThenJumpsOverARange(t *testing.T) {
+func TestRunSearchSkipsAReadRange(t *testing.T) {
 	var reqs []req
 	a := searchTestApp(t, &reqs, func(r req) (int, string) {
-		return 200, searchBodyTotal(pageWorks(r.p*100, 60, "2018-06-01"), 1000, 60) // one page per window
+		return 200, searchBodyTotal(pageWorks(r.p*100, 60, "2018-06-01"), 1000, 60) // one full page per window
 	})
-	a.search.Window = &SearchWindow{From: "2020-01-01", Page: 0}
-	a.search.Then = &SearchWindow{From: "2026-09-08"}
-	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 4))
-	want := []req{{"2020-01-01", "2020-12-31", 1}, {"2026-09-08", "", 1}}
+	// 2021 .. 2025 are read in order; only the start of the window after 2025 moves
+	a.search.Window = &SearchWindow{From: "2021-01-01"}
+	a.search.Skip = &SearchSkip{From: "2026-01-01", To: "2026-09-07"}
+	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 0))
+	want := []req{
+		{"2021-01-01", "2021-12-31", 1}, {"2022-01-01", "2022-12-31", 1}, {"2023-01-01", "2023-12-31", 1},
+		{"2024-01-01", "2024-12-31", 1}, {"2025-01-01", "2025-12-31", 1},
+		{"2026-09-08", "", 1}, // 2026-01-01 lies in the skipped range
+	}
 	if !reflect.DeepEqual(reqs, want) {
 		t.Fatalf("requests = %+v", reqs)
 	}
-	if a.search.Then != nil {
-		t.Errorf("then must be cleared: %+v", a.search.Then)
+	if a.search.Skip != nil {
+		t.Errorf("skip must be cleared once it is used: %+v", a.search.Skip)
 	}
 
-	// a "then" that does not lie ahead is dropped and the windows go on one after the other
+	// a range the search is already past is dropped, and a bad one is ignored
+	for _, k := range []*SearchSkip{{From: "2019-01-01", To: "2019-06-30"}, {From: "x", To: "y"}} {
+		reqs = nil
+		a.search.Window = &SearchWindow{From: "2021-01-01"}
+		a.search.Skip = k
+		a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 2))
+		want = []req{{"2021-01-01", "2021-12-31", 1}, {"2022-01-01", "2022-12-31", 1}}
+		if !reflect.DeepEqual(reqs, want) || a.search.Skip != nil {
+			t.Errorf("skip %+v: requests = %+v, skip left = %+v", k, reqs, a.search.Skip)
+		}
+	}
+
+	// a range that lies ahead of the next window does not move it yet
 	reqs = nil
-	a.search.Window = &SearchWindow{From: "2020-01-01"}
-	a.search.Then = &SearchWindow{From: "2019-01-01"}
-	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 2))
-	want = []req{{"2020-01-01", "2020-12-31", 1}, {"2021-01-01", "2021-12-31", 1}}
-	if !reflect.DeepEqual(reqs, want) || a.search.Then != nil {
-		t.Errorf("requests = %+v, then = %+v", reqs, a.search.Then)
+	a.search.Window = &SearchWindow{From: "2021-01-01"}
+	a.search.Skip = &SearchSkip{From: "2026-01-01", To: "2026-09-07"}
+	a.runSearch(context.Background(), opts("2018-01-01", "2026-12-04", 12, 1))
+	if want = []req{{"2021-01-01", "2021-12-31", 1}}; !reflect.DeepEqual(reqs, want) || a.search.Skip == nil || a.search.Window.From != "2022-01-01" {
+		t.Errorf("requests = %+v, skip = %+v, window = %+v", reqs, a.search.Skip, a.search.Window)
 	}
 }
 

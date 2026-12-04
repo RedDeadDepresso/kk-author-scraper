@@ -78,13 +78,19 @@ type SearchCanary struct {
 	Total int    `json:"total"`
 }
 
+// SearchSkip is a range of days (both included) that was read already.
+type SearchSkip struct {
+	From string `json:"from"`
+	To   string `json:"to"`
+}
+
 // SearchCache is cache/pixiv/search.json.
 type SearchCache struct {
 	Window *SearchWindow `json:"window,omitempty"` // nil before the first run
-	// Then is written by hand to skip a range: when the current closed window is done, the
-	// search goes on at Then instead of the day after it (if Then starts later), and Then is
-	// cleared.
-	Then   *SearchWindow          `json:"then,omitempty"`
+	// Skip is written by hand: a window that would start inside this range starts the day
+	// after it instead, and Skip is cleared once the search has got past it. It only moves the
+	// start of a window; a window that starts before the range is read through it.
+	Skip   *SearchSkip            `json:"skip,omitempty"`
 	Canary *SearchCanary          `json:"canary,omitempty"`
 	Users  map[string]SearchFound `json:"users"`
 }
@@ -454,14 +460,20 @@ outer:
 		}
 		windows++
 		next := &SearchWindow{From: to.AddDate(0, 0, 1).Format(searchDateLayout)}
-		if t := a.search.Then; t != nil {
-			if _, err := time.Parse(searchDateLayout, t.From); err != nil {
-				log.Printf("warning: pixiv search: bad \"then\" start %q in the cache, ignored", t.From)
-			} else if t.From > next.From {
-				log.Printf("pixiv search: jumping to %s as the cache says", t.From)
-				next = &SearchWindow{From: t.From, To: t.To, Page: t.Page}
+		if k := a.search.Skip; k != nil {
+			_, errFrom := time.Parse(searchDateLayout, k.From)
+			skipTo, errTo := time.Parse(searchDateLayout, k.To)
+			switch {
+			case errFrom != nil || errTo != nil:
+				log.Printf("warning: pixiv search: bad \"skip\" range %s..%s in the cache, ignored", k.From, k.To)
+				a.search.Skip = nil
+			case next.From >= k.From && next.From <= k.To:
+				next.From = skipTo.AddDate(0, 0, 1).Format(searchDateLayout)
+				log.Printf("pixiv search: skipping %s..%s as the cache says, the next window starts at %s", k.From, k.To, next.From)
+				a.search.Skip = nil
+			case next.From > k.To:
+				a.search.Skip = nil // already past it
 			}
-			a.search.Then = nil
 		}
 		a.search.Window = next
 	}
