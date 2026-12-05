@@ -680,6 +680,18 @@
     "aliases": []
   },
   {
+    "name": "AO HARU RIDE",
+    "names": {
+      "en_us": "AO HARU RIDE",
+      "ja_jp": "アオハライド",
+      "zh_cn": "青春之旅",
+      "zh_tw": "青春之旅"
+    },
+    "aliases": [
+      "闪烁的青春"
+    ]
+  },
+  {
     "name": "AQUARION EVOL",
     "names": {
       "en_us": "AQUARION EVOL",
@@ -2496,6 +2508,22 @@
       "怕痛的我把防御力点满就对了",
       "盾娘",
       "防振り"
+    ]
+  },
+  {
+    "name": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2",
+    "names": {
+      "en_us": "BOFURI: I Don't Want to Get Hurt, so I'll Max Out My Defense. Season 2",
+      "ja_jp": "痛いのは嫌なので防御力に極振りしたいと思います。2",
+      "zh_cn": "因为太怕痛就全点防御力了。2",
+      "zh_tw": "因為太怕痛就全點防禦力了。2"
+    },
+    "aliases": [
+      "itainowaiyananodebougyoryokunikyokufurishitaitoomoimasu2",
+      "因为太怕痛就全点防御力了第二季",
+      "怕痛的我把防御力点满就对了2",
+      "盾娘2",
+      "防振り2"
     ]
   },
   {
@@ -4320,6 +4348,16 @@
     ]
   },
   {
+    "name": "Chronicles of the Going Home Club",
+    "names": {
+      "en_us": "Chronicles of the Going Home Club",
+      "ja_jp": "帰宅部活動記録",
+      "zh_cn": "归宅部活动记录",
+      "zh_tw": "歸宅部活動記錄"
+    },
+    "aliases": []
+  },
+  {
     "name": "Chu-2 byo demo KOI ga shitai",
     "names": {
       "en_us": "Chu-2 byo demo KOI ga shitai",
@@ -4793,6 +4831,16 @@
       "zh_tw": "約會大作戰"
     },
     "aliases": []
+  },
+  {
+    "name": "DAYS",
+    "names": {
+      "en_us": "DAYS",
+      "ja_jp": "DAYS"
+    },
+    "aliases": [
+      "デイズ"
+    ]
   },
   {
     "name": "DEAD MOUNT DEATH PLAY",
@@ -5574,6 +5622,14 @@
     "aliases": [
       "吉姆王"
     ]
+  },
+  {
+    "name": "Destiny Unchain Online",
+    "names": {
+      "en_us": "Destiny Unchain Online",
+      "ja_jp": "Destiny Unchain Online"
+    },
+    "aliases": []
   },
   {
     "name": "Destiny of the Shrine Maiden",
@@ -6633,6 +6689,18 @@
     ]
   },
   {
+    "name": "EarthBound",
+    "names": {
+      "en_us": "EarthBound",
+      "ja_jp": "MOTHER2 ギーグの逆襲",
+      "zh_cn": "地球冒险2",
+      "zh_tw": "地球冒險2"
+    },
+    "aliases": [
+      "母亲2"
+    ]
+  },
+  {
     "name": "Egumi Legacy",
     "names": {
       "en_us": "Egumi Legacy",
@@ -7035,6 +7103,16 @@
     "aliases": [
       "ff16"
     ]
+  },
+  {
+    "name": "FLIP FLAPPERS",
+    "names": {
+      "en_us": "FLIP FLAPPERS",
+      "ja_jp": "フリップフラッパーズ",
+      "zh_cn": "轻拍翻转小魔女",
+      "zh_tw": "輕拍翻轉小魔女"
+    },
+    "aliases": []
   },
   {
     "name": "FLOWER AND ASURA",
@@ -8872,6 +8950,19 @@
     ]
   },
   {
+    "name": "Getter Robo Arc",
+    "names": {
+      "en_us": "Getter Robo Arc",
+      "ja_jp": "ゲッターロボ アーク",
+      "zh_cn": "盖塔机器人ARC",
+      "zh_tw": "蓋塔機器人ARC"
+    },
+    "aliases": [
+      "三一萬能俠arc",
+      "蓋特機器人arc"
+    ]
+  },
+  {
     "name": "Ghost in the Shell",
     "names": {
       "en_us": "Ghost in the Shell",
@@ -9033,6 +9124,22 @@
       "女朋友and女朋友",
       "女朋友vs女朋友",
       "她也是女友"
+    ]
+  },
+  {
+    "name": "Girls beyond the youth KOYA",
+    "names": {
+      "en_us": "Girls beyond the youth KOYA",
+      "ja_jp": "少女たちは荒野を目指す",
+      "zh_cn": "少女们向荒野进发",
+      "zh_tw": "少女們向荒野進發"
+    },
+    "aliases": [
+      "girlsbeyondthewasteland",
+      "shokomeza",
+      "shoujotachiwakouyaomezasu",
+      "しょうじょたちはこうやをめざす",
+      "しょこめざ"
     ]
   },
   {
@@ -12066,6 +12173,14 @@
     "aliases": []
   },
   {
+    "name": "KAMITSUBAKI CITY REGENERATE",
+    "names": {
+      "en_us": "KAMITSUBAKI CITY REGENERATE",
+      "ja_jp": "神椿市建設中。REGENERATE"
+    },
+    "aliases": []
+  },
+  {
     "name": "KEIJO HiP WHiP GiRL",
     "names": {
       "en_us": "KEIJO HiP WHiP GiRL",
@@ -12594,6 +12709,18 @@
     ]
   },
   {
+    "name": "Kawaisugi Crisis",
+    "names": {
+      "en_us": "Kawaisugi Crisis",
+      "ja_jp": "カワイスギクライシス",
+      "zh_cn": "可爱过头大危机",
+      "zh_tw": "可愛過頭大危機"
+    },
+    "aliases": [
+      "toocutecrisis"
+    ]
+  },
+  {
     "name": "Kaya-chan Isn't Scary",
     "names": {
       "en_us": "Kaya-chan Isn't Scary",
@@ -12684,6 +12811,16 @@
       "ja_jp": "怪物事変",
       "zh_cn": "怪物事变",
       "zh_tw": "怪物事變"
+    },
+    "aliases": []
+  },
+  {
+    "name": "Kemonozume",
+    "names": {
+      "en_us": "Kemonozume",
+      "ja_jp": "ケモノヅメ",
+      "zh_cn": "兽爪",
+      "zh_tw": "獸爪"
     },
     "aliases": []
   },
@@ -13206,6 +13343,19 @@
     ]
   },
   {
+    "name": "Kuma Kuma Kuma Bear Punch!",
+    "names": {
+      "en_us": "Kuma Kuma Kuma Bear Punch!",
+      "ja_jp": "くまクマ熊ベアーぱーんち！",
+      "zh_cn": "熊熊勇闯异世界 Punch!",
+      "zh_tw": "熊熊勇闖異世界 Punch!"
+    },
+    "aliases": [
+      "熊熊punch",
+      "熊熊勇闯异世界第二季"
+    ]
+  },
+  {
     "name": "Kuma Miko Girl Meets Bear",
     "names": {
       "en_us": "Kuma Miko Girl Meets Bear",
@@ -13613,6 +13763,19 @@
     ]
   },
   {
+    "name": "Laid-Back Camp Movie",
+    "names": {
+      "en_us": "Laid-Back Camp Movie",
+      "ja_jp": "映画 ゆるキャン△",
+      "zh_cn": "电影 摇曳露营△",
+      "zh_tw": "電影 搖曳露營△"
+    },
+    "aliases": [
+      "eigayurucamp",
+      "yurucampmovie"
+    ]
+  },
+  {
     "name": "Lamune",
     "names": {
       "en_us": "Lamune",
@@ -13728,6 +13891,18 @@
     },
     "aliases": [
       "黑客黄昏腕轮传说"
+    ]
+  },
+  {
+    "name": "Lessons in Love",
+    "names": {
+      "en_us": "Lessons in Love",
+      "ja_jp": "Lessons in Love",
+      "zh_cn": "恋爱课程",
+      "zh_tw": "戀愛課程"
+    },
+    "aliases": [
+      "thelegendofthehuggyboy"
     ]
   },
   {
@@ -14090,6 +14265,18 @@
     },
     "aliases": [
       "lovelivenijigasakihighschoolidolclub"
+    ]
+  },
+  {
+    "name": "Love Live! School idol festival 2 MIRACLE LIVE!",
+    "names": {
+      "en_us": "Love Live! School idol festival 2 MIRACLE LIVE!",
+      "ja_jp": "ラブライブ！スクールアイドルフェスティバル2 MIRACLE LIVE!",
+      "zh_cn": "LoveLive！学园偶像祭2",
+      "zh_tw": "LoveLive！學園偶像祭2"
+    },
+    "aliases": [
+      "スクフェス2"
     ]
   },
   {
@@ -14986,6 +15173,19 @@
     ]
   },
   {
+    "name": "Magical Girl Ore",
+    "names": {
+      "en_us": "Magical Girl Ore",
+      "ja_jp": "魔法少女 俺",
+      "zh_cn": "魔法少女俺",
+      "zh_tw": "魔法少女俺"
+    },
+    "aliases": [
+      "mahoushoujoore",
+      "老子是魔法少女"
+    ]
+  },
+  {
     "name": "Magical Princess Minky Momo",
     "names": {
       "en_us": "Magical Princess Minky Momo",
@@ -15760,6 +15960,21 @@
     ]
   },
   {
+    "name": "Mobile Police Patlabor the Movie 2",
+    "names": {
+      "en_us": "Mobile Police Patlabor the Movie 2",
+      "ja_jp": "機動警察パトレイバー 2 the Movie",
+      "zh_cn": "机动警察剧场版2 和平保卫战",
+      "zh_tw": "機動警察劇場版2 和平保衛戰"
+    },
+    "aliases": [
+      "机动警察2和平保卫战",
+      "机动警察剧场版2",
+      "机动警察和平保卫战",
+      "机动警察电影版2"
+    ]
+  },
+  {
     "name": "Mobile Suit Gundam 00",
     "names": {
       "en_us": "Mobile Suit Gundam 00",
@@ -15908,6 +16123,19 @@
     "aliases": [
       "forestboy",
       "燃烧吧大哥"
+    ]
+  },
+  {
+    "name": "Moetan",
+    "names": {
+      "en_us": "Moetan",
+      "ja_jp": "もえたん",
+      "zh_cn": "萌单",
+      "zh_tw": "萌單"
+    },
+    "aliases": [
+      "萌える英単語",
+      "萌之英语单词"
     ]
   },
   {
@@ -16376,6 +16604,29 @@
       "我的英雄學院之非法英雄",
       "正义使者",
       "正義使者"
+    ]
+  },
+  {
+    "name": "My Home Hero",
+    "names": {
+      "en_us": "My Home Hero",
+      "ja_jp": "マイホームヒーロー",
+      "zh_cn": "我家的英雄",
+      "zh_tw": "我家的英雄"
+    },
+    "aliases": []
+  },
+  {
+    "name": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
+    "names": {
+      "en_us": "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!",
+      "ja_jp": "転生賢者の異世界ライフ～第二の職業を得て、世界最強になりました～",
+      "zh_cn": "转生贤者的异世界生活～取得第二职业，成为世界最强～",
+      "zh_tw": "轉生賢者的異世界生活～取得第二職業，成為世界最強～"
+    },
+    "aliases": [
+      "tenseikenjanoisekailifedaininoshokugyouoetesekaisaikyouninarimashita",
+      "转生贤者的异世界生活获得第二职业并成为世界最强"
     ]
   },
   {
@@ -17449,6 +17700,19 @@
     ]
   },
   {
+    "name": "ONE PIECE STAMPEDE",
+    "names": {
+      "en_us": "ONE PIECE STAMPEDE",
+      "ja_jp": "ONE PIECE STAMPEDE",
+      "zh_cn": "航海王：狂热行动",
+      "zh_tw": "航海王：狂熱行動"
+    },
+    "aliases": [
+      "海贼王狂热行动",
+      "航海王剧场版夺宝争霸战"
+    ]
+  },
+  {
     "name": "ONIHEI",
     "names": {
       "en_us": "ONIHEI",
@@ -18144,6 +18408,18 @@
       "プリティーリズムプリパラ",
       "星光乐园",
       "棱镜天堂"
+    ]
+  },
+  {
+    "name": "PRISM ARK",
+    "names": {
+      "en_us": "PRISM ARK",
+      "ja_jp": "PRISM ARK"
+    },
+    "aliases": [
+      "プリズムアーク",
+      "棱柱方舟",
+      "棱镜圣舟"
     ]
   },
   {
@@ -19342,6 +19618,19 @@
     },
     "aliases": [
       "灵感"
+    ]
+  },
+  {
+    "name": "RE-MAIN",
+    "names": {
+      "en_us": "RE-MAIN",
+      "ja_jp": "RE-MAIN",
+      "zh_cn": "RE-MAIN：少年与水球",
+      "zh_tw": "RE-MAIN：少年與水球"
+    },
+    "aliases": [
+      "リメイン",
+      "少年与水球"
     ]
   },
   {
@@ -23151,6 +23440,18 @@
     ]
   },
   {
+    "name": "Supernatural Beast City",
+    "names": {
+      "en_us": "Supernatural Beast City",
+      "ja_jp": "妖獣都市",
+      "zh_cn": "妖兽都市",
+      "zh_tw": "妖獸都市"
+    },
+    "aliases": [
+      "wickedcity"
+    ]
+  },
+  {
     "name": "Suzume",
     "names": {
       "en_us": "Suzume",
@@ -23231,6 +23532,19 @@
     "aliases": [
       "kijingentoushou",
       "キジンゲントウショウ"
+    ]
+  },
+  {
+    "name": "TADAIMA, OKAERI",
+    "names": {
+      "en_us": "TADAIMA, OKAERI",
+      "ja_jp": "ただいま、おかえり",
+      "zh_cn": "我回来了，欢迎回来",
+      "zh_tw": "我回來了，歡迎回來"
+    },
+    "aliases": [
+      "welcomehome",
+      "我回来了欢迎回家"
     ]
   },
   {
@@ -23768,6 +24082,19 @@
     ]
   },
   {
+    "name": "TSUKIUTA THE ANIMATION",
+    "names": {
+      "en_us": "TSUKIUTA THE ANIMATION",
+      "ja_jp": "ツキウタ。 THE ANIMATION",
+      "zh_cn": "月歌",
+      "zh_tw": "月歌"
+    },
+    "aliases": [
+      "ツキアニ",
+      "月歌theanimation"
+    ]
+  },
+  {
     "name": "TSUMASHO",
     "names": {
       "en_us": "TSUMASHO",
@@ -24302,6 +24629,19 @@
     "aliases": [
       "chikyūbōeikigyōdaigādo",
       "地球防御企业"
+    ]
+  },
+  {
+    "name": "Terror in Resonance",
+    "names": {
+      "en_us": "Terror in Resonance",
+      "ja_jp": "残響のテロル",
+      "zh_cn": "东京残响",
+      "zh_tw": "東京殘響"
+    },
+    "aliases": [
+      "zankyounoterror",
+      "恐怖残响"
     ]
   },
   {
@@ -26021,6 +26361,22 @@
     ]
   },
   {
+    "name": "The Wind Rises",
+    "names": {
+      "en_us": "The Wind Rises",
+      "ja_jp": "風立ちぬ",
+      "zh_cn": "起风了",
+      "zh_tw": "起風了"
+    },
+    "aliases": [
+      "风儿起",
+      "风立",
+      "风起",
+      "风起了",
+      "风雪黄昏"
+    ]
+  },
+  {
     "name": "The Wonderful Wizard Of Oz",
     "names": {
       "en_us": "The Wonderful Wizard Of Oz",
@@ -26153,6 +26509,18 @@
       "mahoukakoukounorettousei",
       "抗中奇侠",
       "魔法科高中的劣等生"
+    ]
+  },
+  {
+    "name": "The tale of outcasts",
+    "names": {
+      "en_us": "The tale of outcasts",
+      "ja_jp": "ノケモノたちの夜",
+      "zh_cn": "沦落者之夜",
+      "zh_tw": "淪落者之夜"
+    },
+    "aliases": [
+      "nokemonotachinoyoru"
     ]
   },
   {
@@ -26736,6 +27104,20 @@
     },
     "aliases": [
       "hamtaro"
+    ]
+  },
+  {
+    "name": "TrymenT ―Ima o Kaetai to Negau Anata e―",
+    "names": {
+      "en_us": "TrymenT ―Ima o Kaetai to Negau Anata e―",
+      "ja_jp": "TrymenT ―今を変えたいと願うあなたへ―",
+      "zh_cn": "TrymenT —献给渴望改变的你—",
+      "zh_tw": "TrymenT —獻給渴望改變的你—"
+    },
+    "aliases": [
+      "tryment",
+      "献给渴望改变的你",
+      "獻給渴望改變的你"
     ]
   },
   {
@@ -29629,6 +30011,18 @@
     ]
   },
   {
+    "name": "platinum end",
+    "names": {
+      "en_us": "platinum end",
+      "ja_jp": "プラチナエンド",
+      "zh_cn": "白金终局",
+      "zh_tw": "白金終局"
+    },
+    "aliases": [
+      "铂金终局"
+    ]
+  },
+  {
     "name": "potemayo",
     "names": {
       "en_us": "potemayo",
@@ -29709,6 +30103,19 @@
     "aliases": [
       "天体的方式",
       "天体运行式"
+    ]
+  },
+  {
+    "name": "sugar apple fairy tale",
+    "names": {
+      "en_us": "sugar apple fairy tale",
+      "ja_jp": "シュガーアップル・フェアリーテイル",
+      "zh_cn": "银砂糖师与黑妖精",
+      "zh_tw": "銀砂糖師與黑妖精"
+    },
+    "aliases": [
+      "砂糖苹果童话故事银砂糖师与黑妖精",
+      "银砂糖师与黑色妖精"
     ]
   },
   {
@@ -30011,6 +30418,18 @@
     ]
   },
   {
+    "name": "あまえないでよっ!!",
+    "names": {
+      "ja_jp": "あまえないでよっ!!",
+      "zh_cn": "不要撒娇哦!!",
+      "zh_tw": "不要撒嬌哦!!"
+    },
+    "aliases": [
+      "极乐天师",
+      "極樂天師"
+    ]
+  },
+  {
     "name": "いなり、こんこん、恋いろは。",
     "names": {
       "ja_jp": "いなり、こんこん、恋いろは。",
@@ -30082,6 +30501,15 @@
       "乌菈菈迷路帖",
       "烏菈菈迷路帖"
     ]
+  },
+  {
+    "name": "えむえむっ！",
+    "names": {
+      "ja_jp": "えむえむっ！",
+      "zh_cn": "MM一族！",
+      "zh_tw": "MM一族！"
+    },
+    "aliases": []
   },
   {
     "name": "おおきく振りかぶって",
@@ -30322,6 +30750,18 @@
     ]
   },
   {
+    "name": "ご愁傷さま二ノ宮くん",
+    "names": {
+      "ja_jp": "ご愁傷さま二ノ宮くん",
+      "zh_cn": "节哀唷♥二之宫同学",
+      "zh_tw": "節哀唷♥二之宮同學"
+    },
+    "aliases": [
+      "愁伤的二之宫君",
+      "请别忧伤了二之宫君"
+    ]
+  },
+  {
     "name": "さんかれあ",
     "names": {
       "ja_jp": "さんかれあ",
@@ -30503,6 +30943,17 @@
     "aliases": []
   },
   {
+    "name": "てさぐれ！部活もの",
+    "names": {
+      "ja_jp": "てさぐれ！部活もの",
+      "zh_cn": "摸索吧！部活剧",
+      "zh_tw": "摸索吧！部活劇"
+    },
+    "aliases": [
+      "探寻吧部活"
+    ]
+  },
+  {
     "name": "てーきゅう",
     "names": {
       "ja_jp": "てーきゅう",
@@ -30636,6 +31087,15 @@
       "ja_jp": "ひぐらしのなく頃に解",
       "zh_cn": "寒蝉鸣泣之时 解",
       "zh_tw": "寒蟬鳴泣之時 解"
+    },
+    "aliases": []
+  },
+  {
+    "name": "びんちょうタン",
+    "names": {
+      "ja_jp": "びんちょうタン",
+      "zh_cn": "备长炭",
+      "zh_tw": "備長炭"
     },
     "aliases": []
   },
@@ -31015,6 +31475,15 @@
     "aliases": []
   },
   {
+    "name": "エリアの騎士",
+    "names": {
+      "ja_jp": "エリアの騎士",
+      "zh_cn": "足球骑士",
+      "zh_tw": "足球騎士"
+    },
+    "aliases": []
+  },
+  {
     "name": "カグラバチ",
     "names": {
       "ja_jp": "カグラバチ",
@@ -31040,6 +31509,24 @@
       "zh_tw": "GIRL CRUSH追尋星光的少女們"
     },
     "aliases": []
+  },
+  {
+    "name": "キノの旅 病気の国 -For You-",
+    "names": {
+      "ja_jp": "キノの旅 病気の国 -For You-",
+      "zh_cn": "奇诺之旅 疾病之国 -为了你-",
+      "zh_tw": "奇諾之旅 疾病之國 -為了你-"
+    },
+    "aliases": [
+      "foryou",
+      "キノの旅病気の国",
+      "为了你",
+      "奇諾之旅疾病之國",
+      "奇诺之旅剧场版疾病之国foryou",
+      "奇诺之旅疾病之国",
+      "奇诺之旅疾病之国foryou",
+      "為了你"
+    ]
   },
   {
     "name": "キャプテン翼",
@@ -32916,6 +33403,17 @@
     ]
   },
   {
+    "name": "東方キャノンボール",
+    "names": {
+      "ja_jp": "東方キャノンボール",
+      "zh_cn": "东方大炮弹",
+      "zh_tw": "東方大炮彈"
+    },
+    "aliases": [
+      "东方cannonball"
+    ]
+  },
+  {
     "name": "棺姫のチャイカ",
     "names": {
       "ja_jp": "棺姫のチャイカ",
@@ -33612,6 +34110,17 @@
     ]
   },
   {
+    "name": "若草物語",
+    "names": {
+      "ja_jp": "若草物語",
+      "zh_cn": "小妇人 电视特别篇",
+      "zh_tw": "小婦人 電視特別篇"
+    },
+    "aliases": [
+      "若草物语电视特别篇"
+    ]
+  },
+  {
     "name": "英國戀物語エマ",
     "names": {
       "ja_jp": "英國戀物語エマ",
@@ -33650,6 +34159,19 @@
     "aliases": [
       "苍穹之fafner",
       "苍穹之战神"
+    ]
+  },
+  {
+    "name": "蒼穹のファフナー RIGHT OF LEFT",
+    "names": {
+      "ja_jp": "蒼穹のファフナー RIGHT OF LEFT",
+      "zh_cn": "苍穹之法芙娜 RIGHT OF LEFT",
+      "zh_tw": "蒼穹之法芙娜 RIGHT OF LEFT"
+    },
+    "aliases": [
+      "苍穹之fafnerrightofleft",
+      "苍穹之战神rightofleft",
+      "苍穹的法芙娜逝者的权利"
     ]
   },
   {
@@ -34314,6 +34836,24 @@
       "zh_tw": "魔界戰記"
     },
     "aliases": []
+  },
+  {
+    "name": "黒魔女さんが通る!!",
+    "names": {
+      "ja_jp": "黒魔女さんが通る!!",
+      "zh_cn": "黑魔女学园",
+      "zh_tw": "黑魔女學園"
+    },
+    "aliases": []
+  },
+  {
+    "name": "Ｉｌ－アイル－",
+    "names": {
+      "ja_jp": "Ｉｌ－アイル－"
+    },
+    "aliases": [
+      "アイル"
+    ]
   },
   {
     "name": "Ｖｏｉｃｅ",

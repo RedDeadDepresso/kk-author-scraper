@@ -1513,6 +1513,25 @@
     ]
   },
   {
+    "name": "Akiizumi, Momiji",
+    "names": {
+      "en_us": "Akiizumi, Momiji",
+      "ja_jp": "秋泉, モミジ",
+      "ko_kr": "아키이즈미, 모미지",
+      "zh_cn": "秋泉, 红叶",
+      "zh_tw": "秋泉, 紅葉"
+    },
+    "series": "Blue Archive",
+    "aliases": [
+      "momiji",
+      "momijiakiizumi",
+      "モミジ",
+      "紅葉",
+      "红叶",
+      "모미지"
+    ]
+  },
+  {
     "name": "Akimoto, Komachi",
     "names": {
       "en_us": "Akimoto, Komachi",
@@ -2343,6 +2362,22 @@
     ]
   },
   {
+    "name": "Amagai, Kosame",
+    "names": {
+      "en_us": "Amagai, Kosame",
+      "ja_jp": "雨谷小雨",
+      "zh_cn": "雨谷小雨",
+      "zh_tw": "雨谷小雨"
+    },
+    "series": "MAGICAL GIRL ♥ SITE",
+    "aliases": [
+      "kosameamagai",
+      "あまがいこさめ",
+      "こさめあまがい",
+      "小雨雨谷"
+    ]
+  },
+  {
     "name": "Amagami, Asahi",
     "names": {
       "en_us": "Amagami, Asahi",
@@ -2552,6 +2587,24 @@
     "series": "VTubers",
     "aliases": [
       "kokoroamamiya"
+    ]
+  },
+  {
+    "name": "Amamiya, Gorou",
+    "names": {
+      "en_us": "Amamiya, Gorou",
+      "ja_jp": "雨宮吾郎",
+      "zh_cn": "雨宫吾郎",
+      "zh_tw": "雨宮吾郎"
+    },
+    "series": "【Oshi No Ko】",
+    "aliases": [
+      "gorouamamiya",
+      "あめみやごろう",
+      "ごろうあめみや",
+      "ゴロー",
+      "五郎",
+      "吾郎雨宮"
     ]
   },
   {
@@ -3020,7 +3073,18 @@
     "aliases": []
   },
   {
-    "name": "Amber",
+    "name": "Amber (Darker Than Black: Kuro no Keiyakusha)",
+    "names": {
+      "en_us": "Amber",
+      "ja_jp": "アンバー",
+      "zh_cn": "Amber/琥珀",
+      "zh_tw": "Amber/琥珀"
+    },
+    "series": "Darker Than Black: Kuro no Keiyakusha",
+    "aliases": []
+  },
+  {
+    "name": "Amber (Genshin Impact)",
     "names": {
       "en_us": "Amber",
       "ja_jp": "アンバー",
@@ -3117,6 +3181,19 @@
       "貝雅托里斯阿默豪瑟",
       "贝儿翠丝艾美豪瑟貝兒翠絲艾美豪瑟",
       "贝雅托里斯阿默豪瑟"
+    ]
+  },
+  {
+    "name": "Ami Arakawa",
+    "names": {
+      "en_us": "Ami Arakawa",
+      "ja_jp": "Ami Arakawa",
+      "zh_cn": "荒川亚美",
+      "zh_tw": "荒川亞美"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "arakawaami"
     ]
   },
   {
@@ -3316,6 +3393,22 @@
     "aliases": []
   },
   {
+    "name": "Ando, Kuriyo",
+    "names": {
+      "en_us": "Ando, Kuriyo",
+      "ja_jp": "安藤創世",
+      "zh_cn": "安藤创世",
+      "zh_tw": "安藤創世"
+    },
+    "series": "Senki Zesshou Symphogear",
+    "aliases": [
+      "kuriyoando",
+      "あんどうくりよ",
+      "くりよあんどう",
+      "創世安藤"
+    ]
+  },
+  {
     "name": "Andoh, Tazusa",
     "names": {
       "en_us": "Andoh, Tazusa",
@@ -3387,6 +3480,23 @@
       "克萊安東黎西",
       "安德里奇克莱",
       "安德里奇克萊"
+    ]
+  },
+  {
+    "name": "Andromeda, Asufi Al",
+    "names": {
+      "en_us": "Andromeda, Asufi Al",
+      "ja_jp": "アスフィ・アル・アンドロメダ",
+      "zh_cn": "阿尔·安朵美达, 亚丝菲",
+      "zh_tw": "阿爾·安朵美達, 亞絲菲"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "asufialandromeda",
+      "アルアンドロメダアスフィ",
+      "亚丝菲阿尔安朵美达",
+      "亞絲菲阿爾安朵美達",
+      "安朵美達亞絲菲阿爾"
     ]
   },
   {
@@ -5381,6 +5491,21 @@
     "aliases": []
   },
   {
+    "name": "Asanaka, Yomogi",
+    "names": {
+      "en_us": "Asanaka, Yomogi",
+      "ja_jp": "麻中蓬",
+      "zh_cn": "麻中蓬",
+      "zh_tw": "麻中蓬"
+    },
+    "series": "SSSS.DYNAZENON",
+    "aliases": [
+      "yomogiasanaka",
+      "あさなかよもぎ",
+      "よもぎあさなか"
+    ]
+  },
+  {
     "name": "Asashio",
     "names": {
       "en_us": "Asashio",
@@ -6154,6 +6279,19 @@
     ]
   },
   {
+    "name": "Ayane Amamiya",
+    "names": {
+      "en_us": "Ayane Amamiya",
+      "ja_jp": "Ayane Amamiya",
+      "zh_cn": "雨宫绫音",
+      "zh_tw": "雨宮綾音"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "amamiyaayane"
+    ]
+  },
+  {
     "name": "Ayano, Keiko",
     "names": {
       "en_us": "Ayano, Keiko",
@@ -6513,6 +6651,27 @@
       "アメリアザゼル",
       "阿萨兹勒艾梅莉",
       "阿薩茲勒艾梅莉"
+    ]
+  },
+  {
+    "name": "Aznable, Char",
+    "names": {
+      "en_us": "Aznable, Char",
+      "ja_jp": "シャア・アズナブル",
+      "zh_cn": "阿兹纳布尔, 夏亚",
+      "zh_tw": "阿茲納布爾, 夏亞"
+    },
+    "series": "Mobile Suit Gundam I",
+    "aliases": [
+      "charaznable",
+      "アズナブルシャア",
+      "亞斯洛布馬沙",
+      "夏亚阿兹纳布尔",
+      "夏亞阿茲納布爾",
+      "红有三",
+      "馬沙亞斯洛布",
+      "马沙",
+      "鸭子"
     ]
   },
   {
@@ -6918,6 +7077,22 @@
     ]
   },
   {
+    "name": "Baymax",
+    "names": {
+      "en_us": "Baymax",
+      "ja_jp": "Baymax",
+      "zh_cn": "大白",
+      "zh_tw": "大白"
+    },
+    "series": "KINGDOM HEARTS III",
+    "aliases": [
+      "ベイマックス",
+      "医神",
+      "杯面",
+      "杯麵"
+    ]
+  },
+  {
     "name": "Bazett Fraga McRemitz",
     "names": {
       "en_us": "Bazett Fraga McRemitz",
@@ -6933,6 +7108,18 @@
       "巴澤特弗拉加麥克雷米茨",
       "麥克雷米茨巴澤特弗拉加"
     ]
+  },
+  {
+    "name": "Beanstalk",
+    "names": {
+      "en_us": "Beanstalk",
+      "ja_jp": "ビーンストーク",
+      "ko_kr": "빈스토크",
+      "zh_cn": "豆苗",
+      "zh_tw": "豆苗"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Beastfolk",
@@ -7335,6 +7522,23 @@
       "間黑男",
       "間黒男",
       "间黑男"
+    ]
+  },
+  {
+    "name": "Black Magician",
+    "names": {
+      "en_us": "Black Magician",
+      "ja_jp": "ブラック・マジシャン",
+      "zh_cn": "黑魔导",
+      "zh_tw": "黑魔導"
+    },
+    "series": "Yu-Gi-Oh!",
+    "aliases": [
+      "magicianblack",
+      "マジシャンブラック",
+      "师匠",
+      "黑魔术师",
+      "黑魔術師"
     ]
   },
   {
@@ -8623,6 +8827,19 @@
     "aliases": []
   },
   {
+    "name": "Charlosse, Sei",
+    "names": {
+      "en_us": "Charlosse, Sei",
+      "ja_jp": "チャルロス聖",
+      "zh_cn": "查尔罗斯圣",
+      "zh_tw": "查爾羅斯聖"
+    },
+    "series": "ONE PIECE",
+    "aliases": [
+      "seicharlosse"
+    ]
+  },
+  {
     "name": "Charlotte (GRANBLUE FANTASY The Animation)",
     "names": {
       "en_us": "Charlotte",
@@ -8725,6 +8942,17 @@
       "zh_tw": "陳千語"
     },
     "series": "Arknights: Endfield",
+    "aliases": []
+  },
+  {
+    "name": "Cherry",
+    "names": {
+      "en_us": "Cherry",
+      "ja_jp": "錯乱坊",
+      "zh_cn": "错乱僧",
+      "zh_tw": "錯亂僧"
+    },
+    "series": "Urusei Yatsura",
     "aliases": []
   },
   {
@@ -8918,6 +9146,19 @@
     ]
   },
   {
+    "name": "Chika Chosokabe",
+    "names": {
+      "en_us": "Chika Chosokabe",
+      "ja_jp": "Chika Chosokabe",
+      "zh_cn": "长宗我部千佳",
+      "zh_tw": "長宗我部千佳"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "chosokabechika"
+    ]
+  },
+  {
     "name": "Chikujyouin, Magane",
     "names": {
       "en_us": "Chikujyouin, Magane",
@@ -8956,6 +9197,19 @@
     },
     "series": "Frieren: Beyond the Journey's End",
     "aliases": []
+  },
+  {
+    "name": "Chinami Chosokabe",
+    "names": {
+      "en_us": "Chinami Chosokabe",
+      "ja_jp": "Chinami Chosokabe",
+      "zh_cn": "长宗我部千奈美",
+      "zh_tw": "長宗我部千奈美"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "chosokabechinami"
+    ]
   },
   {
     "name": "Chinkyū, Kōdai",
@@ -9086,6 +9340,24 @@
     },
     "series": "Neverness to Everness",
     "aliases": []
+  },
+  {
+    "name": "Chloe Roro",
+    "names": {
+      "en_us": "Chloe Roro",
+      "ja_jp": "クロエ・ロロ",
+      "zh_cn": "洛洛, 可萝伊",
+      "zh_tw": "洛洛, 可蘿伊"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "rorochloe",
+      "ロロクロエ",
+      "克洛伊洛洛",
+      "可萝伊洛洛",
+      "可蘿伊洛洛",
+      "洛洛克洛伊"
+    ]
   },
   {
     "name": "Chloe von Einzbern",
@@ -10466,6 +10738,23 @@
     ]
   },
   {
+    "name": "Daiba, Nana",
+    "names": {
+      "en_us": "Daiba, Nana",
+      "ja_jp": "大場なな",
+      "zh_cn": "大场奈奈",
+      "zh_tw": "大場奈奈"
+    },
+    "series": "Revue Starlight",
+    "aliases": [
+      "nanadaiba",
+      "だいばなな",
+      "ななだいば",
+      "なな大場",
+      "ばななバナナ"
+    ]
+  },
+  {
     "name": "Daidouji",
     "names": {
       "en_us": "Daidouji",
@@ -10815,6 +11104,17 @@
     ]
   },
   {
+    "name": "Demeter",
+    "names": {
+      "en_us": "Demeter",
+      "ja_jp": "デメテル",
+      "zh_cn": "狄蜜特",
+      "zh_tw": "狄蜜特"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": []
+  },
+  {
     "name": "Denia",
     "names": {
       "en_us": "Denia",
@@ -11098,6 +11398,24 @@
       "うまるどま",
       "どまうまる",
       "狸吉"
+    ]
+  },
+  {
+    "name": "Don, Koruneo",
+    "names": {
+      "en_us": "Don, Koruneo",
+      "ja_jp": "ドン・コルネオ",
+      "zh_cn": "古留根尾, 东",
+      "zh_tw": "古留根尾, 東"
+    },
+    "series": "FINAL FANTASY VII",
+    "aliases": [
+      "corneodon",
+      "doncorneo",
+      "koruneodon",
+      "コルネオドン",
+      "东古留根尾",
+      "東古留根尾"
     ]
   },
   {
@@ -11664,6 +11982,17 @@
       "艾迪塔罗斯曼",
       "艾迪塔羅斯曼"
     ]
+  },
+  {
+    "name": "Effole",
+    "names": {
+      "en_us": "Effole",
+      "ja_jp": "エフォール",
+      "zh_cn": "爱佛尔",
+      "zh_tw": "愛佛爾"
+    },
+    "series": "Fairy Fencer F",
+    "aliases": []
   },
   {
     "name": "Eiai, Nano",
@@ -12616,6 +12945,22 @@
     ]
   },
   {
+    "name": "Ersuisu, Naza",
+    "names": {
+      "en_us": "Ersuisu, Naza",
+      "ja_jp": "ナァーザ・エリスイス",
+      "zh_cn": "俄里希斯, 娜扎",
+      "zh_tw": "俄裡希斯, 娜扎"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "nazaersuisu",
+      "エリスイスナァーザ",
+      "娜扎俄裡希斯",
+      "娜扎俄里希斯"
+    ]
+  },
+  {
     "name": "Erufuda",
     "names": {
       "en_us": "Erufuda",
@@ -13286,6 +13631,23 @@
     ]
   },
   {
+    "name": "Faust, Lunoire",
+    "names": {
+      "en_us": "Faust, Lunoire",
+      "ja_jp": "ルノア・ファウスト",
+      "zh_cn": "法斯特, 露诺娃",
+      "zh_tw": "法斯特, 露諾娃"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "lunoirefaust",
+      "ファウストルノア",
+      "露諾娃法斯特",
+      "露诺娃法斯特",
+      "黒拳"
+    ]
+  },
+  {
     "name": "Faye·Valentine",
     "names": {
       "en_us": "Faye·Valentine",
@@ -13641,6 +14003,17 @@
     ]
   },
   {
+    "name": "Fine Motion",
+    "names": {
+      "en_us": "Fine Motion",
+      "ja_jp": "ファインモーション",
+      "ko_kr": "파인 모션",
+      "zh_tw": "美妙姿勢"
+    },
+    "series": "Umamusume: Pretty Derby",
+    "aliases": []
+  },
+  {
     "name": "Fino Bloodstone",
     "names": {
       "en_us": "Fino Bloodstone",
@@ -13962,6 +14335,17 @@
     ]
   },
   {
+    "name": "Fortune",
+    "names": {
+      "en_us": "Fortune",
+      "ja_jp": "フォーチュン",
+      "zh_cn": "命运女神",
+      "zh_tw": "命運女神"
+    },
+    "series": "Azur Lane",
+    "aliases": []
+  },
+  {
     "name": "Fou Offrey, Stephanie",
     "names": {
       "en_us": "Fou Offrey, Stephanie",
@@ -14039,7 +14423,21 @@
     "aliases": []
   },
   {
-    "name": "Fran",
+    "name": "Fran (FINAL FANTASY XII)",
+    "names": {
+      "en_us": "Fran",
+      "ja_jp": "フラン",
+      "zh_cn": "法兰",
+      "zh_tw": "法蘭"
+    },
+    "series": "FINAL FANTASY XII",
+    "aliases": [
+      "芙兰",
+      "芙蘭"
+    ]
+  },
+  {
+    "name": "Fran (Reincarnated as a Sword)",
     "names": {
       "en_us": "Fran",
       "ja_jp": "フラン",
@@ -15032,6 +15430,19 @@
     ]
   },
   {
+    "name": "Futaba Fukuyama",
+    "names": {
+      "en_us": "Futaba Fukuyama",
+      "ja_jp": "Futaba Fukuyama",
+      "zh_cn": "福山双叶",
+      "zh_tw": "福山雙葉"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "fukuyamafutaba"
+    ]
+  },
+  {
     "name": "Futaba Igarashi",
     "names": {
       "en_us": "Futaba Igarashi",
@@ -15200,6 +15611,25 @@
     ]
   },
   {
+    "name": "Fuura, Kafuka",
+    "names": {
+      "en_us": "Fuura, Kafuka",
+      "ja_jp": "風浦可符香（P.N.）",
+      "zh_cn": "风浦可符香（P.N.）",
+      "zh_tw": "風浦可符香（P.N.）"
+    },
+    "series": "Sayonara Zetsubou-sensei",
+    "aliases": [
+      "kafukafuura",
+      "あかぎあん",
+      "あんあかぎ",
+      "かふかふうら",
+      "ふうらかふか",
+      "教主",
+      "赤木杏"
+    ]
+  },
+  {
     "name": "Fuwa, Kokone",
     "names": {
       "en_us": "Fuwa, Kokone",
@@ -15275,6 +15705,19 @@
     },
     "series": "Dolls' Frontline",
     "aliases": []
+  },
+  {
+    "name": "GALLICA",
+    "names": {
+      "en_us": "GALLICA",
+      "ja_jp": "ガリカ",
+      "zh_cn": "嘉莉卡",
+      "zh_tw": "嘉莉卡"
+    },
+    "series": "Metaphor: ReFantazio",
+    "aliases": [
+      "加莉卡"
+    ]
   },
   {
     "name": "GOA",
@@ -15962,6 +16405,22 @@
     },
     "series": "アニメがんばれゴエモン",
     "aliases": []
+  },
+  {
+    "name": "Goha Yuuna",
+    "names": {
+      "en_us": "Goha Yuuna",
+      "ja_jp": "ゴーハ・ユウナ",
+      "zh_cn": "游奈, 哥哈",
+      "zh_tw": "遊奈, 哥哈"
+    },
+    "series": "Yu☆Gi☆Oh! Go Rush!!",
+    "aliases": [
+      "yuunagoha",
+      "ユウナゴーハ",
+      "哥哈游奈",
+      "哥哈遊奈"
+    ]
   },
   {
     "name": "Goha, Yuuka",
@@ -18174,6 +18633,21 @@
     ]
   },
   {
+    "name": "Hata, Ranko",
+    "names": {
+      "en_us": "Hata, Ranko",
+      "ja_jp": "畑ランコ",
+      "zh_cn": "畑兰子",
+      "zh_tw": "畑蘭子"
+    },
+    "series": "SEITOKAIYAKUINDOMO",
+    "aliases": [
+      "rankohata",
+      "はたらんこ",
+      "らんこはた"
+    ]
+  },
+  {
     "name": "Hatakaze",
     "names": {
       "en_us": "Hatakaze",
@@ -18798,6 +19272,24 @@
     ]
   },
   {
+    "name": "Hida, Shōko",
+    "names": {
+      "en_us": "Hida, Shōko",
+      "ja_jp": "飛騨しょうこ",
+      "zh_cn": "飞騨翔子",
+      "zh_tw": "飛騨翔子"
+    },
+    "series": "Happy Sugar Life",
+    "aliases": [
+      "shōkohida",
+      "しょうこひだ",
+      "ひだしょうこ",
+      "翔子酱",
+      "飛驒翔子",
+      "飞驒翔子"
+    ]
+  },
+  {
     "name": "Hidaka, Ai",
     "names": {
       "en_us": "Hidaka, Ai",
@@ -18811,6 +19303,20 @@
       "あいひだか",
       "ひだかあい",
       "愛日高"
+    ]
+  },
+  {
+    "name": "Hidaka, Aoi",
+    "names": {
+      "en_us": "Hidaka, Aoi",
+      "ja_jp": "飛鷹葵",
+      "zh_cn": "飞鹰葵",
+      "zh_tw": "飛鷹葵"
+    },
+    "series": "獣装機攻ダンクーガノヴァ",
+    "aliases": [
+      "aoihidaka",
+      "ひだかあおい"
     ]
   },
   {
@@ -19124,6 +19630,26 @@
     ]
   },
   {
+    "name": "Hikawa, Kyouka",
+    "names": {
+      "en_us": "Hikawa, Kyouka",
+      "ja_jp": "キョウカ",
+      "zh_cn": "镜华",
+      "zh_tw": "鏡華"
+    },
+    "series": "プリンセスコネクト！",
+    "aliases": [
+      "kyoukahikawa",
+      "xcw",
+      "きょうかひかわ",
+      "ひかわきょうか",
+      "万圣镜华",
+      "冰川鏡華",
+      "冰川镜华",
+      "氷川鏡華"
+    ]
+  },
+  {
     "name": "Hikawa, Sayo",
     "names": {
       "en_us": "Hikawa, Sayo",
@@ -19351,6 +19877,21 @@
     ]
   },
   {
+    "name": "Himesaka, Noa",
+    "names": {
+      "en_us": "Himesaka, Noa",
+      "ja_jp": "姫坂乃愛",
+      "zh_cn": "姬坂乃爱",
+      "zh_tw": "姬坂乃愛"
+    },
+    "series": "Wataten! An Angel Flew Down to Me",
+    "aliases": [
+      "noahimesaka",
+      "のあひめさか",
+      "ひめさかのあ"
+    ]
+  },
+  {
     "name": "Himesaki, Rinami",
     "names": {
       "en_us": "Himesaki, Rinami",
@@ -19400,6 +19941,20 @@
     "series": "Blue Archive",
     "aliases": [
       "senahimuro"
+    ]
+  },
+  {
+    "name": "Hina",
+    "names": {
+      "en_us": "Hina",
+      "ja_jp": "ヒナ"
+    },
+    "series": "武装神姫",
+    "aliases": [
+      "mk2ストラーフ",
+      "mk2史特拉芙",
+      "ストラーフmk2",
+      "史特拉芙mk2"
     ]
   },
   {
@@ -19885,6 +20440,22 @@
     ]
   },
   {
+    "name": "Hiryute, Tione",
+    "names": {
+      "en_us": "Hiryute, Tione",
+      "ja_jp": "ティオネ・ヒリュテ",
+      "zh_cn": "席吕特, 蒂奥涅",
+      "zh_tw": "席呂特, 蒂奧涅"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "tionehiryute",
+      "ヒリュテティオネ",
+      "蒂奥涅席吕特",
+      "蒂奧涅席呂特"
+    ]
+  },
+  {
     "name": "Hiryū",
     "names": {
       "en_us": "Hiryū",
@@ -19990,6 +20561,22 @@
       "rikkahishikawa",
       "ひしかわりっか",
       "りっかひしかわ"
+    ]
+  },
+  {
+    "name": "Hitachi, Chigusa",
+    "names": {
+      "en_us": "Hitachi, Chigusa",
+      "ja_jp": "ヒタチ・千草",
+      "zh_cn": "千草, 常陆",
+      "zh_tw": "千草, 常陸"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "chigusahitachi",
+      "千草ヒタチ",
+      "常陆千草",
+      "常陸千草"
     ]
   },
   {
@@ -20295,6 +20882,18 @@
     ]
   },
   {
+    "name": "Honeyberry",
+    "names": {
+      "en_us": "Honeyberry",
+      "ja_jp": "ハニーベリー",
+      "ko_kr": "허니베리",
+      "zh_cn": "蜜莓",
+      "zh_tw": "蜜莓"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Hong Meiling",
     "names": {
       "en_us": "Hong Meiling",
@@ -20414,6 +21013,22 @@
     ]
   },
   {
+    "name": "Hori, Kyōko",
+    "names": {
+      "en_us": "Hori, Kyōko",
+      "ja_jp": "堀京子",
+      "zh_cn": "堀京子",
+      "zh_tw": "堀京子"
+    },
+    "series": "Horimiya",
+    "aliases": [
+      "kyōkohori",
+      "きょうこほり",
+      "ほりきょうこ",
+      "京子堀"
+    ]
+  },
+  {
     "name": "Hori, Yuuko",
     "names": {
       "en_us": "Hori, Yuuko",
@@ -20478,6 +21093,25 @@
     "series": "Monster Farm: Enbanseki no Himitsu",
     "aliases": [
       "holly"
+    ]
+  },
+  {
+    "name": "Hosaka, Tomo",
+    "names": {
+      "en_us": "Hosaka, Tomo",
+      "ja_jp": "アルゴ / 帆坂朋",
+      "zh_cn": "亚尔戈 / 帆坂朋",
+      "zh_tw": "亞爾戈 / 帆坂朋"
+    },
+    "series": "SWORD ART ONLINE",
+    "aliases": [
+      "argo",
+      "tomohosaka",
+      "ともほさか",
+      "ほさかとも",
+      "帆坂朋アルゴ",
+      "帆坂朋亚尔戈",
+      "帆坂朋亞爾戈"
     ]
   },
   {
@@ -20557,6 +21191,23 @@
       "mitsukihoshikawa",
       "ほしかわみつき",
       "みつきほしかわ"
+    ]
+  },
+  {
+    "name": "Hoshikawa, Ririi",
+    "names": {
+      "en_us": "Hoshikawa, Ririi",
+      "ja_jp": "星川リリィ",
+      "zh_cn": "星川莉莉",
+      "zh_tw": "星川莉莉"
+    },
+    "series": "ZOMBIE LAND SAGA",
+    "aliases": [
+      "hoshikawalily",
+      "lilyhoshikawa",
+      "ririihoshikawa",
+      "ほしかわリリィ",
+      "リリィほしかわ"
     ]
   },
   {
@@ -20685,6 +21336,21 @@
     "aliases": [
       "fuminahoshino",
       "フミナホシノ"
+    ]
+  },
+  {
+    "name": "Hoshino, Hinata",
+    "names": {
+      "en_us": "Hoshino, Hinata",
+      "ja_jp": "星野ひなた",
+      "zh_cn": "星野日向",
+      "zh_tw": "星野日向"
+    },
+    "series": "Wataten! An Angel Flew Down to Me",
+    "aliases": [
+      "hinatahoshino",
+      "ひなたほしの",
+      "ほしのひなた"
     ]
   },
   {
@@ -21955,6 +22621,23 @@
     ]
   },
   {
+    "name": "Ichiya Wanderlei Kotobuki",
+    "names": {
+      "en_us": "Ichiya Wanderlei Kotobuki",
+      "ja_jp": "一夜＝ヴァンダレイ＝寿",
+      "zh_cn": "汪德雷·寿, 一夜",
+      "zh_tw": "汪德雷·壽, 一夜"
+    },
+    "series": "FAIRY TAIL",
+    "aliases": [
+      "wanderleikotobukiichiya",
+      "いちやヴァンダレイことぶき",
+      "一夜汪德雷壽",
+      "一夜汪德雷寿",
+      "壽一夜汪德雷"
+    ]
+  },
+  {
     "name": "Ideon",
     "names": {
       "en_us": "Ideon",
@@ -21993,6 +22676,21 @@
     },
     "series": "Arknights",
     "aliases": []
+  },
+  {
+    "name": "Igarashi, Kaede",
+    "names": {
+      "en_us": "Igarashi, Kaede",
+      "ja_jp": "五十嵐カエデ",
+      "zh_cn": "五十岚枫",
+      "zh_tw": "五十嵐楓"
+    },
+    "series": "SEITOKAIYAKUINDOMO",
+    "aliases": [
+      "kaedeigarashi",
+      "いがらしかえで",
+      "かえでいがらし"
+    ]
   },
   {
     "name": "Igarashi, Sayaka",
@@ -22479,6 +23177,19 @@
     ]
   },
   {
+    "name": "Imani Imai",
+    "names": {
+      "en_us": "Imani Imai",
+      "ja_jp": "Imani Imai",
+      "zh_cn": "今井伊曼尼",
+      "zh_tw": "今井伊曼尼"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "imaiimani"
+    ]
+  },
+  {
     "name": "Imashino, Misaki",
     "names": {
       "en_us": "Imashino, Misaki",
@@ -22645,7 +23356,7 @@
     "aliases": []
   },
   {
-    "name": "Ingrid",
+    "name": "Ingrid (Action Taimanin)",
     "names": {
       "en_us": "Ingrid",
       "ja_jp": "イングリッド",
@@ -22658,6 +23369,20 @@
       "knightingridhell",
       "英格丽特",
       "英格麗特"
+    ]
+  },
+  {
+    "name": "Ingrid (CAPCOM FIGHTING Jam)",
+    "names": {
+      "en_us": "Ingrid",
+      "ja_jp": "イングリッド",
+      "zh_cn": "英格丽德",
+      "zh_tw": "英格麗德"
+    },
+    "series": "CAPCOM FIGHTING Jam",
+    "aliases": [
+      "永遠の陽光エターナルレイ潜在的宇宙規模美少女",
+      "英格丽特"
     ]
   },
   {
@@ -22847,6 +23572,20 @@
       "いぬづかひまり",
       "ひまりいぬづか",
       "日葵犬塚"
+    ]
+  },
+  {
+    "name": "Io Ichimonji",
+    "names": {
+      "en_us": "Io Ichimonji",
+      "ja_jp": "Io Ichimonji",
+      "zh_cn": "一文字伊娥",
+      "zh_tw": "一文字伊娥"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "ichimonjiio",
+      "小绿"
     ]
   },
   {
@@ -23423,6 +24162,22 @@
     ]
   },
   {
+    "name": "Itaba, Yumi",
+    "names": {
+      "en_us": "Itaba, Yumi",
+      "ja_jp": "板場弓美",
+      "zh_cn": "板场弓美",
+      "zh_tw": "板場弓美"
+    },
+    "series": "Senki Zesshou Symphogear",
+    "aliases": [
+      "yumiitaba",
+      "いたばゆみ",
+      "ゆみいたば",
+      "弓美板場"
+    ]
+  },
+  {
     "name": "Itadori, Yūji",
     "names": {
       "en_us": "Itadori, Yūji",
@@ -23966,6 +24721,23 @@
     ]
   },
   {
+    "name": "Jack the Ripper",
+    "names": {
+      "en_us": "Jack the Ripper",
+      "ja_jp": "ジャック・ザ・リッパー",
+      "zh_cn": "开膛手杰克",
+      "zh_tw": "開膛手傑克"
+    },
+    "series": "Fate/Apocrypha",
+    "aliases": [
+      "theripperjack",
+      "ザリッパージャック",
+      "切り裂きジャック",
+      "女儿",
+      "黑方的assassin雾都弃子"
+    ]
+  },
+  {
     "name": "Jacqueline",
     "names": {
       "en_us": "Jacqueline",
@@ -24052,6 +24824,19 @@
     "series": "The Great Jahy Will Not Be Defeated!",
     "aliases": [
       "贾希大人"
+    ]
+  },
+  {
+    "name": "Jakotsu",
+    "names": {
+      "en_us": "Jakotsu",
+      "ja_jp": "蛇骨",
+      "zh_cn": "蛇骨",
+      "zh_tw": "蛇骨"
+    },
+    "series": "InuYasha",
+    "aliases": [
+      "じゃこつ"
     ]
   },
   {
@@ -24366,6 +25151,17 @@
       "じげんだいすけ",
       "だいすけじげん"
     ]
+  },
+  {
+    "name": "Jigglypuff",
+    "names": {
+      "en_us": "Jigglypuff",
+      "ja_jp": "プリン",
+      "zh_cn": "胖丁",
+      "zh_tw": "胖丁"
+    },
+    "series": "Pokemon",
+    "aliases": []
   },
   {
     "name": "Jiita",
@@ -25661,7 +26457,7 @@
     ]
   },
   {
-    "name": "Kagura",
+    "name": "Kagura (Gintama)",
     "names": {
       "en_us": "Kagura",
       "ja_jp": "神楽",
@@ -25669,6 +26465,19 @@
       "zh_tw": "神樂"
     },
     "series": "Gintama",
+    "aliases": [
+      "かぐら"
+    ]
+  },
+  {
+    "name": "Kagura (InuYasha)",
+    "names": {
+      "en_us": "Kagura",
+      "ja_jp": "神楽",
+      "zh_cn": "神乐",
+      "zh_tw": "神樂"
+    },
+    "series": "InuYasha",
     "aliases": [
       "かぐら"
     ]
@@ -25833,6 +26642,21 @@
     "series": "ONE PIECE",
     "aliases": [
       "山风卡库"
+    ]
+  },
+  {
+    "name": "Kaku, Bunwa",
+    "names": {
+      "en_us": "Kaku, Bunwa",
+      "ja_jp": "賈詡文和",
+      "zh_cn": "贾诩文和",
+      "zh_tw": "賈詡文和"
+    },
+    "series": "一騎当千",
+    "aliases": [
+      "bunwakaku",
+      "かくぶんわ",
+      "ぶんわかく"
     ]
   },
   {
@@ -26760,6 +27584,19 @@
     ]
   },
   {
+    "name": "Kaori Kadowaki",
+    "names": {
+      "en_us": "Kaori Kadowaki",
+      "ja_jp": "Kaori Kadowaki",
+      "zh_cn": "门胁香织",
+      "zh_tw": "門脅香織"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "kadowakikaori"
+    ]
+  },
+  {
     "name": "Kaoru, Sakakibara",
     "names": {
       "en_us": "Kaoru, Sakakibara",
@@ -26774,6 +27611,15 @@
       "かをる榊原",
       "さかきばらかおる"
     ]
+  },
+  {
+    "name": "Kaoruko",
+    "names": {
+      "en_us": "Kaoruko",
+      "ja_jp": "薫子"
+    },
+    "series": "Akiba Maid War",
+    "aliases": []
   },
   {
     "name": "Kaoruko, Hanayagi",
@@ -26927,6 +27773,19 @@
     "series": "Naruto Shippuuden",
     "aliases": [
       "かりん"
+    ]
+  },
+  {
+    "name": "Karin Kanda",
+    "names": {
+      "en_us": "Karin Kanda",
+      "ja_jp": "Karin Kanda",
+      "zh_cn": "神田卡琳",
+      "zh_tw": "神田卡琳"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "kandakarin"
     ]
   },
   {
@@ -28646,6 +29505,22 @@
     ]
   },
   {
+    "name": "King Halo",
+    "names": {
+      "en_us": "King Halo",
+      "ja_jp": "キングヘイロー",
+      "ko_kr": "킹 헤일로",
+      "zh_cn": "帝王光辉",
+      "zh_tw": "帝王光輝"
+    },
+    "series": "Umamusume: Pretty Derby",
+    "aliases": [
+      "haloking",
+      "圣王光环",
+      "帝皇光辉"
+    ]
+  },
+  {
     "name": "Kingyo Hime",
     "names": {
       "en_us": "Kingyo Hime",
@@ -29137,6 +30012,19 @@
     ]
   },
   {
+    "name": "Kirin Kanda",
+    "names": {
+      "en_us": "Kirin Kanda",
+      "ja_jp": "Kirin Kanda",
+      "zh_cn": "神田绮凛",
+      "zh_tw": "神田綺凜"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "kandakirin"
+    ]
+  },
+  {
     "name": "Kirisaki, Chitoge",
     "names": {
       "en_us": "Kirisaki, Chitoge",
@@ -29266,6 +30154,20 @@
     ]
   },
   {
+    "name": "Kirishima, Rovian",
+    "names": {
+      "en_us": "Kirishima, Rovian",
+      "ja_jp": "霧島ロヴィアン",
+      "zh_cn": "雾岛露维安",
+      "zh_tw": "霧島露維安"
+    },
+    "series": "Yu☆Gi☆Oh! Go Rush!!",
+    "aliases": [
+      "roviankirishima",
+      "きりしまロヴィアン"
+    ]
+  },
+  {
     "name": "Kirishima, Tōka",
     "names": {
       "en_us": "Kirishima, Tōka",
@@ -29327,6 +30229,21 @@
       "nozomikiriya",
       "きりやのぞみ",
       "のぞみきりや"
+    ]
+  },
+  {
+    "name": "Kiruko",
+    "names": {
+      "en_us": "Kiruko",
+      "ja_jp": "キルコ",
+      "zh_cn": "斩子",
+      "zh_tw": "斬子"
+    },
+    "series": "Tengoku Daimakyo",
+    "aliases": [
+      "希子",
+      "貴留子",
+      "贵留子"
     ]
   },
   {
@@ -29803,6 +30720,17 @@
       "芭特謝基維亞",
       "芭特谢基维亚"
     ]
+  },
+  {
+    "name": "Kiwi",
+    "names": {
+      "en_us": "Kiwi",
+      "ja_jp": "キーウィ",
+      "zh_cn": "琦薇",
+      "zh_tw": "琦薇"
+    },
+    "series": "Cyberpunk: Edgerunners",
+    "aliases": []
   },
   {
     "name": "Kiwi Araga",
@@ -30430,6 +31358,31 @@
       "remonkokoa",
       "ここあれもん",
       "れもんここあ"
+    ]
+  },
+  {
+    "name": "Kokona",
+    "names": {
+      "en_us": "Kokona",
+      "ja_jp": "ココナ",
+      "zh_cn": "可可娜",
+      "zh_tw": "可可娜"
+    },
+    "series": "FLIP FLAPPERS",
+    "aliases": []
+  },
+  {
+    "name": "Kokonoe, Rin",
+    "names": {
+      "en_us": "Kokonoe, Rin",
+      "ja_jp": "九重りん",
+      "zh_cn": "九重凛",
+      "zh_tw": "九重凜"
+    },
+    "series": "こどものじかん",
+    "aliases": [
+      "rinkokonoe",
+      "りん九重"
     ]
   },
   {
@@ -31935,6 +32888,23 @@
     ]
   },
   {
+    "name": "Kroos",
+    "names": {
+      "en_us": "Kroos",
+      "ja_jp": "クルース",
+      "ko_kr": "크루스",
+      "zh_cn": "克洛丝",
+      "zh_tw": "克洛絲"
+    },
+    "series": "Arknights",
+    "aliases": [
+      "kroosthekeenglint",
+      "寒芒クルース",
+      "寒芒克洛丝",
+      "크루스더킨글린트"
+    ]
+  },
+  {
     "name": "Krul Tepes",
     "names": {
       "en_us": "Krul Tepes",
@@ -31960,6 +32930,22 @@
     },
     "series": "Onmyoji",
     "aliases": []
+  },
+  {
+    "name": "Kubota, Jun",
+    "names": {
+      "en_us": "Kubota, Jun",
+      "ja_jp": "久保田潤",
+      "zh_cn": "久保田润",
+      "zh_tw": "久保田潤"
+    },
+    "series": "Variable Geo",
+    "aliases": [
+      "junkubota",
+      "くぼたじゅん",
+      "じゅんくぼた",
+      "潤久保田"
+    ]
   },
   {
     "name": "Kubota, Junichiro",
@@ -32169,6 +33155,22 @@
     ]
   },
   {
+    "name": "Kujou, Karen",
+    "names": {
+      "en_us": "Kujou, Karen",
+      "ja_jp": "九条カレン",
+      "zh_cn": "九条可怜",
+      "zh_tw": "九條可憐"
+    },
+    "series": "Kin`iro Mosaic",
+    "aliases": [
+      "karenkujou",
+      "くじょうカレン",
+      "カレンくじょう",
+      "カレン九条"
+    ]
+  },
+  {
     "name": "Kujō, Hikari",
     "names": {
       "en_us": "Kujō, Hikari",
@@ -32199,6 +33201,36 @@
     },
     "series": "Genshin Impact",
     "aliases": []
+  },
+  {
+    "name": "Kukuri, Kizakura",
+    "names": {
+      "en_us": "Kukuri, Kizakura",
+      "ja_jp": "キザクラ・ククリ",
+      "zh_cn": "黄樱",
+      "zh_tw": "黃櫻"
+    },
+    "series": "Battle Spirits Sword Eyes",
+    "aliases": [
+      "kizakurakukuri",
+      "ククリキザクラ"
+    ]
+  },
+  {
+    "name": "Kuma",
+    "names": {
+      "en_us": "Kuma",
+      "ja_jp": "球磨",
+      "zh_cn": "球磨",
+      "zh_tw": "球磨"
+    },
+    "series": "Fleet Girls Collection KanColle Animation Sequence",
+    "aliases": [
+      "くま",
+      "球磨号轻巡洋舰",
+      "球磨型軽巡洋艦一番艦",
+      "球磨號輕巡洋艦"
+    ]
   },
   {
     "name": "Kumano",
@@ -35092,6 +36124,18 @@
     ]
   },
   {
+    "name": "Liskarm",
+    "names": {
+      "en_us": "Liskarm",
+      "ja_jp": "リスカム",
+      "ko_kr": "리스캄",
+      "zh_cn": "雷蛇",
+      "zh_tw": "雷蛇"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Little Girl",
     "names": {
       "en_us": "Little Girl",
@@ -36307,7 +37351,7 @@
     ]
   },
   {
-    "name": "Mai",
+    "name": "Mai (DRAGON BALL)",
     "names": {
       "en_us": "Mai",
       "ja_jp": "マイ",
@@ -36318,6 +37362,15 @@
     "aliases": [
       "舞"
     ]
+  },
+  {
+    "name": "Mai (Witch Craft Works)",
+    "names": {
+      "en_us": "Mai",
+      "ja_jp": "まい"
+    },
+    "series": "Witch Craft Works",
+    "aliases": []
   },
   {
     "name": "Mai Valentine",
@@ -36539,6 +37592,19 @@
     "aliases": []
   },
   {
+    "name": "Makibi, Kiyone",
+    "names": {
+      "en_us": "Makibi, Kiyone",
+      "ja_jp": "真備清音"
+    },
+    "series": "天地無用!",
+    "aliases": [
+      "kiyonemakibi",
+      "きよねまきび",
+      "まきびきよね"
+    ]
+  },
+  {
     "name": "Makima",
     "names": {
       "en_us": "Makima",
@@ -36714,6 +37780,19 @@
     ]
   },
   {
+    "name": "Makoto Miyamura",
+    "names": {
+      "en_us": "Makoto Miyamura",
+      "ja_jp": "Makoto Miyamura",
+      "zh_cn": "宫村真琴",
+      "zh_tw": "宮村真琴"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "miyamuramakoto"
+    ]
+  },
+  {
     "name": "Makoto, Misumi",
     "names": {
       "en_us": "Makoto, Misumi",
@@ -36861,6 +37940,22 @@
       "まなりょうぎ",
       "りょうぎまな",
       "未那両儀"
+    ]
+  },
+  {
+    "name": "Manabe, Miku",
+    "names": {
+      "en_us": "Manabe, Miku",
+      "ja_jp": "真鍋美紅",
+      "zh_cn": "真锅美红",
+      "zh_tw": "真鍋美紅"
+    },
+    "series": "GA-REI-ZERO",
+    "aliases": [
+      "mikumanabe",
+      "まなべみく",
+      "みくまなべ",
+      "ミク"
     ]
   },
   {
@@ -37318,6 +38413,17 @@
     ]
   },
   {
+    "name": "Marseillaise",
+    "names": {
+      "en_us": "Marseillaise",
+      "ja_jp": "マルセイエーズ",
+      "zh_cn": "马赛曲",
+      "zh_tw": "馬賽曲"
+    },
+    "series": "Azur Lane",
+    "aliases": []
+  },
+  {
     "name": "Marta Lualdi",
     "names": {
       "en_us": "Marta Lualdi",
@@ -37573,6 +38679,20 @@
     "aliases": []
   },
   {
+    "name": "Masumi, Kotsu",
+    "names": {
+      "en_us": "Masumi, Kotsu",
+      "ja_jp": "光津真澄",
+      "zh_cn": "光津真澄",
+      "zh_tw": "光津真澄"
+    },
+    "series": "Yu-Gi-Oh! Arc-V",
+    "aliases": [
+      "kotsumasumi",
+      "宝骑妹"
+    ]
+  },
+  {
     "name": "Masutimon",
     "names": {
       "en_us": "Masutimon",
@@ -37753,6 +38873,20 @@
       "arisamatsuda",
       "ありさまつだ",
       "まつだありさ"
+    ]
+  },
+  {
+    "name": "Matsuge",
+    "names": {
+      "en_us": "Matsuge",
+      "ja_jp": "マツゲ",
+      "zh_cn": "睫毛",
+      "zh_tw": "睫毛"
+    },
+    "series": "ONE PIECE",
+    "aliases": [
+      "eyelashes",
+      "馬支加"
     ]
   },
   {
@@ -38031,6 +39165,19 @@
     },
     "series": "Azur Lane",
     "aliases": []
+  },
+  {
+    "name": "Maya Makinami",
+    "names": {
+      "en_us": "Maya Makinami",
+      "ja_jp": "Maya Makinami",
+      "zh_cn": "真希波玛雅",
+      "zh_tw": "真希波瑪雅"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "makinamimaya"
+    ]
   },
   {
     "name": "Maya, Sato",
@@ -38344,6 +39491,17 @@
       "ja_jp": "メイショウドトウ",
       "ko_kr": "메이쇼 도토",
       "zh_tw": "名將怒濤"
+    },
+    "series": "Umamusume: Pretty Derby",
+    "aliases": []
+  },
+  {
+    "name": "Mejiro Ardan",
+    "names": {
+      "en_us": "Mejiro Ardan",
+      "ja_jp": "メジロアルダン",
+      "ko_kr": "메지로 아르당",
+      "zh_tw": "目白阿爾丹"
     },
     "series": "Umamusume: Pretty Derby",
     "aliases": []
@@ -39248,6 +40406,19 @@
     ]
   },
   {
+    "name": "Miko",
+    "names": {
+      "en_us": "Miko",
+      "ja_jp": "巫女",
+      "zh_cn": "巫女",
+      "zh_tw": "巫女"
+    },
+    "series": "NO GAME NO LIFE",
+    "aliases": [
+      "みこ"
+    ]
+  },
+  {
     "name": "Mikogami, Nagisa",
     "names": {
       "en_us": "Mikogami, Nagisa",
@@ -39302,6 +40473,19 @@
       "みこりん",
       "小御子",
       "柴子喻"
+    ]
+  },
+  {
+    "name": "Miku Maruyama",
+    "names": {
+      "en_us": "Miku Maruyama",
+      "ja_jp": "Miku Maruyama",
+      "zh_cn": "丸山美久",
+      "zh_tw": "丸山美久"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "maruyamamiku"
     ]
   },
   {
@@ -39564,6 +40748,21 @@
       "みなえミレイ",
       "ミレイみなえ",
       "ミレイ御薬袋"
+    ]
+  },
+  {
+    "name": "Minagi, Hiyori",
+    "names": {
+      "en_us": "Minagi, Hiyori",
+      "ja_jp": "海凪ひより",
+      "zh_cn": "海凪日和",
+      "zh_tw": "海凪日和"
+    },
+    "series": "SLOW LOOP",
+    "aliases": [
+      "hiyoriminagi",
+      "ひよりみなぎ",
+      "みなぎひより"
     ]
   },
   {
@@ -40171,6 +41370,27 @@
     ]
   },
   {
+    "name": "Mirage Farina Jenius",
+    "names": {
+      "en_us": "Mirage Farina Jenius",
+      "ja_jp": "ミラージュ・ファリーナ・ジーナス",
+      "zh_cn": "法莉娜·吉纳斯, 米拉洁",
+      "zh_tw": "法莉娜·吉納斯, 米拉潔"
+    },
+    "series": "MACROSS DELTA",
+    "aliases": [
+      "farinajeniusmirage",
+      "ファリーナジーナスミラージュ",
+      "吉納斯米拉潔法莉娜",
+      "法莉娜吉納斯米拉琪",
+      "法莉娜吉纳斯米拉琪",
+      "米拉洁法莉娜吉纳斯",
+      "米拉潔法莉娜吉納斯",
+      "米拉琪法莉娜吉納斯",
+      "米拉琪法莉娜吉纳斯"
+    ]
+  },
+  {
     "name": "Mirai (KEMONO FRIENDS)",
     "names": {
       "en_us": "Mirai",
@@ -40485,6 +41705,22 @@
     ]
   },
   {
+    "name": "Mishima, Nana",
+    "names": {
+      "en_us": "Mishima, Nana",
+      "ja_jp": "美島奈々",
+      "zh_cn": "美岛奈奈",
+      "zh_tw": "美島奈奈"
+    },
+    "series": "エリアの騎士",
+    "aliases": [
+      "nanamishima",
+      "sevenlittlewitch",
+      "witchsevenlittle",
+      "みしまなな"
+    ]
+  },
+  {
     "name": "Mishou, Mai",
     "names": {
       "en_us": "Mishou, Mai",
@@ -40736,6 +41972,21 @@
       "清楚マン",
       "狂ったポン子",
       "美兎月ノ"
+    ]
+  },
+  {
+    "name": "Mito, Mashiro",
+    "names": {
+      "en_us": "Mito, Mashiro",
+      "ja_jp": "泉戸ましろ",
+      "zh_cn": "泉户真白",
+      "zh_tw": "泉戶真白"
+    },
+    "series": "タユタマ -Kiss on my Deity-",
+    "aliases": [
+      "mashiromito",
+      "ましろみと",
+      "みとましろ"
     ]
   },
   {
@@ -41180,6 +42431,22 @@
     ]
   },
   {
+    "name": "Miyamura, Izumi",
+    "names": {
+      "en_us": "Miyamura, Izumi",
+      "ja_jp": "宮村伊澄",
+      "zh_cn": "宫村伊澄",
+      "zh_tw": "宮村伊澄"
+    },
+    "series": "Horimiya",
+    "aliases": [
+      "izumimiyamura",
+      "いずみみやむら",
+      "みやむらいずみ",
+      "伊澄宮村"
+    ]
+  },
+  {
     "name": "Miyano, Shiho",
     "names": {
       "en_us": "Miyano, Shiho",
@@ -41294,6 +42561,19 @@
       "ちさきみやざき",
       "みやざきちさき",
       "千紗希宮崎"
+    ]
+  },
+  {
+    "name": "Miyazaki, Hiyori",
+    "names": {
+      "en_us": "Miyazaki, Hiyori",
+      "ja_jp": "宮崎日和",
+      "zh_cn": "宫崎日和",
+      "zh_tw": "宮崎日和"
+    },
+    "series": "Yuuna and the Haunted Hot Springs",
+    "aliases": [
+      "hiyorimiyazaki"
     ]
   },
   {
@@ -41959,6 +43239,21 @@
     "aliases": []
   },
   {
+    "name": "Molly MacCormack",
+    "names": {
+      "en_us": "Molly MacCormack",
+      "ja_jp": "Molly MacCormack",
+      "zh_cn": "麦科马克, 莫莉",
+      "zh_tw": "麥科馬克, 莫莉"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "maccormackmolly",
+      "莫莉麥科馬克",
+      "莫莉麦科马克"
+    ]
+  },
+  {
     "name": "Momiji",
     "names": {
       "en_us": "Momiji",
@@ -42318,6 +43613,24 @@
     ]
   },
   {
+    "name": "Monika, Kurushefusukī",
+    "names": {
+      "en_us": "Monika, Kurushefusukī",
+      "ja_jp": "モニカ・クルシェフスキー",
+      "zh_cn": "库鲁席夫斯基, 莫妮卡",
+      "zh_tw": "庫魯席夫斯基, 莫妮卡"
+    },
+    "series": "Code Geass: Lelouch of the Rebellion R2",
+    "aliases": [
+      "krushevskymonica",
+      "kurushefusukīmonika",
+      "monicakrushevsky",
+      "クルシェフスキーモニカ",
+      "莫妮卡库鲁席夫斯基",
+      "莫妮卡庫魯席夫斯基"
+    ]
+  },
+  {
     "name": "Monkey D. Luffy",
     "names": {
       "en_us": "Monkey D. Luffy",
@@ -42498,6 +43811,22 @@
       "もりのりんぜ",
       "りんぜもりの",
       "凛世杜野"
+    ]
+  },
+  {
+    "name": "Morisaki, Kafu",
+    "names": {
+      "en_us": "Morisaki, Kafu",
+      "ja_jp": "森先化歩",
+      "zh_cn": "森先化步",
+      "zh_tw": "森先化步"
+    },
+    "series": "KAMITSUBAKI CITY REGENERATE",
+    "aliases": [
+      "kafumorisaki",
+      "かふもりさき",
+      "もりさきかふ",
+      "化歩森先"
     ]
   },
   {
@@ -44989,6 +46318,19 @@
     ]
   },
   {
+    "name": "Natsume, Maya",
+    "names": {
+      "en_us": "Natsume, Maya",
+      "ja_jp": "棗真夜",
+      "zh_cn": "枣真夜",
+      "zh_tw": "棗真夜"
+    },
+    "series": "天上天下",
+    "aliases": [
+      "mayanatsume"
+    ]
+  },
+  {
     "name": "Natsume, Rin",
     "names": {
       "en_us": "Natsume, Rin",
@@ -45784,6 +47126,19 @@
     ]
   },
   {
+    "name": "Niki Nakayama",
+    "names": {
+      "en_us": "Niki Nakayama",
+      "ja_jp": "Niki Nakayama",
+      "zh_cn": "中山仁希",
+      "zh_tw": "中山仁希"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "nakayamaniki"
+    ]
+  },
+  {
     "name": "Nilou",
     "names": {
       "en_us": "Nilou",
@@ -45844,6 +47199,17 @@
     "aliases": [
       "slayerninja"
     ]
+  },
+  {
+    "name": "Nino",
+    "names": {
+      "en_us": "Nino",
+      "ja_jp": "ニノ",
+      "zh_cn": "妮诺",
+      "zh_tw": "妮諾"
+    },
+    "series": "Wandering Witch: The Journey of Elaina",
+    "aliases": []
   },
   {
     "name": "Ninomae Ina'nis",
@@ -45956,6 +47322,21 @@
       "にしきのまゆみ",
       "まゆみにしきの",
       "麻弓錦野"
+    ]
+  },
+  {
+    "name": "Nishimiya, Yaeko",
+    "names": {
+      "en_us": "Nishimiya, Yaeko",
+      "ja_jp": "西宮八重子",
+      "zh_cn": "西宫八重子",
+      "zh_tw": "西宮八重子"
+    },
+    "series": "A Silent Voice",
+    "aliases": [
+      "yaekonishimiya",
+      "にしみややえこ",
+      "やえこにしみや"
     ]
   },
   {
@@ -46236,6 +47617,19 @@
       "ノダ姫",
       "ミキのだ",
       "ミキ野田"
+    ]
+  },
+  {
+    "name": "Nodoka Nagasawa",
+    "names": {
+      "en_us": "Nodoka Nagasawa",
+      "ja_jp": "Nodoka Nagasawa",
+      "zh_cn": "长泽和香",
+      "zh_tw": "長澤和香"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "nagasawanodoka"
     ]
   },
   {
@@ -46615,6 +48009,19 @@
     ]
   },
   {
+    "name": "Noriko Nakayama",
+    "names": {
+      "en_us": "Noriko Nakayama",
+      "ja_jp": "Noriko Nakayama",
+      "zh_cn": "中山纪子",
+      "zh_tw": "中山紀子"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "nakayamanoriko"
+    ]
+  },
+  {
     "name": "Norma",
     "names": {
       "en_us": "Norma",
@@ -46652,6 +48059,26 @@
     },
     "series": "Azur Lane",
     "aliases": []
+  },
+  {
+    "name": "Noto, Mahiru",
+    "names": {
+      "en_us": "Noto, Mahiru",
+      "ja_jp": "マヒル",
+      "zh_cn": "真昼",
+      "zh_tw": "真晝"
+    },
+    "series": "プリンセスコネクト！",
+    "aliases": [
+      "mahirunoto",
+      "のとまひる",
+      "まひるのと",
+      "奶牛",
+      "野戶真陽",
+      "野户真昼",
+      "野户真阳",
+      "野戸まひる"
+    ]
   },
   {
     "name": "Noumu",
@@ -46948,6 +48375,19 @@
     ]
   },
   {
+    "name": "O-Tama",
+    "names": {
+      "en_us": "O-Tama",
+      "ja_jp": "お玉",
+      "zh_cn": "阿玉",
+      "zh_tw": "阿玉"
+    },
+    "series": "ONE PIECE",
+    "aliases": [
+      "小玉"
+    ]
+  },
+  {
     "name": "OTONARI, SAN",
     "names": {
       "en_us": "OTONARI, SAN",
@@ -47056,6 +48496,29 @@
     },
     "series": "Genshin Impact",
     "aliases": []
+  },
+  {
+    "name": "Oerba Dia Vanille",
+    "names": {
+      "en_us": "Oerba Dia Vanille",
+      "ja_jp": "ヲルバ＝ダイア・ヴァニラ",
+      "zh_cn": "黛亚·香草, 约尔芭",
+      "zh_tw": "黛亞·香草, 約爾芭"
+    },
+    "series": "FINAL FANTASY XIII",
+    "aliases": [
+      "diavanilleoerba",
+      "ヴァニラヲルバダイア",
+      "班尼拉",
+      "約爾芭黛亞班尼拉",
+      "約爾芭黛亞香草",
+      "约尔芭黛亚班尼拉",
+      "约尔芭黛亚香草",
+      "香草",
+      "香草約爾芭黛亞",
+      "黛亚班尼拉约尔芭",
+      "黛亞班尼拉約爾芭"
+    ]
   },
   {
     "name": "Oga",
@@ -47454,6 +48917,21 @@
     ]
   },
   {
+    "name": "Okubo, Yoshika",
+    "names": {
+      "en_us": "Okubo, Yoshika",
+      "ja_jp": "大久保葦歌",
+      "zh_cn": "大久保苇歌",
+      "zh_tw": "大久保葦歌"
+    },
+    "series": "Psycho-Pass",
+    "aliases": [
+      "yoshikaokubo",
+      "おおくぼよしか",
+      "よしかおおくぼ"
+    ]
+  },
+  {
     "name": "Okumura, Haru",
     "names": {
       "en_us": "Okumura, Haru",
@@ -47623,12 +49101,23 @@
     ]
   },
   {
-    "name": "Oni",
+    "name": "Oni (DRAGON BALL)",
     "names": {
       "en_us": "Oni",
       "ja_jp": "オニ"
     },
     "series": "DRAGON BALL",
+    "aliases": []
+  },
+  {
+    "name": "Oni (Dropkick on My Devil!!)",
+    "names": {
+      "en_us": "Oni",
+      "ja_jp": "鬼",
+      "zh_cn": "鬼",
+      "zh_tw": "鬼"
+    },
+    "series": "Dropkick on My Devil!!",
     "aliases": []
   },
   {
@@ -48186,6 +49675,22 @@
     "aliases": []
   },
   {
+    "name": "Oryo, Rikako",
+    "names": {
+      "en_us": "Oryo, Rikako",
+      "ja_jp": "王陵璃華子",
+      "zh_cn": "王陵璃华子",
+      "zh_tw": "王陵璃華子"
+    },
+    "series": "Psycho-Pass",
+    "aliases": [
+      "rikakooryo",
+      "おうりょうりかこ",
+      "りかこおうりょう",
+      "璃華子王陵"
+    ]
+  },
+  {
     "name": "Osaki, Amana",
     "names": {
       "en_us": "Osaki, Amana",
@@ -48319,6 +49824,19 @@
     },
     "series": "おしえて! ギャル子ちゃん",
     "aliases": []
+  },
+  {
+    "name": "Otoha Okakura",
+    "names": {
+      "en_us": "Otoha Okakura",
+      "ja_jp": "Otoha Okakura",
+      "zh_cn": "冈仓音羽",
+      "zh_tw": "岡倉音羽"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "okakuraotoha"
+    ]
   },
   {
     "name": "Otohana, Sumire",
@@ -48484,6 +50002,21 @@
       "スーウェンオットー",
       "奥托苏文",
       "奧托蘇文"
+    ]
+  },
+  {
+    "name": "Oudou, Yuamu",
+    "names": {
+      "en_us": "Oudou, Yuamu",
+      "ja_jp": "王道遊歩",
+      "zh_cn": "王道游步",
+      "zh_tw": "王道遊步"
+    },
+    "series": "Yu☆Gi☆Oh! Go Rush!!",
+    "aliases": [
+      "yuamuoudou",
+      "おうどうゆあむ",
+      "ゆあむおうどう"
     ]
   },
   {
@@ -48763,6 +50296,17 @@
     "aliases": []
   },
   {
+    "name": "Papika",
+    "names": {
+      "en_us": "Papika",
+      "ja_jp": "パピカ",
+      "zh_cn": "帕皮卡",
+      "zh_tw": "帕皮卡"
+    },
+    "series": "FLIP FLAPPERS",
+    "aliases": []
+  },
+  {
     "name": "Paprika",
     "names": {
       "en_us": "Paprika",
@@ -48934,7 +50478,18 @@
     "aliases": []
   },
   {
-    "name": "Penguin",
+    "name": "Penguin (ONE PIECE)",
+    "names": {
+      "en_us": "Penguin",
+      "ja_jp": "ペンギン",
+      "zh_cn": "佩金",
+      "zh_tw": "佩金"
+    },
+    "series": "ONE PIECE",
+    "aliases": []
+  },
+  {
+    "name": "Penguin (Penguin Highway)",
     "names": {
       "en_us": "Penguin",
       "ja_jp": "ペンギン",
@@ -49102,6 +50657,22 @@
       "佩托拉马克聂阿利",
       "馬克聶阿利佩托拉",
       "马克聂阿利佩托拉"
+    ]
+  },
+  {
+    "name": "Petra Rall",
+    "names": {
+      "en_us": "Petra Rall",
+      "ja_jp": "ペトラ・ラル",
+      "zh_cn": "拉尔, 佩托拉",
+      "zh_tw": "拉爾, 佩托拉"
+    },
+    "series": "attack on titan",
+    "aliases": [
+      "rallpetra",
+      "ラルペトラ",
+      "佩托拉拉尔",
+      "佩托拉拉爾"
     ]
   },
   {
@@ -49499,6 +51070,17 @@
       "zh_tw": "女神官"
     },
     "series": "GOBLIN SLAYER!",
+    "aliases": []
+  },
+  {
+    "name": "Prince of Wales",
+    "names": {
+      "en_us": "Prince of Wales",
+      "ja_jp": "プリンス・オブ・ウェールズ",
+      "zh_cn": "威尔士亲王",
+      "zh_tw": "威爾斯親王"
+    },
+    "series": "Azur Lane",
     "aliases": []
   },
   {
@@ -50146,6 +51728,21 @@
     ]
   },
   {
+    "name": "Raion",
+    "names": {
+      "en_us": "Raion",
+      "ja_jp": "ライオン",
+      "zh_cn": "狮子",
+      "zh_tw": "獅子"
+    },
+    "series": "KEMONO FRIENDS",
+    "aliases": [
+      "leopanthera",
+      "lion",
+      "pantheraleo"
+    ]
+  },
+  {
     "name": "Raira",
     "names": {
       "en_us": "Raira",
@@ -50241,6 +51838,16 @@
     "aliases": [
       "ram"
     ]
+  },
+  {
+    "name": "Ramune",
+    "names": {
+      "en_us": "Ramune",
+      "zh_cn": "柠宁",
+      "zh_tw": "檸寧"
+    },
+    "series": "VTubers",
+    "aliases": []
   },
   {
     "name": "Ran, Asuka",
@@ -51345,6 +52952,19 @@
       "kujourin",
       "くじょうりん",
       "りんくじょう"
+    ]
+  },
+  {
+    "name": "Rin Rokuhara",
+    "names": {
+      "en_us": "Rin Rokuhara",
+      "ja_jp": "Rin Rokuhara",
+      "zh_cn": "六波罗凛",
+      "zh_tw": "六波羅凜"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "rokuhararin"
     ]
   },
   {
@@ -52836,6 +54456,17 @@
     ]
   },
   {
+    "name": "SION",
+    "names": {
+      "en_us": "SION",
+      "ja_jp": "賢者シオン",
+      "zh_cn": "贤者紫苑",
+      "zh_tw": "賢者紫苑"
+    },
+    "series": "My Instant Death Ability Is So Overpowered, No One in This Other World Stands a Chance Against Me!",
+    "aliases": []
+  },
+  {
     "name": "SOUGEN",
     "names": {
       "en_us": "SOUGEN",
@@ -53032,6 +54663,18 @@
       "sapphie",
       "莎菲"
     ]
+  },
+  {
+    "name": "Saga",
+    "names": {
+      "en_us": "Saga",
+      "ja_jp": "サガ",
+      "ko_kr": "사가",
+      "zh_cn": "嵯峨",
+      "zh_tw": "嵯峨"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Sagisawa, Fumika",
@@ -53491,6 +55134,23 @@
       "しずかさかき",
       "しずか坂木",
       "ずかちゃん"
+    ]
+  },
+  {
+    "name": "Sakaki, Yuuya",
+    "names": {
+      "en_us": "Sakaki, Yuuya",
+      "ja_jp": "榊遊矢",
+      "zh_cn": "榊游矢",
+      "zh_tw": "榊遊矢"
+    },
+    "series": "Yu-Gi-Oh! Arc-V",
+    "aliases": [
+      "yuuyasakaki",
+      "さかきゆうや",
+      "ゆうやさかき",
+      "番茄",
+      "遊矢榊"
     ]
   },
   {
@@ -53965,6 +55625,21 @@
     ]
   },
   {
+    "name": "Sakurada, Yuuta",
+    "names": {
+      "en_us": "Sakurada, Yuuta",
+      "ja_jp": "桜田ゆうた",
+      "zh_cn": "樱田悠太",
+      "zh_tw": "櫻田悠太"
+    },
+    "series": "ONIMAI I’m Now Your Sister!",
+    "aliases": [
+      "yuutasakurada",
+      "さくらだゆうた",
+      "ゆうたさくらだ"
+    ]
+  },
+  {
     "name": "Sakuragi, Mano",
     "names": {
       "en_us": "Sakuragi, Mano",
@@ -54083,6 +55758,25 @@
       "りほこさくらい",
       "りほっち",
       "梨穂子桜井"
+    ]
+  },
+  {
+    "name": "Sakurai, Ryoko",
+    "names": {
+      "en_us": "Sakurai, Ryoko",
+      "ja_jp": "櫻井了子",
+      "zh_cn": "樱井了子",
+      "zh_tw": "櫻井了子"
+    },
+    "series": "Senki Zesshou Symphogear",
+    "aliases": [
+      "fine",
+      "ryokosakurai",
+      "さくらいりょうこ",
+      "りょうこさくらい",
+      "フィーネ",
+      "了子櫻井",
+      "菲尼"
     ]
   },
   {
@@ -54274,6 +55968,19 @@
     },
     "series": "Naruto Shippuuden",
     "aliases": []
+  },
+  {
+    "name": "Sana Sakakibara",
+    "names": {
+      "en_us": "Sana Sakakibara",
+      "ja_jp": "Sana Sakakibara",
+      "zh_cn": "榊原小菜",
+      "zh_tw": "榊原小菜"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "sakakibarasana"
+    ]
   },
   {
     "name": "Sana Sunomiya",
@@ -54541,6 +56248,19 @@
     },
     "series": "ジュエルペット てぃんくる☆",
     "aliases": []
+  },
+  {
+    "name": "Sara Sakakibara",
+    "names": {
+      "en_us": "Sara Sakakibara",
+      "ja_jp": "Sara Sakakibara",
+      "zh_cn": "榊原纱罗",
+      "zh_tw": "榊原紗羅"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "sakakibarasara"
+    ]
   },
   {
     "name": "Sara da Odin",
@@ -54998,6 +56718,18 @@
     ]
   },
   {
+    "name": "Savage",
+    "names": {
+      "en_us": "Savage",
+      "ja_jp": "サベージ",
+      "ko_kr": "새비지",
+      "zh_cn": "暴行",
+      "zh_tw": "暴行"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Sawa, Azusa",
     "names": {
       "en_us": "Sawa, Azusa",
@@ -55338,6 +57070,20 @@
     "aliases": []
   },
   {
+    "name": "Scathach",
+    "names": {
+      "en_us": "Scathach",
+      "ja_jp": "スカサハ",
+      "zh_cn": "斯卡哈",
+      "zh_tw": "斯卡哈"
+    },
+    "series": "Fate/Grand Order 藤丸立香はわからない～大忘年おたのしみ会2023～",
+    "aliases": [
+      "スカアハ",
+      "师匠师酱紫发老太婆bba"
+    ]
+  },
+  {
     "name": "Scene",
     "names": {
       "en_us": "Scene",
@@ -55638,6 +57384,17 @@
     ]
   },
   {
+    "name": "Sena",
+    "names": {
+      "en_us": "Sena",
+      "ja_jp": "セナ",
+      "zh_cn": "瑟娜",
+      "zh_tw": "瑟娜"
+    },
+    "series": "KonoSuba: God's Blessing on this Wonderful World!",
+    "aliases": []
+  },
+  {
     "name": "Sena, Ajisai",
     "names": {
       "en_us": "Sena, Ajisai",
@@ -55758,6 +57515,22 @@
       "chihirosenkawa",
       "せんかわちひろ",
       "ちひろせんかわ"
+    ]
+  },
+  {
+    "name": "Senkawa, Minato",
+    "names": {
+      "en_us": "Senkawa, Minato",
+      "ja_jp": "千川みなと",
+      "zh_cn": "千川凑",
+      "zh_tw": "千川湊"
+    },
+    "series": "ONIMAI I’m Now Your Sister!",
+    "aliases": [
+      "minatosenkawa",
+      "せんかわみなと",
+      "みなとせんかわ",
+      "みなと千川"
     ]
   },
   {
@@ -56100,6 +57873,24 @@
       "西西莉亚",
       "賽西莉亞",
       "赛西莉亚"
+    ]
+  },
+  {
+    "name": "Seshiru, Kurūmī",
+    "names": {
+      "en_us": "Seshiru, Kurūmī",
+      "ja_jp": "セシル・クルーミー",
+      "zh_cn": "柯尔米, 塞希尔",
+      "zh_tw": "柯爾米, 塞希爾"
+    },
+    "series": "Code Geass: Lelouch of the Rebellion",
+    "aliases": [
+      "croomycécile",
+      "cécilecroomy",
+      "kurūmīseshiru",
+      "クルーミーセシル",
+      "塞希尔柯尔米",
+      "塞希爾柯爾米"
     ]
   },
   {
@@ -56619,6 +58410,23 @@
     ]
   },
   {
+    "name": "Shichinintai",
+    "names": {
+      "en_us": "Shichinintai",
+      "ja_jp": "七人隊",
+      "zh_cn": "七人队",
+      "zh_tw": "七人隊"
+    },
+    "series": "InuYasha",
+    "aliases": [
+      "manbandseven",
+      "sevenmanband",
+      "しちにんたい",
+      "七人帮",
+      "七人幫"
+    ]
+  },
+  {
     "name": "Shida, Kuroha",
     "names": {
       "en_us": "Shida, Kuroha",
@@ -56939,6 +58747,24 @@
     },
     "series": "VTubers",
     "aliases": []
+  },
+  {
+    "name": "Shiiru, Purain",
+    "names": {
+      "en_us": "Shiiru, Purain",
+      "ja_jp": "シィル・プライン",
+      "zh_cn": "普莱因, 希露",
+      "zh_tw": "普萊因, 希露"
+    },
+    "series": "Rance ~Sabaku no Guardian~",
+    "aliases": [
+      "plainsill",
+      "purainshiiru",
+      "sillplain",
+      "プラインシィル",
+      "希露普莱因",
+      "希露普萊因"
+    ]
   },
   {
     "name": "Shijiyou, Maki",
@@ -58401,6 +60227,22 @@
     ]
   },
   {
+    "name": "Shirosaki, Hana",
+    "names": {
+      "en_us": "Shirosaki, Hana",
+      "ja_jp": "白咲花",
+      "zh_cn": "白咲花",
+      "zh_tw": "白咲花"
+    },
+    "series": "Wataten! An Angel Flew Down to Me",
+    "aliases": [
+      "hanashirosaki",
+      "しろさきはな",
+      "はなしろさき",
+      "花白咲"
+    ]
+  },
+  {
     "name": "Shishidou, Izumi",
     "names": {
       "en_us": "Shishidou, Izumi",
@@ -58915,6 +60757,20 @@
     ]
   },
   {
+    "name": "Silence Suzuka",
+    "names": {
+      "en_us": "Silence Suzuka",
+      "ja_jp": "サイレンススズカ",
+      "ko_kr": "사일런스 스즈카",
+      "zh_cn": "无声铃鹿",
+      "zh_tw": "無聲鈴鹿"
+    },
+    "series": "Umamusume: Pretty Derby",
+    "aliases": [
+      "suzukasilence"
+    ]
+  },
+  {
     "name": "Silver Wolf",
     "names": {
       "en_us": "Silver Wolf",
@@ -59295,6 +61151,22 @@
     "aliases": [
       "fonsoi",
       "ソイフォン"
+    ]
+  },
+  {
+    "name": "Sol Marron",
+    "names": {
+      "en_us": "Sol Marron",
+      "ja_jp": "ソル・マロン",
+      "zh_cn": "玛隆, 索尔",
+      "zh_tw": "瑪隆, 索爾"
+    },
+    "series": "BLACK CLOVER",
+    "aliases": [
+      "marronsol",
+      "マロンソル",
+      "索尔玛隆",
+      "索爾瑪隆"
     ]
   },
   {
@@ -60429,6 +62301,23 @@
     ]
   },
   {
+    "name": "Sumi, Yuki",
+    "names": {
+      "en_us": "Sumi, Yuki",
+      "ja_jp": "鷲見ゆき",
+      "zh_cn": "鹫见夕雪",
+      "zh_tw": "鷲見夕雪"
+    },
+    "series": "【Oshi No Ko】",
+    "aliases": [
+      "yukisumi",
+      "すみゆき",
+      "ゆきすみ",
+      "鷲見有希",
+      "鹫见有希"
+    ]
+  },
+  {
     "name": "Suminoe, Ako",
     "names": {
       "en_us": "Suminoe, Ako",
@@ -60763,6 +62652,20 @@
       "macross",
       "マクロスsdf1",
       "超時空要塞"
+    ]
+  },
+  {
+    "name": "Surirābāku",
+    "names": {
+      "en_us": "Surirābāku",
+      "ja_jp": "スリラーバーク",
+      "zh_cn": "恐怖三桅帆船",
+      "zh_tw": "恐怖三桅帆船"
+    },
+    "series": "ONE PIECE",
+    "aliases": [
+      "barkthriller",
+      "thrillerbark"
     ]
   },
   {
@@ -61161,6 +63064,25 @@
     "series": "GOBLIN SLAYER!",
     "aliases": [
       "maidensword"
+    ]
+  },
+  {
+    "name": "Sylphiette Greyrat",
+    "names": {
+      "en_us": "Sylphiette Greyrat",
+      "ja_jp": "シルフィエット・グレイラット",
+      "zh_cn": "格雷拉特, 希露菲叶特",
+      "zh_tw": "格雷拉特, 希露菲葉特"
+    },
+    "series": "Mushoku Tensei: Jobless Reincarnation",
+    "aliases": [
+      "greyratsylphiette",
+      "グレイラットシルフィエット",
+      "希露菲",
+      "希露菲叶特格雷拉特",
+      "希露菲葉特格雷拉特",
+      "沉默的菲兹",
+      "菲兹"
     ]
   },
   {
@@ -63614,6 +65536,22 @@
     ]
   },
   {
+    "name": "Terashima, Shiori",
+    "names": {
+      "en_us": "Terashima, Shiori",
+      "ja_jp": "寺島詩織",
+      "zh_cn": "寺岛诗织",
+      "zh_tw": "寺島詩織"
+    },
+    "series": "Senki Zesshou Symphogear",
+    "aliases": [
+      "shioriterashima",
+      "しおりてらしま",
+      "てらしましおり",
+      "詩織寺島"
+    ]
+  },
+  {
     "name": "Terayama, Reiko",
     "names": {
       "en_us": "Terayama, Reiko",
@@ -64932,6 +66870,19 @@
     ]
   },
   {
+    "name": "Touka Tsukioka",
+    "names": {
+      "en_us": "Touka Tsukioka",
+      "ja_jp": "Touka Tsukioka",
+      "zh_cn": "月冈冬华",
+      "zh_tw": "月岡冬華"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "tsukiokatouka"
+    ]
+  },
+  {
     "name": "Touma, Kazusa",
     "names": {
       "en_us": "Touma, Kazusa",
@@ -65266,6 +67217,19 @@
     ]
   },
   {
+    "name": "Tsubasa Tsukioka",
+    "names": {
+      "en_us": "Tsubasa Tsukioka",
+      "ja_jp": "Tsubasa Tsukioka",
+      "zh_cn": "月冈翼",
+      "zh_tw": "月岡翼"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "tsukiokatsubasa"
+    ]
+  },
+  {
     "name": "Tsube, Aika",
     "names": {
       "en_us": "Tsube, Aika",
@@ -65455,6 +67419,19 @@
       "つかもとやくも",
       "やくもつかもと",
       "八雲塚本"
+    ]
+  },
+  {
+    "name": "Tsukasa Tsukioka",
+    "names": {
+      "en_us": "Tsukasa Tsukioka",
+      "ja_jp": "Tsukasa Tsukioka",
+      "zh_cn": "月冈司",
+      "zh_tw": "月岡司"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "tsukiokatsukasa"
     ]
   },
   {
@@ -65721,6 +67698,22 @@
     ]
   },
   {
+    "name": "Tsukumo, Yūma",
+    "names": {
+      "en_us": "Tsukumo, Yūma",
+      "ja_jp": "九十九遊馬",
+      "zh_cn": "九十九游马",
+      "zh_tw": "九十九遊馬"
+    },
+    "series": "遊☆戯☆王ZEXAL",
+    "aliases": [
+      "yūmatsukumo",
+      "つくもゆうま",
+      "ゆうまつくも",
+      "遊馬九十九"
+    ]
+  },
+  {
     "name": "Tsukushi",
     "names": {
       "en_us": "Tsukushi",
@@ -65833,6 +67826,19 @@
     ]
   },
   {
+    "name": "Tsuneyo Tojo",
+    "names": {
+      "en_us": "Tsuneyo Tojo",
+      "ja_jp": "Tsuneyo Tojo",
+      "zh_cn": "东条常世",
+      "zh_tw": "東條常世"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "tojotsuneyo"
+    ]
+  },
+  {
     "name": "Tsurugi, Minko",
     "names": {
       "en_us": "Tsurugi, Minko",
@@ -65862,6 +67868,22 @@
       "こころつるまき",
       "こころ弦巻",
       "つるまきこころ"
+    ]
+  },
+  {
+    "name": "Tsurumi, Rumi",
+    "names": {
+      "en_us": "Tsurumi, Rumi",
+      "ja_jp": "鶴見留美",
+      "zh_cn": "鹤见留美",
+      "zh_tw": "鶴見留美"
+    },
+    "series": "My Teen Romantic Comedy SNAFU",
+    "aliases": [
+      "rumitsurumi",
+      "つるみるみ",
+      "るみつるみ",
+      "留美鶴見"
     ]
   },
   {
@@ -66479,6 +68501,22 @@
     ]
   },
   {
+    "name": "Uomi, Chihiro",
+    "names": {
+      "en_us": "Uomi, Chihiro",
+      "ja_jp": "魚見チヒロ",
+      "zh_cn": "鱼见千寻",
+      "zh_tw": "魚見千尋"
+    },
+    "series": "Seitokai Yakuindomo OAD",
+    "aliases": [
+      "chihirouomi",
+      "うおみチヒロ",
+      "チヒロうおみ",
+      "チヒロ魚見"
+    ]
+  },
+  {
     "name": "Urabe, Mikoto",
     "names": {
       "en_us": "Urabe, Mikoto",
@@ -66750,6 +68788,19 @@
     ]
   },
   {
+    "name": "Uta Ushibori",
+    "names": {
+      "en_us": "Uta Ushibori",
+      "ja_jp": "Uta Ushibori",
+      "zh_cn": "牛堀歌",
+      "zh_tw": "牛堀歌"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "ushiboriuta"
+    ]
+  },
+  {
     "name": "Uta, Komagawa",
     "names": {
       "en_us": "Uta, Komagawa",
@@ -66779,6 +68830,22 @@
       "うたさくら",
       "さくらうた",
       "詩佐倉"
+    ]
+  },
+  {
+    "name": "Utahime, Iori",
+    "names": {
+      "en_us": "Utahime, Iori",
+      "ja_jp": "庵歌姫",
+      "zh_cn": "庵歌姬",
+      "zh_tw": "庵歌姬"
+    },
+    "series": "Jujutsu Kaisen",
+    "aliases": [
+      "ioriutahime",
+      "いおりうたひめ",
+      "うたひめいおり",
+      "歌姫庵"
     ]
   },
   {
@@ -67906,6 +69973,19 @@
     ]
   },
   {
+    "name": "Wakana Watabe",
+    "names": {
+      "en_us": "Wakana Watabe",
+      "ja_jp": "Wakana Watabe",
+      "zh_cn": "渡部若菜",
+      "zh_tw": "渡部若菜"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "watabewakana"
+    ]
+  },
+  {
     "name": "Wakana, Rei",
     "names": {
       "en_us": "Wakana, Rei",
@@ -68228,6 +70308,18 @@
     },
     "series": "ジャングルはいつもハレのちグゥ",
     "aliases": []
+  },
+  {
+    "name": "Wednesday",
+    "names": {
+      "en_us": "Wednesday",
+      "zh_cn": "三三",
+      "zh_tw": "三三"
+    },
+    "series": "VTubers",
+    "aliases": [
+      "星期三"
+    ]
   },
   {
     "name": "Weedy",
@@ -68852,6 +70944,23 @@
       "やがみひかり",
       "八神嘉儿",
       "八神嘉兒"
+    ]
+  },
+  {
+    "name": "Yagami, Kou",
+    "names": {
+      "en_us": "Yagami, Kou",
+      "ja_jp": "八神コウ",
+      "zh_cn": "八神光",
+      "zh_tw": "八神光"
+    },
+    "series": "NEW GAME!",
+    "aliases": [
+      "kouyagami",
+      "やがみコウ",
+      "コウやがみ",
+      "コウ八神",
+      "八神幸"
     ]
   },
   {
@@ -69696,6 +71805,29 @@
     ]
   },
   {
+    "name": "Yashiro Kasumi",
+    "names": {
+      "en_us": "Yashiro Kasumi",
+      "ja_jp": "社霞",
+      "zh_cn": "社霞",
+      "zh_tw": "社霞"
+    },
+    "series": "Muv-Luv Alternative",
+    "aliases": [
+      "kasumiyashiro",
+      "sestinatrista",
+      "tristasestina",
+      "かすみやしろ",
+      "やしろかすみ",
+      "シェスチナトリースタ",
+      "トリースタシェスチナ",
+      "托莉丝塔谢斯奇那",
+      "托莉絲塔謝斯奇那",
+      "謝斯奇那托莉絲塔",
+      "谢斯奇那托莉丝塔"
+    ]
+  },
+  {
     "name": "Yashiro, Miko",
     "names": {
       "en_us": "Yashiro, Miko",
@@ -69739,6 +71871,19 @@
     "aliases": [
       "やっさん",
       "小也"
+    ]
+  },
+  {
+    "name": "Yasu Yasui",
+    "names": {
+      "en_us": "Yasu Yasui",
+      "ja_jp": "Yasu Yasui",
+      "zh_cn": "安井宁",
+      "zh_tw": "安井寧"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "yasuiyasu"
     ]
   },
   {
@@ -69883,6 +72028,20 @@
     },
     "series": "Genshin Impact",
     "aliases": []
+  },
+  {
+    "name": "Yell",
+    "names": {
+      "en_us": "Yell",
+      "ja_jp": "エール",
+      "zh_cn": "艾儿",
+      "zh_tw": "艾兒"
+    },
+    "series": "ROCKMAN ZX",
+    "aliases": [
+      "aile",
+      "ēru"
+    ]
   },
   {
     "name": "Yidhari",
@@ -70195,6 +72354,22 @@
     ]
   },
   {
+    "name": "Yorukawa, Sekai",
+    "names": {
+      "en_us": "Yorukawa, Sekai",
+      "ja_jp": "夜河世界",
+      "zh_cn": "夜河世界",
+      "zh_tw": "夜河世界"
+    },
+    "series": "KAMITSUBAKI CITY REGENERATE",
+    "aliases": [
+      "sekaiyorukawa",
+      "せかいよるかわ",
+      "よるかわせかい",
+      "世界夜河"
+    ]
+  },
+  {
     "name": "Yoshi",
     "names": {
       "en_us": "Yoshi",
@@ -70320,6 +72495,22 @@
       "干支",
       "独眼之枭隻眼の梟",
       "艾特"
+    ]
+  },
+  {
+    "name": "Yoshinaga, Koi",
+    "names": {
+      "en_us": "Yoshinaga, Koi",
+      "ja_jp": "吉永恋",
+      "zh_cn": "吉永恋",
+      "zh_tw": "吉永戀"
+    },
+    "series": "SLOW LOOP",
+    "aliases": [
+      "koiyoshinaga",
+      "こいよしなが",
+      "よしながこい",
+      "恋吉永"
     ]
   },
   {
@@ -70475,6 +72666,23 @@
       "綺羅羅",
       "绮罗罗",
       "키라라"
+    ]
+  },
+  {
+    "name": "Yozakura, Shion",
+    "names": {
+      "en_us": "Yozakura, Shion",
+      "ja_jp": "夜桜四怨",
+      "zh_cn": "夜樱四怨",
+      "zh_tw": "夜櫻四怨"
+    },
+    "series": "Yozakura-san Chi no Daisakusen",
+    "aliases": [
+      "shionyozakura",
+      "しおんよざくら",
+      "よざくらしおん",
+      "四怨夜桜",
+      "电脑权威"
     ]
   },
   {
@@ -70691,6 +72899,19 @@
     },
     "series": "Onmyoji",
     "aliases": []
+  },
+  {
+    "name": "Yuki Yamaguchi",
+    "names": {
+      "en_us": "Yuki Yamaguchi",
+      "ja_jp": "Yuki Yamaguchi",
+      "zh_cn": "山口有希",
+      "zh_tw": "山口有希"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "yamaguchiyuki"
+    ]
   },
   {
     "name": "Yuki, Asuna",
@@ -71039,6 +73260,20 @@
     ]
   },
   {
+    "name": "Yumi Yamaguchi",
+    "names": {
+      "en_us": "Yumi Yamaguchi",
+      "ja_jp": "Yumi Yamaguchi",
+      "zh_cn": "山口由美",
+      "zh_tw": "山口由美"
+    },
+    "series": "Lessons in Love",
+    "aliases": [
+      "yamaguchiyumi",
+      "玉米"
+    ]
+  },
+  {
     "name": "Yumia",
     "names": {
       "en_us": "Yumia",
@@ -71285,6 +73520,15 @@
       "zh_tw": "尤利"
     },
     "series": "Digimon Adventure Zero Two",
+    "aliases": []
+  },
+  {
+    "name": "Yuri (Dirty Pair FLASH)",
+    "names": {
+      "en_us": "Yuri",
+      "ja_jp": "ユリ"
+    },
+    "series": "Dirty Pair FLASH",
     "aliases": []
   },
   {
@@ -71639,6 +73883,19 @@
     ]
   },
   {
+    "name": "Yuzuhara, Konomi",
+    "names": {
+      "en_us": "Yuzuhara, Konomi",
+      "ja_jp": "柚原このみ",
+      "zh_cn": "柚原木实",
+      "zh_tw": "柚原木實"
+    },
+    "series": "ToHeart2",
+    "aliases": [
+      "konomiyuzuhara"
+    ]
+  },
+  {
     "name": "Yuzuki, Kanako",
     "names": {
       "en_us": "Yuzuki, Kanako",
@@ -71849,6 +74106,14 @@
     ]
   },
   {
+    "name": "Z11",
+    "names": {
+      "en_us": "Z11"
+    },
+    "series": "Azur Lane",
+    "aliases": []
+  },
+  {
     "name": "Z18",
     "names": {
       "en_us": "Z18"
@@ -71933,6 +74198,17 @@
       "zh_tw": "扎拉"
     },
     "series": "Azur Lane",
+    "aliases": []
+  },
+  {
+    "name": "Zark",
+    "names": {
+      "en_us": "Zark",
+      "ja_jp": "ズァーク",
+      "zh_cn": "扎克",
+      "zh_tw": "扎克"
+    },
+    "series": "Yu-Gi-Oh! Arc-V",
     "aliases": []
   },
   {
@@ -72645,6 +74921,19 @@
     ]
   },
   {
+    "name": "kajika",
+    "names": {
+      "en_us": "kajika",
+      "ja_jp": "鰍",
+      "zh_cn": "鳅",
+      "zh_tw": "鰍"
+    },
+    "series": "KABANERI OF THE IRON FORTRESS",
+    "aliases": [
+      "かじか"
+    ]
+  },
+  {
     "name": "kamiki, mirai",
     "names": {
       "en_us": "kamiki, mirai",
@@ -72849,6 +75138,16 @@
     "aliases": []
   },
   {
+    "name": "mahiru",
+    "names": {
+      "en_us": "mahiru",
+      "zh_cn": "真绯瑠",
+      "zh_tw": "真緋瑠"
+    },
+    "series": "VTubers",
+    "aliases": []
+  },
+  {
     "name": "mare bello fiore",
     "names": {
       "en_us": "mare bello fiore",
@@ -73005,6 +75304,20 @@
     "series": "2.5 Dimensional Seduction",
     "aliases": [
       "なごみ"
+    ]
+  },
+  {
+    "name": "nakano, chisame",
+    "names": {
+      "en_us": "nakano, chisame",
+      "ja_jp": "中野千雨",
+      "zh_cn": "中野千雨",
+      "zh_tw": "中野千雨"
+    },
+    "series": "ばくおん!!",
+    "aliases": [
+      "chisamenakano",
+      "なかのちさめ"
     ]
   },
   {
@@ -73331,6 +75644,23 @@
     ]
   },
   {
+    "name": "tamura, manami",
+    "names": {
+      "en_us": "tamura, manami",
+      "ja_jp": "田村麻奈実",
+      "zh_cn": "田村麻奈实",
+      "zh_tw": "田村麻奈實"
+    },
+    "series": "Oreimo",
+    "aliases": [
+      "manamitamura",
+      "たむらまなみ",
+      "まなみたむら",
+      "土妹子",
+      "地味子"
+    ]
+  },
+  {
     "name": "te'resa",
     "names": {
       "en_us": "te'resa",
@@ -73423,6 +75753,21 @@
       "克洛德西希莉馮",
       "西希莉冯克洛德",
       "西希莉馮克洛德"
+    ]
+  },
+  {
+    "name": "yamada, maya",
+    "names": {
+      "en_us": "yamada, maya",
+      "ja_jp": "山田真耶",
+      "zh_cn": "山田真耶",
+      "zh_tw": "山田真耶"
+    },
+    "series": "Infinite Stratos",
+    "aliases": [
+      "mayayamada",
+      "まややまだ",
+      "やまだまや"
     ]
   },
   {
@@ -73774,6 +76119,14 @@
     "aliases": []
   },
   {
+    "name": "おばさん",
+    "names": {
+      "ja_jp": "おばさん"
+    },
+    "series": "MOTHER",
+    "aliases": []
+  },
+  {
     "name": "かぐらなな",
     "names": {
       "ja_jp": "かぐらなな",
@@ -73975,6 +76328,19 @@
     },
     "series": "Fire Emblem Fortune's Weave",
     "aliases": []
+  },
+  {
+    "name": "アーニャ・フローメル",
+    "names": {
+      "ja_jp": "アーニャ・フローメル",
+      "zh_cn": "傅洛摩, 阿妮雅",
+      "zh_tw": "傅洛摩, 阿妮雅"
+    },
+    "series": "Dungeon ni Deai o Motomeru no wa Machigatte Iru Darouka: Familia Myth",
+    "aliases": [
+      "フローメルアーニャ",
+      "阿妮雅傅洛摩"
+    ]
   },
   {
     "name": "イ401",
@@ -74183,6 +76549,36 @@
     ]
   },
   {
+    "name": "グレンダさん",
+    "names": {
+      "ja_jp": "グレンダさん"
+    },
+    "series": "ROBOT GIRLS Z",
+    "aliases": [
+      "グレンダイザー"
+    ]
+  },
+  {
+    "name": "ゲっちゃん",
+    "names": {
+      "ja_jp": "ゲっちゃん"
+    },
+    "series": "ROBOT GIRLS Z",
+    "aliases": [
+      "ゲッターロボ"
+    ]
+  },
+  {
+    "name": "ゲッターロボ, アーク",
+    "names": {
+      "ja_jp": "ゲッターロボ, アーク"
+    },
+    "series": "Getter Robo Arc",
+    "aliases": [
+      "アークゲッターロボ"
+    ]
+  },
+  {
     "name": "ゲーム部プロジェクト",
     "names": {
       "ja_jp": "ゲーム部プロジェクト"
@@ -74338,7 +76734,17 @@
     ]
   },
   {
-    "name": "ジョーカー",
+    "name": "ジョーカー (Fire Emblem Fates)",
+    "names": {
+      "ja_jp": "ジョーカー",
+      "zh_cn": "玖卡",
+      "zh_tw": "玖卡"
+    },
+    "series": "Fire Emblem Fates",
+    "aliases": []
+  },
+  {
+    "name": "ジョーカー (SMILE PRECURE!)",
     "names": {
       "ja_jp": "ジョーカー",
       "zh_cn": "鬼牌",
@@ -74614,6 +77020,16 @@
       "noire",
       "ブラックハート"
     ]
+  },
+  {
+    "name": "ハル",
+    "names": {
+      "ja_jp": "ハル",
+      "zh_cn": "春",
+      "zh_tw": "春"
+    },
+    "series": "Haru",
+    "aliases": []
   },
   {
     "name": "ハンイット",
@@ -74894,6 +77310,16 @@
     "aliases": [
       "ルサージュミナ"
     ]
+  },
+  {
+    "name": "ミネルバX",
+    "names": {
+      "ja_jp": "ミネルバX",
+      "zh_cn": "密涅瓦X",
+      "zh_tw": "密涅瓦X"
+    },
+    "series": "ROBOT GIRLS Z",
+    "aliases": []
   },
   {
     "name": "ミラ (She professed herself pupil of the wise man.)",
@@ -75500,6 +77926,16 @@
     ]
   },
   {
+    "name": "勇者",
+    "names": {
+      "ja_jp": "勇者",
+      "zh_cn": "勇者",
+      "zh_tw": "勇者"
+    },
+    "series": "GOBLIN SLAYER!",
+    "aliases": []
+  },
+  {
     "name": "北上双葉",
     "names": {
       "ja_jp": "北上双葉"
@@ -75511,6 +77947,16 @@
     "name": "北小路ヒスイ",
     "names": {
       "ja_jp": "北小路ヒスイ"
+    },
+    "series": "VTubers",
+    "aliases": []
+  },
+  {
+    "name": "千草はな",
+    "names": {
+      "ja_jp": "千草はな",
+      "zh_cn": "千草はな",
+      "zh_tw": "千草はな"
     },
     "series": "VTubers",
     "aliases": []
@@ -75982,6 +78428,23 @@
       "ja_jp": "姫森ルーナ",
       "zh_cn": "姫森璐娜",
       "zh_tw": "姫森璐娜"
+    },
+    "series": "VTubers",
+    "aliases": []
+  },
+  {
+    "name": "子供",
+    "names": {
+      "ja_jp": "子供"
+    },
+    "series": "Love Live! Sunshine!!",
+    "aliases": []
+  },
+  {
+    "name": "子言姐姐",
+    "names": {
+      "zh_cn": "子言姐姐",
+      "zh_tw": "子言姐姐"
     },
     "series": "VTubers",
     "aliases": []
@@ -76786,6 +79249,15 @@
     "aliases": []
   },
   {
+    "name": "泰蕾莎",
+    "names": {
+      "zh_cn": "泰蕾莎",
+      "zh_tw": "泰蕾莎"
+    },
+    "series": "VTubers",
+    "aliases": []
+  },
+  {
     "name": "涂山小玉",
     "names": {
       "ja_jp": "涂山小玉"
@@ -77315,6 +79787,14 @@
       "ja_jp": "葉山舞鈴"
     },
     "series": "VTubers",
+    "aliases": []
+  },
+  {
+    "name": "藤四郎あつみ",
+    "names": {
+      "ja_jp": "藤四郎あつみ"
+    },
+    "series": "しんけん！！",
     "aliases": []
   },
   {
