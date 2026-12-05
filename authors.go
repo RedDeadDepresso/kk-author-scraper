@@ -72,6 +72,7 @@ func (r AuthorRow) linkCount() int {
 
 // AuthorRow is one entry of authors.json. Missing values are "" / false / [].
 type AuthorRow struct {
+	ID       int      `json:"id"` // stays the same from run to run (authorids.go)
 	Name     string   `json:"name"`
 	Telegram TagList  `json:"telegram"` // channel hashtags, each including the "#"; [] when none
 	Alias    []string `json:"alias"`

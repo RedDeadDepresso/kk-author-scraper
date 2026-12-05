@@ -1175,6 +1175,9 @@ pages:
 			CacheDir: *cacheDir, MaxAge: *sourceMaxAge,
 		})
 		rows := a.buildAuthorRows(ctx, src, *pixivIcons)
+		if err := a.assignAuthorIDs(rows, filepath.Join(*dataDir, "author_ids.json")); err != nil {
+			return err
+		}
 		if err := saveJSONIndent(*authorsFile, rows); err != nil {
 			return err
 		}
