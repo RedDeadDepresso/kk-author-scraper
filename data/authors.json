@@ -49011,11 +49011,9 @@
   },
   {
     "id": 554,
-    "name": "Ldki2",
+    "name": "Ldki",
     "telegram": [],
-    "aliases": [
-      "Ldki"
-    ],
+    "aliases": [],
     "series": [
       "VTubers"
     ],
@@ -157633,9 +157631,9 @@
   },
   {
     "id": 2259,
-    "name": "Eros",
+    "name": "ErosEnro",
     "telegram": [],
-    "aliases": [],
+    "aliases": ["Eros"],
     "series": [
       "Honkai: Star Rail",
       "Genshin Impact",
@@ -172363,7 +172361,7 @@
   },
   {
     "id": 2536,
-    "name": "Eros2",
+    "name": "Eros",
     "telegram": [],
     "aliases": [],
     "series": [
