@@ -3118,6 +3118,18 @@
     ]
   },
   {
+    "name": "Bibliotheca Mystica de Dantalian",
+    "names": {
+      "en_us": "Bibliotheca Mystica de Dantalian",
+      "ja_jp": "ダンタリアンの書架",
+      "zh_cn": "丹特丽安的书架",
+      "zh_tw": "丹特麗安的書架"
+    },
+    "aliases": [
+      "dantalian的书架"
+    ]
+  },
+  {
     "name": "Binbougami ga!",
     "names": {
       "en_us": "Binbougami ga!",
@@ -4415,6 +4427,18 @@
     },
     "aliases": [
       "人型电脑天使心"
+    ]
+  },
+  {
+    "name": "Chou Gekijouban Keroro Gunsou",
+    "names": {
+      "en_us": "Chou Gekijouban Keroro Gunsou",
+      "ja_jp": "超劇場版ケロロ軍曹",
+      "zh_cn": "超剧场版 Keroro军曹",
+      "zh_tw": "超劇場版 Keroro軍曹"
+    },
+    "aliases": [
+      "ちょうげきじょうばんケロロぐんそう"
     ]
   },
   {
@@ -7920,6 +7944,16 @@
     ]
   },
   {
+    "name": "From Madness with Love",
+    "names": {
+      "en_us": "From Madness with Love",
+      "ja_jp": "狂気より愛をこめて",
+      "zh_cn": "若不疯魔何言爱过",
+      "zh_tw": "若不瘋魔何言愛過"
+    },
+    "aliases": []
+  },
+  {
     "name": "From Me to You: Kimi ni Todoke",
     "names": {
       "en_us": "From Me to You: Kimi ni Todoke",
@@ -10431,6 +10465,16 @@
     ]
   },
   {
+    "name": "Healer Girl",
+    "names": {
+      "en_us": "Healer Girl",
+      "ja_jp": "ヒーラー・ガール",
+      "zh_cn": "歌愈少女",
+      "zh_tw": "歌愈少女"
+    },
+    "aliases": []
+  },
+  {
     "name": "Healin' Good♥Precure",
     "names": {
       "en_us": "Healin' Good♥Precure",
@@ -12074,6 +12118,19 @@
     ]
   },
   {
+    "name": "JUNI TAISEN: ZODIAC WAR",
+    "names": {
+      "en_us": "JUNI TAISEN: ZODIAC WAR",
+      "ja_jp": "十二大戦",
+      "zh_cn": "十二大战",
+      "zh_tw": "十二大戰"
+    },
+    "aliases": [
+      "juunitaisen",
+      "jūnitaisen"
+    ]
+  },
+  {
     "name": "Jaadugar: A Witch in Mongolia",
     "names": {
       "en_us": "Jaadugar: A Witch in Mongolia",
@@ -12600,6 +12657,16 @@
     ]
   },
   {
+    "name": "Kaasan Mom's Life",
+    "names": {
+      "en_us": "Kaasan Mom's Life",
+      "ja_jp": "毎日かあさん",
+      "zh_cn": "毎日妈妈",
+      "zh_tw": "毎日媽媽"
+    },
+    "aliases": []
+  },
+  {
     "name": "Kagaku na Yatsura",
     "names": {
       "en_us": "Kagaku na Yatsura",
@@ -12865,6 +12932,18 @@
       "zh_tw": "增血鬼果林"
     },
     "aliases": []
+  },
+  {
+    "name": "Karneval",
+    "names": {
+      "en_us": "Karneval",
+      "ja_jp": "カーニヴァル",
+      "zh_cn": "狂欢节",
+      "zh_tw": "狂歡節"
+    },
+    "aliases": [
+      "黑色嘉年华"
+    ]
   },
   {
     "name": "Kase-san and Morning Glories.",
@@ -15096,6 +15175,18 @@
     ]
   },
   {
+    "name": "MONSTER HUNTER Frontier G",
+    "names": {
+      "en_us": "MONSTER HUNTER Frontier G",
+      "ja_jp": "モンスターハンターフロンティアG",
+      "zh_cn": "怪物猎人边境G",
+      "zh_tw": "怪物獵人邊境G"
+    },
+    "aliases": [
+      "mhfg"
+    ]
+  },
+  {
     "name": "MOTHER",
     "names": {
       "en_us": "MOTHER",
@@ -15621,6 +15712,16 @@
       "玛丽亚狂热",
       "玛莉亚狂热"
     ]
+  },
+  {
+    "name": "Marie & Gali",
+    "names": {
+      "en_us": "Marie & Gali",
+      "ja_jp": "マリー＆ガリー",
+      "zh_cn": "玛丽&伽利",
+      "zh_tw": "瑪麗&伽利"
+    },
+    "aliases": []
   },
   {
     "name": "Marika-chan no Koukando wa Bukkowareteiru",
@@ -18526,6 +18627,20 @@
     "aliases": []
   },
   {
+    "name": "Overgeared",
+    "names": {
+      "en_us": "Overgeared",
+      "ja_jp": "テムパル～アイテムの力～",
+      "zh_cn": "装备我最强",
+      "zh_tw": "裝備我最強"
+    },
+    "aliases": [
+      "tempalitemnochikara",
+      "装备仔",
+      "템빨"
+    ]
+  },
+  {
     "name": "Overman",
     "names": {
       "en_us": "Overman",
@@ -19182,6 +19297,22 @@
       "神奇宝贝",
       "神奇宝贝无印篇",
       "精灵宝可梦"
+    ]
+  },
+  {
+    "name": "Pokemon Advanced Generation Series",
+    "names": {
+      "en_us": "Pokemon Advanced Generation Series",
+      "ja_jp": "ポケットモンスター アドバンスジェネレーション",
+      "zh_cn": "宝可梦 超世代",
+      "zh_tw": "寶可夢 超世代"
+    },
+    "aliases": [
+      "口袋妖怪超世代",
+      "宠物小精灵超世代",
+      "神奇宝贝ag",
+      "神奇宝贝超世代",
+      "精灵宝可梦超世代"
     ]
   },
   {
@@ -21062,6 +21193,19 @@
     ]
   },
   {
+    "name": "SAND LAND",
+    "names": {
+      "en_us": "SAND LAND",
+      "ja_jp": "SAND LAND",
+      "zh_cn": "沙漠大冒险",
+      "zh_tw": "沙漠大冒險"
+    },
+    "aliases": [
+      "sandland沙漠大追踪",
+      "サンドランド"
+    ]
+  },
+  {
     "name": "SANDA",
     "names": {
       "en_us": "SANDA",
@@ -22029,6 +22173,19 @@
     ]
   },
   {
+    "name": "Sanctuary",
+    "names": {
+      "en_us": "Sanctuary",
+      "ja_jp": "サンクチュアリ",
+      "zh_cn": "圣堂教父",
+      "zh_tw": "聖堂教父"
+    },
+    "aliases": [
+      "聖域",
+      "英雄本色"
+    ]
+  },
+  {
     "name": "Sasaki and Miyano",
     "names": {
       "en_us": "Sasaki and Miyano",
@@ -22711,6 +22868,16 @@
       "ja_jp": "真・女神転生",
       "zh_cn": "真・女神转生",
       "zh_tw": "真・女神轉生"
+    },
+    "aliases": []
+  },
+  {
+    "name": "Shin Megami Tensei II",
+    "names": {
+      "en_us": "Shin Megami Tensei II",
+      "ja_jp": "真・女神転生II",
+      "zh_cn": "真・女神転生II",
+      "zh_tw": "真・女神転生II"
     },
     "aliases": []
   },
@@ -26759,6 +26926,19 @@
     ]
   },
   {
+    "name": "The World Ends with You The Animation",
+    "names": {
+      "en_us": "The World Ends with You The Animation",
+      "ja_jp": "すばらしきこのせかい The Animation",
+      "zh_cn": "美妙世界",
+      "zh_tw": "美妙世界"
+    },
+    "aliases": [
+      "subarashikikonosekaitheanimation",
+      "美丽新世界"
+    ]
+  },
+  {
     "name": "The World God Only Knows",
     "names": {
       "en_us": "The World God Only Knows",
@@ -27166,6 +27346,16 @@
       "toujimatanzaburouwakamenriderninaritai",
       "東島ライダー"
     ]
+  },
+  {
+    "name": "Tokimeki Memorial Only Love",
+    "names": {
+      "en_us": "Tokimeki Memorial Only Love",
+      "ja_jp": "ときめきメモリアル Only Love",
+      "zh_cn": "心跳回忆Only Love",
+      "zh_tw": "心跳回憶Only Love"
+    },
+    "aliases": []
   },
   {
     "name": "Tokyo 7th シスターズ -僕らは青空になる-",
@@ -31490,6 +31680,15 @@
     "aliases": []
   },
   {
+    "name": "なつみ STEP!",
+    "names": {
+      "ja_jp": "なつみ STEP!",
+      "zh_cn": "夏美的一步",
+      "zh_tw": "夏美的一步"
+    },
+    "aliases": []
+  },
+  {
     "name": "ななついろ★ドロップス",
     "names": {
       "ja_jp": "ななついろ★ドロップス",
@@ -31780,6 +31979,15 @@
       "ja_jp": "よくわかる現代魔法",
       "zh_cn": "简单易懂的现代魔法",
       "zh_tw": "簡單易懂的現代魔法"
+    },
+    "aliases": []
+  },
+  {
+    "name": "よろしくメカドック",
+    "names": {
+      "ja_jp": "よろしくメカドック",
+      "zh_cn": "车博士",
+      "zh_tw": "車博士"
     },
     "aliases": []
   },
@@ -33759,6 +33967,17 @@
     "aliases": []
   },
   {
+    "name": "惡の華",
+    "names": {
+      "ja_jp": "惡の華",
+      "zh_cn": "恶之华",
+      "zh_tw": "惡之華"
+    },
+    "aliases": [
+      "悪の花"
+    ]
+  },
+  {
     "name": "成恵の世界",
     "names": {
       "ja_jp": "成恵の世界",
@@ -33906,6 +34125,17 @@
     },
     "aliases": [
       "萌兽宠物店"
+    ]
+  },
+  {
+    "name": "星の王子さま プチ・プランス",
+    "names": {
+      "ja_jp": "星の王子さま プチ・プランス",
+      "zh_cn": "小王子历险记",
+      "zh_tw": "小王子歷險記"
+    },
+    "aliases": [
+      "小王子"
     ]
   },
   {
@@ -34860,6 +35090,19 @@
     },
     "aliases": [
       "红头巾chacha"
+    ]
+  },
+  {
+    "name": "超GALS! 寿蘭",
+    "names": {
+      "ja_jp": "超GALS! 寿蘭",
+      "zh_cn": "超GALS! 寿兰",
+      "zh_tw": "超GALS! 壽蘭"
+    },
+    "aliases": [
+      "辣妹寿兰",
+      "辣妹当家",
+      "辣妹掌门人"
     ]
   },
   {
