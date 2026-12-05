@@ -9,16 +9,16 @@ import (
 	"testing"
 )
 
-func TestPixivRefs(t *testing.T) {
-	u, a := pixivRefs([]string{
+func TestPixivAccountIDs(t *testing.T) {
+	u := pixivAccountIDs([]string{
 		"https://www.pixiv.net/users/6643505/artworks",
 		"https://www.pixiv.net/en/users/12",
 		"https://www.pixiv.net/member.php?id=34",
 		"https://www.pixiv.net/artworks/148202067",
 		"https://x.com/foo",
 	})
-	if len(u) != 3 || len(a) != 1 || a[0] != "148202067" {
-		t.Fatalf("%v %v", u, a)
+	if len(u) != 3 { // the artwork link is not an account
+		t.Fatalf("%v", u)
 	}
 }
 
@@ -38,12 +38,12 @@ func TestRealAuthorsFile(t *testing.T) {
 			t.Logf("%-10s -> none (ambiguous=%v)", n, amb)
 			continue
 		}
-		u, art := pixivRefs(e.Links)
-		t.Logf("%-10s -> %s users=%v artworks=%v", n, e.Name, u, art)
+		u := pixivAccountIDs(e.Links)
+		t.Logf("%-10s -> %s users=%v", n, e.Name, u)
 	}
 	if e, _ := ix.find("alucid"); e == nil {
 		t.Fatal("Alucid not found")
-	} else if u, _ := pixivRefs(e.Links); len(u) != 1 || u[0] != "3986523" {
+	} else if u := pixivAccountIDs(e.Links); len(u) != 1 || u[0] != "3986523" {
 		t.Fatalf("%v", u)
 	}
 	// ambiguity stats
@@ -120,7 +120,7 @@ func TestAuthorsFileRoundTrip(t *testing.T) {
 	if e == nil || len(e.Links) != 2 {
 		t.Fatalf("%+v", e)
 	}
-	if u, _ := pixivRefs(e.Links); len(u) != 1 || u[0] != "12" {
+	if u := pixivAccountIDs(e.Links); len(u) != 1 || u[0] != "12" {
 		t.Fatalf("%v", e.Links)
 	}
 	if h := creatorHandles(e.Links); len(h) != 1 || h[0] != (Handle{"patreon", true, "600"}) {
@@ -181,5 +181,30 @@ func TestFindAllStillMergesEntriesOfOneAuthor(t *testing.T) {
 	ix.add(c)
 	if got := ix.findAll("Mika"); len(got) != 3 {
 		t.Fatalf("findAll(Mika) returned %d entries, want 3", len(got))
+	}
+}
+func TestFindForAccount(t *testing.T) {
+	ix := newAuthorIndex()
+	renamed := &fileAuthor{Name: "NewName", Alias: []string{"Old"}, Links: []string{"https://www.pixiv.net/users/1"}}
+	other := &fileAuthor{Name: "Sam", Links: []string{"https://www.pixiv.net/users/2"}}
+	bare := &fileAuthor{Name: "Bob"}
+	for _, e := range []*fileAuthor{renamed, other, bare} {
+		ix.add(e)
+	}
+	// the account decides, whatever the tag name is
+	if got := ix.findForAccount("Unrelated", "1"); len(got) != 1 || got[0] != renamed {
+		t.Fatalf("by account: %+v", got)
+	}
+	// a name match of another account is another author
+	if got := ix.findForAccount("Sam", "3"); len(got) != 0 {
+		t.Fatalf("other account merged: %+v", got)
+	}
+	// an entry without a pixiv account matches by name
+	if got := ix.findForAccount("bob", "3"); len(got) != 1 || got[0] != bare {
+		t.Fatalf("by name: %+v", got)
+	}
+	// account unknown: the name decides, as find does
+	if got := ix.findForAccount("Sam", ""); len(got) != 1 || got[0] != other {
+		t.Fatalf("no account: %+v", got)
 	}
 }

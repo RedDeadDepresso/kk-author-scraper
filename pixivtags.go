@@ -568,7 +568,7 @@ func (ix *agvIndex) seriesInfo(rows []AuthorRow) []SeriesInfo {
 
 // pixivIDOfRow returns the pixiv account id of a row's pixiv link ("" when it has none).
 func pixivIDOfRow(r *AuthorRow) string {
-	users, _ := pixivRefs([]string{r.Links.Pixiv})
+	users := pixivAccountIDs([]string{r.Links.Pixiv})
 	if len(users) == 0 {
 		return ""
 	}

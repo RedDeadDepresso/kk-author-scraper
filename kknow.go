@@ -537,7 +537,7 @@ func (a *App) addKknowAuthors() int {
 	}
 	if a.fileIdx != nil {
 		for _, e := range a.fileIdx.entries {
-			users, _ := pixivRefs(e.Links)
+			users := pixivAccountIDs(e.Links)
 			for _, id := range users {
 				have[id] = true
 			}
@@ -561,7 +561,7 @@ func (a *App) addKknowAuthors() int {
 		// of becoming a second, same-named one. An ambiguous name, or an entry that already has
 		// a pixiv account, may be another author, so those still get an entry of their own.
 		if e, amb := a.fileIdx.find(name); e != nil && !amb && !e.synthetic {
-			if users, _ := pixivRefs(e.Links); len(users) == 0 {
+			if users := pixivAccountIDs(e.Links); len(users) == 0 {
 				e.Links = append(e.Links, pixivBase+"/users/"+id)
 				have[id] = true
 				added++

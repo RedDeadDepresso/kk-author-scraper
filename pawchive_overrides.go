@@ -129,7 +129,7 @@ func (m *Mapping) pawchiveOverrideTargets(overrides pawchiveOverrides, fileIdx *
 				if e.Name != name {
 					continue
 				}
-				ids, _ := pixivRefs(e.Links)
+				ids := pixivAccountIDs(e.Links)
 				for _, id := range ids {
 					if _, taken := byID[id]; !taken {
 						byID[id] = ov

@@ -6,6 +6,7 @@ import (
 	"net/url"
 	"os"
 	"regexp"
+	"sort"
 	"strings"
 )
 
@@ -55,7 +56,7 @@ func (r *AuthorRow) accountLinks() []string {
 
 // pixivIDs returns the pixiv account ids found in the links of the entry.
 func (e *fileAuthor) pixivIDs() []string {
-	users, _ := pixivRefs(e.Links)
+	users := pixivAccountIDs(e.Links)
 	return users
 }
 
@@ -133,6 +134,9 @@ type authorIndex struct {
 	byExact map[string][]*fileAuthor // names without letters or digits ("." or ":)"), by exact name
 	entries []*fileAuthor            // every entry in file order
 	count   int
+
+	byPixiv  map[string][]*fileAuthor // entries by the pixiv account ids in their links (built on demand)
+	byPixivN int                      // len(entries) when byPixiv was built
 }
 
 func newAuthorIndex() *authorIndex {
@@ -195,6 +199,12 @@ func loadAuthorsFile(path string) (*authorIndex, error) {
 // beats an alias match. If the best tier has several entries the result is
 // ambiguous and entry is nil, so callers fall back to the pixiv API.
 func (ix *authorIndex) find(name string) (entry *fileAuthor, ambiguous bool) {
+	return ix.findMatching(name, nil)
+}
+
+// findMatching is find over the entries that ok accepts (nil accepts all): an entry that ok
+// rejects does not count toward a tier's matches, so it cannot make a match ambiguous.
+func (ix *authorIndex) findMatching(name string, ok func(*fileAuthor) bool) (entry *fileAuthor, ambiguous bool) {
 	key := normName(name)
 	// real entries (both tiers) are tried before the synthetic ones made from kknow profiles
 	for _, synthetic := range []bool{false, true} {
@@ -205,7 +215,13 @@ func (ix *authorIndex) find(name string) (entry *fileAuthor, ambiguous bool) {
 			tiers = []map[string][]*fileAuthor{ix.byName, ix.byAlias}
 		}
 		for _, tier := range tiers {
-			switch matches := pick(tier[key], synthetic); len(matches) {
+			var matches []*fileAuthor
+			for _, e := range pick(tier[key], synthetic) {
+				if ok == nil || ok(e) {
+					matches = append(matches, e)
+				}
+			}
+			switch len(matches) {
 			case 0:
 				continue
 			case 1:
@@ -216,6 +232,55 @@ func (ix *authorIndex) find(name string) (entry *fileAuthor, ambiguous bool) {
 		}
 	}
 	return nil, false
+}
+
+// findForAccount returns the entries of a koikatsucards author whose pixiv account is id:
+//  1. the entries that list that account, whatever their name (real entries win over
+//     synthetic ones; the one whose name matches comes first);
+//  2. else the one entry that matches the name and lists no pixiv account at all (an entry
+//     of another account is another author with the same name);
+//  3. when the account is not known (id == ""), the entry that find gives.
+func (ix *authorIndex) findForAccount(name, id string) []*fileAuthor {
+	if id != "" {
+		if len(ix.byPixiv) == 0 || ix.byPixivN != len(ix.entries) {
+			ix.byPixiv = map[string][]*fileAuthor{}
+			for _, e := range ix.entries {
+				for _, pid := range e.pixivIDs() {
+					ix.byPixiv[pid] = append(ix.byPixiv[pid], e)
+				}
+			}
+			ix.byPixivN = len(ix.entries)
+		}
+		var real, synth []*fileAuthor
+		for _, e := range ix.byPixiv[id] {
+			if e.synthetic {
+				synth = append(synth, e)
+			} else {
+				real = append(real, e)
+			}
+		}
+		found := real
+		if len(found) == 0 {
+			found = synth
+		}
+		if len(found) > 0 {
+			key := normName(name)
+			sort.SliceStable(found, func(i, j int) bool {
+				ni, nj := normName(found[i].Name) == key, normName(found[j].Name) == key
+				return ni && !nj
+			})
+			return found
+		}
+		e, _ := ix.findMatching(name, func(e *fileAuthor) bool { return len(e.pixivIDs()) == 0 })
+		if e != nil {
+			return []*fileAuthor{e}
+		}
+		return nil
+	}
+	if e, _ := ix.find(name); e != nil {
+		return []*fileAuthor{e}
+	}
+	return nil
 }
 
 // findAll is like find but returns every entry of the best matching tier, so callers
@@ -246,14 +311,10 @@ func (ix *authorIndex) findAllFor(name string, ids []string) []*fileAuthor {
 	return nil
 }
 
-var (
-	pixivUserRe    = regexp.MustCompile(`pixiv\.net/(?:[a-z]{2}/)?users/(\d+)|pixiv\.net/member\.php\?id=(\d+)`)
-	pixivArtworkRe = regexp.MustCompile(`pixiv\.net/(?:[a-z]{2}/)?artworks/(\d+)`)
-)
+var pixivUserRe = regexp.MustCompile(`pixiv\.net/(?:[a-z]{2}/)?users/(\d+)|pixiv\.net/member\.php\?id=(\d+)`)
 
-// pixivRefs extracts pixiv account ids and artwork ids from a list of links.
-// Artwork ids still need a pixiv API call to learn the account.
-func pixivRefs(links []string) (users, artworks []string) {
+// pixivAccountIDs extracts the pixiv account ids from a list of links.
+func pixivAccountIDs(links []string) (users []string) {
 	for _, l := range links {
 		if m := pixivUserRe.FindStringSubmatch(l); m != nil {
 			id := m[1]
@@ -261,11 +322,9 @@ func pixivRefs(links []string) (users, artworks []string) {
 				id = m[2]
 			}
 			users = addUnique(users, id)
-		} else if m := pixivArtworkRe.FindStringSubmatch(l); m != nil {
-			artworks = addUnique(artworks, m[1])
 		}
 	}
-	return users, artworks
+	return users
 }
 
 // Handle identifies a pawchive creator referenced by a fanbox / patreon link.

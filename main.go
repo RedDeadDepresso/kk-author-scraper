@@ -266,12 +266,10 @@ type App struct {
 	pawOverrides pawchiveOverrides // manual pawchive matches by authors.json row name
 
 	rateLimitHits int
-	oncePerAuthor bool
 	lastHeader    http.Header // headers of the last successful response
 	profilePath   string
 	profileCache  map[string]ProfileEntry
 	fileIdx       *authorIndex
-	fileMemo      map[string]fileResult
 	pawIdx        *creatorIndex // pawchive creators, set by runPawchive
 	telegram      *telegramTags // channel hashtags, nil when not loaded
 
@@ -580,55 +578,6 @@ func (a *App) lookupPixiv(ctx context.Context, id string) (PixivEntry, error) {
 // Merge one card into the mapping
 // ---------------------------------------------------------------------------
 
-// fileResult is what authors.json knows about one author.
-type fileResult struct {
-	IDs          []string // pixiv account ids
-	CreatorLinks []string // fanbox / patreon links
-}
-
-// fileAccounts looks an author name up in authors.json (empty result when there is no
-// unambiguous entry). Entries that only list a pixiv artwork link cost one cached
-// pixiv API call to learn the account.
-func (a *App) fileAccounts(ctx context.Context, name string) (fileResult, error) {
-	if a.fileIdx == nil {
-		return fileResult{}, nil
-	}
-	key := normName(name)
-	if key == "" {
-		// names without letters or digits (".", ":)") all normalize to "": key them by the
-		// exact name, or they would share one memo entry and inherit each other's accounts
-		key = "\x00" + strings.TrimSpace(name)
-	}
-	if r, ok := a.fileMemo[key]; ok {
-		return r, nil
-	}
-	var r fileResult
-	entry, ambiguous := a.fileIdx.find(name)
-	switch {
-	case ambiguous:
-		log.Printf("authors file: %q matches several entries, using pixiv API instead", name)
-	case entry != nil:
-		var artworks []string
-		r.IDs, artworks = pixivRefs(entry.Links)
-		for _, l := range entry.Links {
-			if len(creatorHandles([]string{l})) > 0 {
-				r.CreatorLinks = addUnique(r.CreatorLinks, l)
-			}
-		}
-		for _, art := range artworks {
-			pe, err := a.lookupPixiv(ctx, art)
-			if err != nil {
-				return fileResult{}, err
-			}
-			if pe.Available {
-				r.IDs = addUnique(r.IDs, pe.UserID)
-			}
-		}
-	}
-	a.fileMemo[key] = r
-	return r, nil
-}
-
 // linkPixiv records a pixiv account and ties it to an author tag (slug may be empty).
 func (m *Mapping) linkPixiv(slug, userID, userName, source string) {
 	pu := m.PixivUsers[userID]
@@ -649,22 +598,120 @@ func (m *Mapping) linkPixiv(slug, userID, userName, source string) {
 	}
 }
 
-// refreshFromFile re-applies authors.json to every author already in the mapping, so
-// authors from earlier runs (or newly added file entries) pick up accounts and links
-// without re-crawling.
-func (a *App) refreshFromFile(ctx context.Context) error {
-	if a.fileIdx == nil {
-		return nil
+// setCreatorLinks stores on an author the fanbox / patreon links of its authors.json
+// entries (see findForAccount), which help to find its pawchive creator.
+func (a *App) setCreatorLinks(slug string) {
+	au := a.mapping.Authors[slug]
+	if au == nil || a.fileIdx == nil {
+		return
 	}
-	for slug, au := range a.mapping.Authors {
-		r, err := a.fileAccounts(ctx, au.Name)
+	account := ""
+	if len(au.PixivUserIDs) > 0 {
+		account = au.PixivUserIDs[0]
+	}
+	au.CreatorLinks = nil
+	for _, e := range a.fileIdx.findForAccount(au.Name, account) {
+		for _, l := range e.Links {
+			if len(creatorHandles([]string{l})) > 0 {
+				au.CreatorLinks = addUnique(au.CreatorLinks, l)
+			}
+		}
+	}
+}
+
+// resolvedAccount returns the pixiv account that the pixiv API gave for an author tag
+// ("" when it has not been resolved yet).
+func (m *Mapping) resolvedAccount(slug string) string {
+	au := m.Authors[slug]
+	if slug == "" || au == nil || len(au.PixivUserIDs) != 1 {
+		return ""
+	}
+	if pu := m.PixivUsers[au.PixivUserIDs[0]]; pu != nil && containsString(pu.Sources, "pixiv_api") {
+		return au.PixivUserIDs[0]
+	}
+	return ""
+}
+
+// setAccount makes userID the one pixiv account of an author tag: a koikatsucards author
+// tag has exactly one account, the owner of its posts, so any other account that an earlier
+// run linked to the tag (from authors.json, say) is dropped.
+func (m *Mapping) setAccount(slug, userID, userName string) {
+	if au := m.Authors[slug]; slug != "" && au != nil {
+		for _, old := range au.PixivUserIDs {
+			if old == userID {
+				continue
+			}
+			if pu := m.PixivUsers[old]; pu != nil {
+				pu.AuthorSlugs = removeString(pu.AuthorSlugs, slug)
+				pu.KoikatsuAuthorURLs = removeString(pu.KoikatsuAuthorURLs, au.KoikatsuURL)
+				if len(pu.AuthorSlugs) == 0 && len(pu.Sources) == 1 && pu.Sources[0] == "authors.json" {
+					delete(m.PixivUsers, old)
+					delete(m.PixivUserURLToID, pu.URL)
+				}
+			}
+		}
+		au.PixivUserIDs, au.PixivUserURLs = nil, nil
+	}
+	m.linkPixiv(slug, userID, userName, "pixiv_api")
+}
+
+func removeString(list []string, s string) []string {
+	var out []string
+	for _, x := range list {
+		if x != s {
+			out = append(out, x)
+		}
+	}
+	return out
+}
+
+// newerPost reports whether pixiv artwork id a is newer than b (ids only grow).
+func newerPost(a, b string) bool {
+	if len(a) != len(b) {
+		return len(a) > len(b)
+	}
+	return a > b
+}
+
+// refreshAccounts settles the pixiv account of every author already in the mapping, so
+// authors from earlier runs do not wait for a new post: an author without an account from
+// the pixiv API gets one from its newest stored post (one request, cached; nothing when the
+// post is already in the pixiv cache). Accounts come from nowhere else.
+func (a *App) refreshAccounts(ctx context.Context) error {
+	newest := map[string]string{} // slug -> newest stored post
+	for id, p := range a.mapping.Posts {
+		if p.AuthorSlug == "" {
+			continue
+		}
+		if cur, ok := newest[p.AuthorSlug]; !ok || newerPost(id, cur) {
+			newest[p.AuthorSlug] = id
+		}
+	}
+	slugs := make([]string, 0, len(a.mapping.Authors))
+	for slug := range a.mapping.Authors {
+		slugs = append(slugs, slug)
+	}
+	sort.Strings(slugs)
+	for _, slug := range slugs {
+		if a.mapping.resolvedAccount(slug) != "" {
+			a.setCreatorLinks(slug)
+			continue
+		}
+		postID, ok := newest[slug]
+		if !ok {
+			continue
+		}
+		pe, err := a.lookupPixiv(ctx, postID)
 		if err != nil {
 			return err
 		}
-		au.CreatorLinks = r.CreatorLinks
-		for _, id := range r.IDs {
-			a.mapping.linkPixiv(slug, id, "", "authors.json")
+		if pe.Available {
+			a.mapping.setAccount(slug, pe.UserID, pe.UserName)
+			if p := a.mapping.Posts[postID]; p != nil {
+				p.PixivUserID = pe.UserID
+			}
 		}
+		a.setCreatorLinks(slug)
 	}
 	return nil
 }
@@ -700,47 +747,20 @@ func (a *App) process(ctx context.Context, c Card) error {
 	// The work (series) shown above the title, e.g. "Blue Archive".
 	post.WorkName = c.Work
 
-	link := func(userID, userName, source string) { m.linkPixiv(slug, userID, userName, source) }
 	finish := func() {
 		m.Posts[c.PixivID] = post
 		m.KoikatsuToPixiv[post.KoikatsuURL] = post.PixivURL
+		a.setCreatorLinks(slug)
 	}
 
-	// 1. authors.json: no pixiv request needed for the post.
-	if c.Author != "" {
-		fr, err := a.fileAccounts(ctx, c.Author)
-		if err != nil {
-			return err
-		}
-		if au := m.Authors[slug]; slug != "" && au != nil {
-			au.CreatorLinks = fr.CreatorLinks
-		}
-		if len(fr.IDs) > 0 {
-			for _, id := range fr.IDs {
-				link(id, "", "authors.json")
-			}
-			if pe, ok := a.pixivCache[c.PixivID]; ok && pe.Available {
-				// Already looked up in an earlier run: free precision for this post.
-				link(pe.UserID, pe.UserName, "pixiv_api")
-				post.PixivUserID = pe.UserID
-			} else if len(fr.IDs) == 1 {
-				post.PixivUserID = fr.IDs[0]
-			}
+	// The pixiv account of the author is the owner of the post, from the pixiv API. An
+	// author tag has one account, so once it is known its other posts need no request
+	// (unless this post was already looked up: that is free).
+	if id := m.resolvedAccount(slug); id != "" {
+		if pe, ok := a.pixivCache[c.PixivID]; !ok || !pe.Available {
+			post.PixivUserID = id
 			finish()
 			return nil
-		}
-	}
-
-	// 2. Fallback: pixiv API.
-	if a.oncePerAuthor && slug != "" {
-		if au := m.Authors[slug]; len(au.PixivUserIDs) > 0 {
-			if _, cached := a.pixivCache[c.PixivID]; !cached {
-				if len(au.PixivUserIDs) == 1 {
-					post.PixivUserID = au.PixivUserIDs[0]
-				}
-				finish()
-				return nil
-			}
 		}
 	}
 
@@ -750,7 +770,7 @@ func (a *App) process(ctx context.Context, c Card) error {
 	}
 	if pe.Available {
 		post.PixivUserID = pe.UserID
-		link(pe.UserID, pe.UserName, "pixiv_api")
+		m.setAccount(slug, pe.UserID, pe.UserName)
 	} else {
 		log.Printf("pixiv %s unavailable: %s", c.PixivID, pe.Error)
 	}
@@ -771,7 +791,6 @@ func run() (err error) {
 	maxPages := flag.Int("max-pages", 0, "stop after this many pages (0 = no limit)")
 	full := flag.Bool("full", false, "ignore stored newest post and crawl everything (caches still apply)")
 	kDelay := flag.Duration("koikatsu-delay", 500*time.Millisecond, "delay between koikatsucards requests")
-	once := flag.Bool("pixiv-once-per-author", false, "skip pixiv lookups for authors whose pixiv account is already known (far fewer requests)")
 	pDelay := flag.Duration("pixiv-delay", 2*time.Second, "delay between pixiv requests")
 	pawFile := flag.String("pawchive-file", "", "use this local creators.json instead of downloading")
 	pawCache := flag.String("pawchive-cache", "", "pawchive creators cache path (default <cache>/pawchive_creators.json)")
@@ -908,7 +927,6 @@ func run() (err error) {
 		session:       os.Getenv("PIXIV_PHPSESSID"),
 		kThrottle:     throttle{d: *kDelay},
 		pThrottle:     throttle{d: *pDelay},
-		oncePerAuthor: *once,
 		mapping:       &Mapping{},
 		authorCache:   map[string]TagEntry{},
 		pixivCache:    map[string]PixivEntry{},
@@ -942,7 +960,6 @@ func run() (err error) {
 	a.mapping.init()
 	a.tgPixiv.init()
 	a.search.init()
-	a.fileMemo = map[string]fileResult{}
 	if *authorsFile == "" {
 		*authorsFile = filepath.Join(*dataDir, "authors.json")
 	}
@@ -1005,8 +1022,8 @@ func run() (err error) {
 		}
 	}()
 
-	// Apply authors.json to authors from earlier runs too (no crawl needed).
-	if err := a.refreshFromFile(ctx); err != nil {
+	// Settle the pixiv account of authors from earlier runs too (no crawl needed).
+	if err := a.refreshAccounts(ctx); err != nil {
 		return err
 	}
 

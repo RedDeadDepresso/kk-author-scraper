@@ -161,7 +161,7 @@ func (a *App) corePixivAccounts() map[string]bool {
 	}
 	if a.fileIdx != nil {
 		for _, e := range a.fileIdx.entries {
-			users, _ := pixivRefs(e.Links)
+			users := pixivAccountIDs(e.Links)
 			for _, id := range users {
 				set[id] = true
 			}

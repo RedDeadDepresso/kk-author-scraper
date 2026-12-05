@@ -113,7 +113,7 @@ func TestRealLinkCoverage(t *testing.T) {
 				continue
 			}
 			withHandles++
-			ids, _ := pixivRefs(e.Links)
+			ids := pixivAccountIDs(e.Links)
 			if r := ix.resolve(ids, []string{e.Name}, h); r != nil {
 				matched++
 				ncand += len(r.Candidates)

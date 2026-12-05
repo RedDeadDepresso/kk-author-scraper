@@ -103,17 +103,16 @@ func TestBuildAuthorRows(t *testing.T) {
 	// AnnaAnon: pawchive + download + recommended + series
 	m.Authors["author-annaanon"] = &Author{
 		Name: "AnnaAnon", Slug: "author-annaanon", KoikatsuURL: authorURL("author-annaanon"),
-		PixivUserIDs: []string{"111", "37736420"},
+		PixivUserIDs: []string{"37736420"},
 		Pawchive:     &PawchiveMatch{Service: "fanbox", ID: "37736420", URL: "https://pawchive.pw/fanbox/user/37736420", Favorited: 45595},
 		Bepis:        []BepisRef{{Name: "annaanon", Match: "name"}, {Name: "AnnaAnon", Match: "name"}},
 	}
-	m.PixivUsers["111"] = &PixivUser{ID: "111", URL: pixivBase + "/users/111"}
 	m.PixivUsers["37736420"] = &PixivUser{ID: "37736420", URL: pixivBase + "/users/37736420"}
 	m.BepisAuthors["annaanon"] = &BepisAuthor{Name: "annaanon", URL: bepisAuthorURL("annaanon"), CardCount: 3, KoikatsuAuthorURLs: []string{"x"}}
 	m.BepisAuthors["AnnaAnon"] = &BepisAuthor{Name: "AnnaAnon", URL: bepisAuthorURL("AnnaAnon"), CardCount: 9, KoikatsuAuthorURLs: []string{"x"}}
 	for i, w := range []string{"Uma Musume", "Uma Musume", "Blue Archive", "Unknown work", "", "Original", "Unknown", " original "} {
 		id := string(rune('a' + i))
-		m.Posts[id] = &Post{PixivID: id, AuthorSlug: "author-annaanon", WorkName: w, PixivUserID: "111"}
+		m.Posts[id] = &Post{PixivID: id, AuthorSlug: "author-annaanon", WorkName: w, PixivUserID: "37736420"}
 	}
 
 	// Plain: no pawchive -> pixiv icon from the profile cache, empty banner
@@ -149,7 +148,7 @@ func TestBuildAuthorRows(t *testing.T) {
 
 	anna := by["AnnaAnon"]
 	wantLinks := AuthorLinks{
-		Pixiv:         "https://www.pixiv.net/users/37736420", // matches the pawchive fanbox id, not the account with more posts
+		Pixiv:         "https://www.pixiv.net/users/37736420",
 		Download:      DownloadLinks{Buzzheavier: "https://buzzheavier.com/a92fqd1x2mho"},
 		Pawchive:      "https://pawchive.pw/fanbox/user/37736420",
 		Bepis:         "https://db.bepis.moe/koikatsu?cardAuthor=AnnaAnon", // most cards

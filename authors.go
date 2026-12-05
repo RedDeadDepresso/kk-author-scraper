@@ -451,33 +451,16 @@ func (s *aliasSet) add(v string) {
 	s.list = append(s.list, v)
 }
 
-// primaryPixiv picks the account to show for an author: the one matching its
-// pawchive fanbox id, else the one with the most koikatsucards posts.
-func (m *Mapping) primaryPixiv(au *Author, postCounts map[string]int) string {
-	ids := append([]string(nil), au.PixivUserIDs...)
-	if len(ids) == 0 {
+// primaryPixiv returns the pixiv account of an author: the owner of its posts (see
+// setAccount), "" when it is not known yet.
+func (m *Mapping) primaryPixiv(au *Author) string {
+	if len(au.PixivUserIDs) == 0 {
 		return ""
 	}
-	pawID := ""
-	if au.Pawchive != nil && au.Pawchive.Service == "fanbox" {
-		pawID = au.Pawchive.ID
-	}
-	sort.Slice(ids, func(i, j int) bool {
-		if (ids[i] == pawID) != (ids[j] == pawID) {
-			return ids[i] == pawID
-		}
-		if postCounts[ids[i]] != postCounts[ids[j]] {
-			return postCounts[ids[i]] > postCounts[ids[j]]
-		}
-		if len(ids[i]) != len(ids[j]) {
-			return len(ids[i]) < len(ids[j])
-		}
-		return ids[i] < ids[j]
-	})
-	if pu := m.PixivUsers[ids[0]]; pu != nil {
+	if pu := m.PixivUsers[au.PixivUserIDs[0]]; pu != nil {
 		return pu.URL
 	}
-	return pixivBase + "/users/" + ids[0]
+	return pixivBase + "/users/" + au.PixivUserIDs[0]
 }
 
 // bepisByCards orders bepis names by card count (desc), then name.
@@ -522,13 +505,9 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 		src = newSources()
 	}
 
-	// series per author (work names of their posts, most frequent first) and posts per pixiv account
+	// series per author (work names of their posts, most frequent first)
 	seriesCount := map[string]map[string]int{}
-	postCounts := map[string]int{}
 	for _, p := range m.Posts {
-		if p.PixivUserID != "" {
-			postCounts[p.PixivUserID]++
-		}
 		w := strings.TrimSpace(p.WorkName)
 		if p.AuthorSlug == "" || !isSeries(w) {
 			continue
@@ -578,26 +557,61 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 	}
 	sort.Strings(slugs)
 
+	kcRows := map[string]int{} // koikatsucards tag name -> index of its row
 	for _, slug := range slugs {
 		au := m.Authors[slug]
-		markUsed(au.Name, au.PixivUserIDs...)
+		if len(au.PixivUserIDs) == 0 {
+			markUsed(au.Name) // account unknown: every entry of the name is taken, so none gets a row of its own
+		}
 		for _, id := range au.PixivUserIDs {
 			knownPixiv[id] = true
 		}
+		// the authors.json entries of this author: those that list its pixiv account, else the
+		// one entry of its name that lists no account (see findForAccount)
+		var entries []*fileAuthor
 		var entry *fileAuthor
 		if a.fileIdx != nil {
-			entry, _ = a.fileIdx.find(au.Name)
+			accountID := ""
+			if len(au.PixivUserIDs) > 0 {
+				accountID = au.PixivUserIDs[0]
+			}
+			entries = a.fileIdx.findForAccount(au.Name, accountID)
+			for _, e := range entries {
+				usedEntries[e] = true
+			}
+			if len(entries) > 0 {
+				entry = entries[0]
+			}
 		}
+		// the row is named after the pixiv account (its name on pixiv), the entry of
+		// authors.json overrides it, and the koikatsucards tag name is kept as an alias
 		name := au.Name
 		lookupNames := []string{au.Name}
+		if len(au.PixivUserIDs) > 0 {
+			if pu := m.PixivUsers[au.PixivUserIDs[0]]; pu != nil && strings.TrimSpace(pu.Name) != "" {
+				name = strings.TrimSpace(pu.Name)
+				lookupNames = []string{name, au.Name}
+			}
+		}
 		if entry != nil && entry.Name != "" {
 			name = entry.Name
 			lookupNames = []string{entry.Name, au.Name}
+			if len(au.PixivUserIDs) > 0 {
+				if pu := m.PixivUsers[au.PixivUserIDs[0]]; pu != nil && strings.TrimSpace(pu.Name) != "" {
+					lookupNames = append(lookupNames, strings.TrimSpace(pu.Name))
+				}
+			}
 		}
 
 		aliases := newAliasSet(name)
-		if entry != nil {
-			for _, al := range entry.Alias {
+		if len(au.PixivUserIDs) > 0 {
+			if pu := m.PixivUsers[au.PixivUserIDs[0]]; pu != nil {
+				aliases.add(pu.Name)
+			}
+		}
+		for _, e := range entries {
+			aliases.add(e.Name)
+			for _, al := range e.Alias {
 				aliases.add(al)
 			}
 		}
@@ -615,11 +629,10 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			Links:  AuthorLinks{Koikatsucards: authorURL(slug)},
 		}
 		row.Links.Bepis = m.topBepisURL(bepisNames)
-		row.Links.Pixiv = m.primaryPixiv(au, postCounts)
+		row.Links.Pixiv = m.primaryPixiv(au)
 		profileIDs := append([]string(nil), au.PixivUserIDs...)
-		if entry != nil {
-			u, _ := pixivRefs(entry.Links)
-			for _, id := range u {
+		for _, e := range entries {
+			for _, id := range pixivAccountIDs(e.Links) {
 				profileIDs = addUnique(profileIDs, id)
 			}
 		}
@@ -652,40 +665,11 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			}
 			return row.Series[i] < row.Series[j]
 		})
+		kcRows[au.Name] = len(rows)
 		rows = append(rows, row)
-
-		// A koikatsucards author tag is only a name: accounts of different people with the
-		// same name end up under one slug. The row above shows one pixiv account (the main
-		// one); every other account of the slug that authors.json does not list for this
-		// author is another author with the same name and gets a row of its own.
-		mainID := strings.TrimPrefix(row.Links.Pixiv, pixivBase+"/users/")
-		var entryIDs []string
-		if entry != nil {
-			entryIDs, _ = pixivRefs(entry.Links)
-		}
-		for _, id := range au.PixivUserIDs {
-			if id == mainID || containsString(entryIDs, id) {
-				continue
-			}
-			other := AuthorRow{
-				Name:   au.Name,
-				Alias:  newAliasSet(au.Name).list,
-				Series: []string{},
-				Links:  AuthorLinks{Pixiv: pixivBase + "/users/" + id},
-			}
-			other.Links.Download.Mega, other.Links.Download.Drive = m.profileFileLinks([]string{id})
-			other.Icon = icon(id)
-			rows = append(rows, other)
-		}
 	}
 
 	// bepis authors with no koikatsucards author; names differing only by case/punctuation are merged
-	kcRows := map[string]int{} // exact name -> index of its koikatsucards row
-	for i := range rows {
-		if rows[i].Links.Koikatsucards != "" {
-			kcRows[rows[i].Name] = i
-		}
-	}
 	groups := map[string][]string{}
 	nameKey := map[string]string{} // bepis name -> its key in groups
 	for name, ba := range m.BepisAuthors {
@@ -809,7 +793,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 				for _, al := range e.Alias {
 					aliases.add(al)
 				}
-				u, _ := pixivRefs(e.Links)
+				u := pixivAccountIDs(e.Links)
 				ids = append(ids, u...)
 				entryLinks = append(entryLinks, e.Links...)
 			}
@@ -855,7 +839,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			if usedEntries[e] || strings.TrimSpace(e.Name) == "" {
 				continue
 			}
-			ids, _ := pixivRefs(e.Links) // artwork links would need a pixiv API call per entry: skipped
+			ids := pixivAccountIDs(e.Links)
 			shared := false
 			for _, id := range ids {
 				if knownPixiv[id] {
