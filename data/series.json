@@ -5055,6 +5055,18 @@
     "aliases": []
   },
   {
+    "name": "DEVILMAN crybaby",
+    "names": {
+      "en_us": "DEVILMAN crybaby",
+      "ja_jp": "DEVILMAN crybaby",
+      "zh_cn": "恶魔人 crybaby",
+      "zh_tw": "惡魔人 crybaby"
+    },
+    "aliases": [
+      "恶魔人哭泣之子"
+    ]
+  },
+  {
     "name": "DIABOLIK LOVERS",
     "names": {
       "en_us": "DIABOLIK LOVERS",
@@ -16753,6 +16765,19 @@
     ]
   },
   {
+    "name": "Munemoshune no musume tachi",
+    "names": {
+      "en_us": "Munemoshune no musume tachi",
+      "ja_jp": "Mnemosyne —ムネモシュネの娘たち—",
+      "zh_cn": "记忆女神的女儿们",
+      "zh_tw": "記憶女神的女兒們"
+    },
+    "aliases": [
+      "mnemosyne",
+      "ムネモシュネの娘たち"
+    ]
+  },
+  {
     "name": "Mushibugyo",
     "names": {
       "en_us": "Mushibugyo",
@@ -19808,6 +19833,20 @@
       "psychopass心理测量者",
       "サイコパス",
       "心灵判官"
+    ]
+  },
+  {
+    "name": "Psycho-Pass 2",
+    "names": {
+      "en_us": "Psycho-Pass 2",
+      "ja_jp": "PSYCHO-PASS サイコパス 2",
+      "zh_cn": "心理测量者2",
+      "zh_tw": "心理測量者2"
+    },
+    "aliases": [
+      "pp2",
+      "psychopass第二季",
+      "心理测量者第二季"
     ]
   },
   {
@@ -28116,6 +28155,24 @@
     "aliases": []
   },
   {
+    "name": "Usavich",
+    "names": {
+      "en_us": "Usavich",
+      "ja_jp": "Usavich",
+      "zh_cn": "监狱兔 第一季",
+      "zh_tw": "監獄兔 第一季"
+    },
+    "aliases": [
+      "usavichseason1",
+      "усавич",
+      "ウサビッチ",
+      "婊子兔",
+      "普京兔和基里连科兔的监狱生活",
+      "越狱兔",
+      "逃亡兔"
+    ]
+  },
+  {
     "name": "Ushio to Tora",
     "names": {
       "en_us": "Ushio to Tora",
@@ -32772,6 +32829,15 @@
     ]
   },
   {
+    "name": "ブレス",
+    "names": {
+      "ja_jp": "ブレス",
+      "zh_cn": "祝福 BLESS",
+      "zh_tw": "祝福 BLESS"
+    },
+    "aliases": []
+  },
+  {
     "name": "プランダラ",
     "names": {
       "ja_jp": "プランダラ",
@@ -33059,6 +33125,17 @@
       "zh_tw": "京都寺町三條商店街的福爾摩斯"
     },
     "aliases": []
+  },
+  {
+    "name": "人妻の唇は缶チューハイの味がして",
+    "names": {
+      "ja_jp": "人妻の唇は缶チューハイの味がして",
+      "zh_cn": "人妻之唇烧酒之味",
+      "zh_tw": "人妻之唇燒酒之味"
+    },
+    "aliases": [
+      "人妻的嘴唇尝起来有罐装沙瓦的味道"
+    ]
   },
   {
     "name": "人生相談テレビアニメーション「人生」",
