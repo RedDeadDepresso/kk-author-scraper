@@ -1192,6 +1192,16 @@
     ]
   },
   {
+    "name": "Alicemare",
+    "names": {
+      "en_us": "Alicemare",
+      "ja_jp": "Alicemare",
+      "zh_cn": "爱丽丝的梦魇",
+      "zh_tw": "愛麗絲的夢魘"
+    },
+    "aliases": []
+  },
+  {
     "name": "All Purpose Cultural Cat Girl Nuku Nuku",
     "names": {
       "en_us": "All Purpose Cultural Cat Girl Nuku Nuku",
@@ -2434,6 +2444,18 @@
     ]
   },
   {
+    "name": "BLAME!",
+    "names": {
+      "en_us": "BLAME!",
+      "ja_jp": "BLAME!",
+      "zh_cn": "特工次世代",
+      "zh_tw": "特工次世代"
+    },
+    "aliases": [
+      "ブラム"
+    ]
+  },
+  {
     "name": "BLAZBLUE ALTER MEMORY",
     "names": {
       "en_us": "BLAZBLUE ALTER MEMORY",
@@ -2597,6 +2619,16 @@
       "勇武魔女",
       "勇气魔女"
     ]
+  },
+  {
+    "name": "BRAVE10",
+    "names": {
+      "en_us": "BRAVE10",
+      "ja_jp": "BRAVE10",
+      "zh_cn": "BRAVE10～真田十勇士～",
+      "zh_tw": "BRAVE10～真田十勇士～"
+    },
+    "aliases": []
   },
   {
     "name": "BRAVELY DEFAULT FLYING FAIRY",
@@ -11835,6 +11867,19 @@
     "aliases": [
       "isinfinitestratos",
       "名作之壁"
+    ]
+  },
+  {
+    "name": "Ingress: The Animation",
+    "names": {
+      "en_us": "Ingress: The Animation",
+      "ja_jp": "イングレス",
+      "zh_cn": "Ingress",
+      "zh_tw": "Ingress"
+    },
+    "aliases": [
+      "浸视界",
+      "虚拟入口"
     ]
   },
   {
