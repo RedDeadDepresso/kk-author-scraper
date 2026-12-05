@@ -18108,6 +18108,20 @@
     ]
   },
   {
+    "name": "ONE PIECE FAN LETTER",
+    "names": {
+      "en_us": "ONE PIECE FAN LETTER",
+      "ja_jp": "ONE PIECE FAN LETTER",
+      "zh_cn": "航海王：粉丝来信",
+      "zh_tw": "航海王：粉絲來信"
+    },
+    "aliases": [
+      "海贼王粉丝来信",
+      "航海王fanletter",
+      "航海王特别篇粉丝来信"
+    ]
+  },
+  {
     "name": "ONE PIECE FILM GOLD",
     "names": {
       "en_us": "ONE PIECE FILM GOLD",
@@ -21400,6 +21414,16 @@
       "ja_jp": "SEQUEL blight",
       "zh_cn": "凋零余波",
       "zh_tw": "凋零餘波"
+    },
+    "aliases": []
+  },
+  {
+    "name": "SHADOW HEARTS",
+    "names": {
+      "en_us": "SHADOW HEARTS",
+      "ja_jp": "シャドウハーツ",
+      "zh_cn": "影之心",
+      "zh_tw": "影之心"
     },
     "aliases": []
   },
@@ -33821,6 +33845,15 @@
     ]
   },
   {
+    "name": "好きなものは好きだからしょうがない!!",
+    "names": {
+      "ja_jp": "好きなものは好きだからしょうがない!!",
+      "zh_cn": "喜欢就是喜欢",
+      "zh_tw": "喜歡就是喜歡"
+    },
+    "aliases": []
+  },
+  {
     "name": "妖怪アパートの幽雅な日常",
     "names": {
       "ja_jp": "妖怪アパートの幽雅な日常",
@@ -34212,6 +34245,15 @@
       "ja_jp": "新くりいむレモン",
       "zh_cn": "新奶油柠檬",
       "zh_tw": "新奶油檸檬"
+    },
+    "aliases": []
+  },
+  {
+    "name": "新テニスの王子様",
+    "names": {
+      "ja_jp": "新テニスの王子様",
+      "zh_cn": "新网球王子",
+      "zh_tw": "新網球王子"
     },
     "aliases": []
   },

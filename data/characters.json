@@ -2979,6 +2979,22 @@
     ]
   },
   {
+    "name": "Amanogawa, Stella",
+    "names": {
+      "en_us": "Amanogawa, Stella",
+      "ja_jp": "天ノ川ステラ",
+      "zh_cn": "天之川史黛拉",
+      "zh_tw": "天之川史黛拉"
+    },
+    "series": "Go! PRINCESS PRECURE",
+    "aliases": [
+      "stellaamanogawa",
+      "あまのがわステラ",
+      "ステラあまのがわ",
+      "ステラ天ノ川"
+    ]
+  },
+  {
     "name": "Amaori, Haruna",
     "names": {
       "en_us": "Amaori, Haruna",
@@ -7090,6 +7106,20 @@
     ]
   },
   {
+    "name": "BLACK★ROCK SHOOTER",
+    "names": {
+      "en_us": "BLACK★ROCK SHOOTER",
+      "ja_jp": "ブラック★ロックシューター",
+      "zh_cn": "黑岩射手",
+      "zh_tw": "黑巖射手"
+    },
+    "series": "BLACK★ROCK SHOOTER THE GAME",
+    "aliases": [
+      "brsbrs",
+      "shooterblackrock"
+    ]
+  },
+  {
     "name": "Baba Konomi",
     "names": {
       "en_us": "Baba Konomi",
@@ -8442,6 +8472,18 @@
     ]
   },
   {
+    "name": "Buling",
+    "names": {
+      "en_us": "Buling",
+      "ja_jp": "卜霊",
+      "ko_kr": "복링",
+      "zh_cn": "卜灵",
+      "zh_tw": "卜靈"
+    },
+    "series": "Wuthering Waves",
+    "aliases": []
+  },
+  {
     "name": "Bulma",
     "names": {
       "en_us": "Bulma",
@@ -8550,6 +8592,24 @@
     },
     "series": "Fire Emblem Three Houses",
     "aliases": []
+  },
+  {
+    "name": "Byoudouin, Houou",
+    "names": {
+      "en_us": "Byoudouin, Houou",
+      "ja_jp": "平等院鳳凰",
+      "zh_cn": "平等院凤凰",
+      "zh_tw": "平等院鳳凰"
+    },
+    "series": "新テニスの王子様",
+    "aliases": [
+      "byōdōinhōō",
+      "hououbyoudouin",
+      "hōōbyōdōin",
+      "びょうどういんほうおう",
+      "ほうおうびょうどういん",
+      "鳳凰平等院"
+    ]
   },
   {
     "name": "C U I Y I F E I",
@@ -9578,6 +9638,20 @@
     ]
   },
   {
+    "name": "Chidorigafuchi, Aine",
+    "names": {
+      "en_us": "Chidorigafuchi, Aine",
+      "ja_jp": "千鳥ヶ淵愛音",
+      "zh_cn": "千鸟渊爱音",
+      "zh_tw": "千鳥淵愛音"
+    },
+    "series": "Hybrid x Heart Magias Academy Ataraxia",
+    "aliases": [
+      "ainechidorigafuchi",
+      "ちどりがふちあいね"
+    ]
+  },
+  {
     "name": "Chihaya, Anon",
     "names": {
       "en_us": "Chihaya, Anon",
@@ -9676,6 +9750,26 @@
       "earthfederationforces",
       "federationforcesearth",
       "renpougunchikyuu"
+    ]
+  },
+  {
+    "name": "Chilchack",
+    "names": {
+      "en_us": "Chilchack",
+      "ja_jp": "チルチャック",
+      "zh_cn": "齐尔查克",
+      "zh_tw": "齊爾查克"
+    },
+    "series": "Delicious in Dungeon",
+    "aliases": [
+      "chilchucktims",
+      "timschilchuck",
+      "チルチャックティムズ",
+      "ティムズチルチャック",
+      "奇尔查克",
+      "奇爾查克",
+      "蒂姆兹齐尔查克",
+      "齐尔查克蒂姆兹"
     ]
   },
   {
@@ -18945,6 +19039,25 @@
     ]
   },
   {
+    "name": "Hanasaki, Tsubomi",
+    "names": {
+      "en_us": "Hanasaki, Tsubomi",
+      "ja_jp": "花咲つぼみ／キュアブロッサム",
+      "zh_cn": "花咲蕾／花蕾天使",
+      "zh_tw": "花咲蕾／花蕾天使"
+    },
+    "series": "HEARTCATCH PRECURE!",
+    "aliases": [
+      "blossomcure",
+      "cureblossom",
+      "tsubomihanasaki",
+      "つぼみはなさき",
+      "つぼみ花咲",
+      "はなさきつぼみ",
+      "花咲つぼみ"
+    ]
+  },
+  {
     "name": "Hanazono, Hahari",
     "names": {
       "en_us": "Hanazono, Hahari",
@@ -24921,6 +25034,17 @@
       "ひまりいぬづか",
       "日葵犬塚"
     ]
+  },
+  {
+    "name": "Io",
+    "names": {
+      "en_us": "Io",
+      "ja_jp": "イオ",
+      "zh_cn": "伊奥",
+      "zh_tw": "伊奧"
+    },
+    "series": "CODE VEIN",
+    "aliases": []
   },
   {
     "name": "Io Ichimonji",
@@ -35662,6 +35786,21 @@
     ]
   },
   {
+    "name": "Kurita, Yuuko",
+    "names": {
+      "en_us": "Kurita, Yuuko",
+      "ja_jp": "栗田ゆう子",
+      "zh_cn": "栗田优子",
+      "zh_tw": "栗田優子"
+    },
+    "series": "美味しんぼ",
+    "aliases": [
+      "yuukokurita",
+      "くりたゆうこ",
+      "ゆうこくりた"
+    ]
+  },
+  {
     "name": "Kuriyama, Mirai",
     "names": {
       "en_us": "Kuriyama, Mirai",
@@ -42317,6 +42456,17 @@
       "米娅艾丽丝",
       "米婭艾麗絲"
     ]
+  },
+  {
+    "name": "Michael",
+    "names": {
+      "en_us": "Michael",
+      "ja_jp": "マイケル",
+      "zh_cn": "麦克",
+      "zh_tw": "麥克"
+    },
+    "series": "ONE PIECE",
+    "aliases": []
   },
   {
     "name": "Michelle Jaeger",
@@ -49212,6 +49362,19 @@
     "aliases": [
       "hinatanekomiya",
       "ひなた猫宮"
+    ]
+  },
+  {
+    "name": "Nekoyashiki, Sumire",
+    "names": {
+      "en_us": "Nekoyashiki, Sumire",
+      "ja_jp": "猫屋敷すみれ"
+    },
+    "series": "WonderfulPrecure!",
+    "aliases": [
+      "sumirenekoyashiki",
+      "すみれねこやしき",
+      "ねこやしきすみれ"
     ]
   },
   {
@@ -59348,6 +59511,22 @@
     ]
   },
   {
+    "name": "Saotome, Meari",
+    "names": {
+      "en_us": "Saotome, Meari",
+      "ja_jp": "早乙女芽亜里",
+      "zh_cn": "早乙女芽亚里",
+      "zh_tw": "早乙女芽亞里"
+    },
+    "series": "Kakegurui",
+    "aliases": [
+      "mearisaotome",
+      "さおとめめあり",
+      "めありさおとめ",
+      "芽亜里早乙女"
+    ]
+  },
+  {
     "name": "Saotome, Ranma",
     "names": {
       "en_us": "Saotome, Ranma",
@@ -67500,6 +67679,20 @@
     ]
   },
   {
+    "name": "Takagawa, Sumire",
+    "names": {
+      "en_us": "Takagawa, Sumire",
+      "ja_jp": "鷹川すみれ",
+      "zh_cn": "鹰川堇",
+      "zh_tw": "鷹川堇"
+    },
+    "series": "Teasing Master Takagi-san",
+    "aliases": [
+      "sumiretakagawa",
+      "ポニテの子马尾女孩"
+    ]
+  },
+  {
     "name": "Takagi, Saya",
     "names": {
       "en_us": "Takagi, Saya",
@@ -70165,6 +70358,22 @@
     ]
   },
   {
+    "name": "Tokugawa, Kazuya",
+    "names": {
+      "en_us": "Tokugawa, Kazuya",
+      "ja_jp": "徳川カズヤ",
+      "zh_cn": "德川和也",
+      "zh_tw": "德川和也"
+    },
+    "series": "新テニスの王子様",
+    "aliases": [
+      "kazuyatokugawa",
+      "とくがわカズヤ",
+      "カズヤとくがわ",
+      "カズヤ徳川"
+    ]
+  },
+  {
     "name": "Tololo",
     "names": {
       "en_us": "Tololo",
@@ -71248,6 +71457,25 @@
     ]
   },
   {
+    "name": "Tsukikage, Yuri",
+    "names": {
+      "en_us": "Tsukikage, Yuri",
+      "ja_jp": "月影ゆり／キュアムーンライト",
+      "zh_cn": "月影百合／月光天使",
+      "zh_tw": "月影百合／月光天使"
+    },
+    "series": "HEARTCATCH PRECURE!",
+    "aliases": [
+      "curemoonlight",
+      "moonlightcure",
+      "yuritsukikage",
+      "つきかげゆり",
+      "ゆりつきかげ",
+      "ゆり月影",
+      "月影ゆり"
+    ]
+  },
+  {
     "name": "Tsukimi, Eiko",
     "names": {
       "en_us": "Tsukimi, Eiko",
@@ -72193,6 +72421,17 @@
     "aliases": []
   },
   {
+    "name": "Ulrich von Hutten",
+    "names": {
+      "en_us": "Ulrich von Hutten",
+      "ja_jp": "ウルリッヒ・フォン・フッテン",
+      "zh_cn": "乌尔里希·冯·胡滕",
+      "zh_tw": "烏爾里希·馮·胡滕"
+    },
+    "series": "Azur Lane",
+    "aliases": []
+  },
+  {
     "name": "Ultear Milkovich",
     "names": {
       "en_us": "Ultear Milkovich",
@@ -72346,6 +72585,17 @@
       "卯ノ花八千流",
       "烈卯ノ花"
     ]
+  },
+  {
+    "name": "Unryuu",
+    "names": {
+      "en_us": "Unryuu",
+      "ja_jp": "雲龍",
+      "zh_cn": "云龙",
+      "zh_tw": "雲龍"
+    },
+    "series": "Azur Lane",
+    "aliases": []
   },
   {
     "name": "Uomi, Chihiro",
@@ -75145,6 +75395,19 @@
       "沙耶",
       "纱绫",
       "사야"
+    ]
+  },
+  {
+    "name": "Yakushiji, Reira",
+    "names": {
+      "en_us": "Yakushiji, Reira",
+      "ja_jp": "薬師寺れいら"
+    },
+    "series": "HUGTTO!PRECURE",
+    "aliases": [
+      "reirayakushiji",
+      "やくしじれいら",
+      "れいらやくしじ"
     ]
   },
   {
@@ -81683,6 +81946,16 @@
     ]
   },
   {
+    "name": "ミカエル",
+    "names": {
+      "ja_jp": "ミカエル",
+      "zh_cn": "米迦勒",
+      "zh_tw": "米迦勒"
+    },
+    "series": "Seven Mortal Sins",
+    "aliases": []
+  },
+  {
     "name": "ミカヤ",
     "names": {
       "ja_jp": "ミカヤ",
@@ -83210,6 +83483,16 @@
       "ja_jp": "少女"
     },
     "series": "NEEDY GIRL OVERDOSE",
+    "aliases": []
+  },
+  {
+    "name": "少女 (ONE PIECE FAN LETTER)",
+    "names": {
+      "ja_jp": "少女",
+      "zh_cn": "少女",
+      "zh_tw": "少女"
+    },
+    "series": "ONE PIECE FAN LETTER",
     "aliases": []
   },
   {
