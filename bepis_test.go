@@ -78,7 +78,7 @@ func TestApplyBepis(t *testing.T) {
 	m.Authors["author-real"] = &Author{Name: "Real", Slug: "author-real", KoikatsuURL: authorURL("author-real")}
 	m.Authors["author-none"] = &Author{Name: "Nobody", Slug: "author-none", KoikatsuURL: authorURL("author-none")}
 
-	e := &fileAuthor{Name: "Real", Alias: []string{"real_handle"}}
+	e := &fileAuthor{Name: "Real", Aliases: []string{"real_handle"}}
 	ix := &authorIndex{byName: map[string][]*fileAuthor{"real": {e}}, byAlias: map[string][]*fileAuthor{"realhandle": {e}}, count: 1}
 
 	n := m.applyBepis(map[string]int{"kenzei": 2, "Real Handle": 1, "other": 4}, ix, nil)

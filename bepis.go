@@ -91,7 +91,7 @@ func (m *Mapping) applyBepis(authors map[string]int, fileIdx *authorIndex, group
 		if fileIdx != nil {
 			if e, _ := fileIdx.find(au.Name); e != nil {
 				cands = append(cands, cand{e.Name, "alias"})
-				for _, al := range e.Alias {
+				for _, al := range e.Aliases {
 					cands = append(cands, cand{al, "alias"})
 				}
 			}

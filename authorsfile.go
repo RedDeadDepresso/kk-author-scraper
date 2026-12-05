@@ -14,7 +14,7 @@ import (
 // authors: the name, its aliases and the account links derived from the row.
 type fileAuthor struct {
 	Name  string
-	Alias []string
+	Aliases []string
 	Links []string
 	prev  *AuthorRow // the row as stored in the file
 	// synthetic marks an entry made up from a kknow.cc pixiv profile (not a line of the file).
@@ -157,7 +157,7 @@ func (ix *authorIndex) add(e *fileAuthor) {
 		ix.byExact[n] = append(ix.byExact[n], e)
 	}
 	seen := map[string]bool{nameKey: true}
-	for _, al := range e.Alias {
+	for _, al := range e.Aliases {
 		k := normName(al)
 		if k == "" {
 			// an alias without letters or digits (":)") can only be found by its exact text
@@ -190,7 +190,7 @@ func loadAuthorsFile(path string) (*authorIndex, error) {
 	ix.count = len(rows)
 	for i := range rows {
 		r := &rows[i]
-		ix.add(&fileAuthor{Name: r.Name, Alias: r.Alias, Links: r.accountLinks(), prev: r})
+		ix.add(&fileAuthor{Name: r.Name, Aliases: r.Aliases, Links: r.accountLinks(), prev: r})
 	}
 	return ix, nil
 }

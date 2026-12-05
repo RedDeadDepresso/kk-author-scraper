@@ -106,7 +106,7 @@ func TestPawchiveOverridesInMappingAndLookup(t *testing.T) {
 	// replaced, with the key being the authors.json row name of the author
 	m = newMapping()
 	idx := newAuthorIndex()
-	idx.add(&fileAuthor{Name: "Foo Renamed", Alias: []string{"Foo"}})
+	idx.add(&fileAuthor{Name: "Foo Renamed", Aliases: []string{"Foo"}})
 	m.applyPawchiveWith(creators, pawchiveOverrides{"Foo Renamed": {Service: "patreon", ID: "777"}}, idx)
 	au := m.Authors["foo"].Pawchive
 	if au == nil || au.ID != "777" || au.Match != "override" || au.Favorited != 3 || len(au.Candidates) != 1 {

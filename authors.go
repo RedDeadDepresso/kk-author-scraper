@@ -75,7 +75,7 @@ type AuthorRow struct {
 	ID       int      `json:"id"` // stays the same from run to run (authorids.go)
 	Name     string   `json:"name"`
 	Telegram TagList  `json:"telegram"` // channel hashtags, each including the "#"; [] when none
-	Alias    []string `json:"alias"`
+	Aliases    []string `json:"aliases"`
 	Series   []string `json:"series"`
 	// SeriesTags maps a series (as named in Series) to the pixiv tag the author's works
 	// carry for it, which can differ from the series name (e.g. "ブルアカ" for "Blue Archive").
@@ -612,7 +612,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 		}
 		for _, e := range entries {
 			aliases.add(e.Name)
-			for _, al := range e.Alias {
+			for _, al := range e.Aliases {
 				aliases.add(al)
 			}
 		}
@@ -625,7 +625,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 
 		row := AuthorRow{
 			Name:   name,
-			Alias:  aliases.list,
+			Aliases:  aliases.list,
 			Series: []string{},
 			Links:  AuthorLinks{Koikatsucards: authorURL(slug)},
 		}
@@ -779,7 +779,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 		}
 		row := AuthorRow{
 			Name:   rowName,
-			Alias:  []string{},
+			Aliases:  []string{},
 			Series: []string{},
 			Links:  AuthorLinks{Bepis: m.bepisURL(names[0])},
 		}
@@ -791,7 +791,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			var ids, entryLinks []string
 			for _, e := range entries {
 				aliases.add(e.Name)
-				for _, al := range e.Alias {
+				for _, al := range e.Aliases {
 					aliases.add(al)
 				}
 				u := pixivAccountIDs(e.Links)
@@ -823,7 +823,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 				}
 			}
 		}
-		row.Alias = aliases.list
+		row.Aliases = aliases.list
 		makesScenes, dl, ok := src.find(names...)
 		row.MakesScenes = makesScenes
 		row.InSceneArchive = ok || makesScenes
@@ -850,12 +850,12 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			if shared {
 				continue
 			}
-			row := AuthorRow{Name: e.Name, Alias: []string{}, Series: []string{}}
+			row := AuthorRow{Name: e.Name, Aliases: []string{}, Series: []string{}}
 			aliases := newAliasSet(e.Name)
-			for _, al := range e.Alias {
+			for _, al := range e.Aliases {
 				aliases.add(al)
 			}
-			row.Alias = aliases.list
+			row.Aliases = aliases.list
 			row.Links.Download.Mega, row.Links.Download.Drive = a.mapping.profileFileLinks(ids)
 
 			var paw *PawchiveMatch
@@ -891,7 +891,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			} else if primary != "" {
 				row.Icon = icon(primary)
 			}
-			lookup := append([]string{e.Name}, e.Alias...)
+			lookup := append([]string{e.Name}, e.Aliases...)
 			makesScenes, dl, ok := src.find(lookup...)
 			row.MakesScenes = makesScenes
 			row.InSceneArchive = ok || makesScenes

@@ -95,8 +95,8 @@ func authorsApp(t *testing.T) *App {
 func TestBuildAuthorRows(t *testing.T) {
 	a := authorsApp(t)
 	m := a.mapping
-	e := &fileAuthor{Name: "AnnaAnon", Alias: []string{"Anna Anon", "TheSafeAnnaAnon", "anna-anon"}}
-	onlyFile := &fileAuthor{Name: "FileOnly", Alias: []string{"file-only"}, Links: []string{"https://www.pixiv.net/users/999"}}
+	e := &fileAuthor{Name: "AnnaAnon", Aliases: []string{"Anna Anon", "TheSafeAnnaAnon", "anna-anon"}}
+	onlyFile := &fileAuthor{Name: "FileOnly", Aliases: []string{"file-only"}, Links: []string{"https://www.pixiv.net/users/999"}}
 	sharedPixiv := &fileAuthor{Name: "OtherName", Links: []string{"https://www.pixiv.net/users/555"}} // same account as Plain
 	a.fileIdx = &authorIndex{byName: map[string][]*fileAuthor{"annaanon": {e}, "fileonly": {onlyFile}, "othername": {sharedPixiv}}, byAlias: map[string][]*fileAuthor{}, entries: []*fileAuthor{e, onlyFile, sharedPixiv}, count: 3}
 
@@ -136,7 +136,7 @@ func TestBuildAuthorRows(t *testing.T) {
 		by[r.Name] = r
 	}
 	fo, ok := by["FileOnly"]
-	if !ok || fo.Links.Pixiv != "https://www.pixiv.net/users/999" || strings.Join(fo.Alias, ",") != "file-only" || fo.Links.Koikatsucards != "" {
+	if !ok || fo.Links.Pixiv != "https://www.pixiv.net/users/999" || strings.Join(fo.Aliases, ",") != "file-only" || fo.Links.Koikatsucards != "" {
 		t.Fatalf("authors.json-only row: %+v", fo)
 	}
 	if _, dup := by["OtherName"]; dup {
@@ -160,8 +160,8 @@ func TestBuildAuthorRows(t *testing.T) {
 	if anna.Icon != "https://pawchive.pw/icons/fanbox/37736420" || anna.Banner != "https://pawchive.pw/banners/fanbox/37736420" {
 		t.Fatalf("%q %q", anna.Icon, anna.Banner)
 	}
-	if strings.Join(anna.Alias, ",") != "Anna Anon,TheSafeAnnaAnon,anna-anon" { // the koikatsucards name and bepis case variants equal the name and are dropped
-		t.Fatalf("alias %v", anna.Alias)
+	if strings.Join(anna.Aliases, ",") != "Anna Anon,TheSafeAnnaAnon,anna-anon" { // the koikatsucards name and bepis case variants equal the name and are dropped
+		t.Fatalf("alias %v", anna.Aliases)
 	}
 	if strings.Join(anna.Series, ",") != "Uma Musume,Blue Archive" || !anna.MakesScenes {
 		t.Fatalf("series %v makesScenes=%v", anna.Series, anna.MakesScenes)
@@ -172,11 +172,11 @@ func TestBuildAuthorRows(t *testing.T) {
 		t.Fatalf("%+v", plain)
 	}
 	nobody := by["Nobody"]
-	if nobody.Icon != "" || nobody.Links.Pixiv != "" || nobody.Series == nil || nobody.Alias == nil {
+	if nobody.Icon != "" || nobody.Links.Pixiv != "" || nobody.Series == nil || nobody.Aliases == nil {
 		t.Fatalf("%+v", nobody)
 	}
 	solo := by["Solo"]
-	if solo.Links.Bepis != "https://db.bepis.moe/koikatsu?cardAuthor=Solo" || solo.Links.Koikatsucards != "" || len(solo.Alias) != 0 { // "solo" is a case variant of "Solo"
+	if solo.Links.Bepis != "https://db.bepis.moe/koikatsu?cardAuthor=Solo" || solo.Links.Koikatsucards != "" || len(solo.Aliases) != 0 { // "solo" is a case variant of "Solo"
 		t.Fatalf("%+v", solo)
 	}
 
@@ -224,7 +224,7 @@ func TestBuildAuthorRowsKeepsFileAliasesAndMergesPlaceholderNames(t *testing.T) 
 	a := authorsApp(t)
 	m := a.mapping
 	// the file knows "Yata'Ryhna" (bepis name) under another spelling and an alias
-	e := &fileAuthor{Name: "Yata’Ryhna", Alias: []string{"Yata_Durian"}}
+	e := &fileAuthor{Name: "Yata’Ryhna", Aliases: []string{"Yata_Durian"}}
 	a.fileIdx = &authorIndex{
 		byName: map[string][]*fileAuthor{normName("Yata’Ryhna"): {e}}, byAlias: map[string][]*fileAuthor{},
 		entries: []*fileAuthor{e}, count: 1,
@@ -240,7 +240,7 @@ func TestBuildAuthorRowsKeepsFileAliasesAndMergesPlaceholderNames(t *testing.T) 
 	for _, r := range rows {
 		by[r.Name] = append(by[r.Name], r)
 	}
-	if y := by["Yata'Ryhna"]; len(y) != 1 || strings.Join(y[0].Alias, ",") != "Yata’Ryhna,Yata_Durian" {
+	if y := by["Yata'Ryhna"]; len(y) != 1 || strings.Join(y[0].Aliases, ",") != "Yata’Ryhna,Yata_Durian" {
 		t.Fatalf("%+v", y)
 	}
 	dot := by["."]

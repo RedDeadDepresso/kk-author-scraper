@@ -66,7 +66,7 @@ func TestBepisOnlyGroupsMergeIntoOneRow(t *testing.T) {
 	if r == nil || r.Links.Bepis != bepisAuthorURL("Beta") {
 		t.Fatalf("%+v", rows)
 	}
-	if strings.Join(r.Alias, ",") != "Alpha" { // the row name (Beta, the name with the most cards) is not repeated as an alias
-		t.Fatalf("alias %v", r.Alias)
+	if strings.Join(r.Aliases, ",") != "Alpha" { // the row name (Beta, the name with the most cards) is not repeated as an alias
+		t.Fatalf("alias %v", r.Aliases)
 	}
 }

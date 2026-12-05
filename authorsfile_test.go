@@ -98,9 +98,9 @@ func TestCreatorHandles(t *testing.T) {
 
 func TestAuthorsFileRoundTrip(t *testing.T) {
 	rows := []AuthorRow{
-		{Name: "<!>", Alias: []string{"a&b"}, Series: []string{}, Links: AuthorLinks{
+		{Name: "<!>", Aliases: []string{"a&b"}, Series: []string{}, Links: AuthorLinks{
 			Pixiv: "https://www.pixiv.net/users/12", Pawchive: "https://pawchive.pw/patreon/user/600"}},
-		{Name: "Fan", Alias: []string{}, Series: []string{}, Links: AuthorLinks{
+		{Name: "Fan", Aliases: []string{}, Series: []string{}, Links: AuthorLinks{
 			Pawchive: "https://pawchive.pw/fanbox/user/34"}},
 	}
 	path := filepath.Join(t.TempDir(), "authors.json")
@@ -185,7 +185,7 @@ func TestFindAllStillMergesEntriesOfOneAuthor(t *testing.T) {
 }
 func TestFindForAccount(t *testing.T) {
 	ix := newAuthorIndex()
-	renamed := &fileAuthor{Name: "NewName", Alias: []string{"Old"}, Links: []string{"https://www.pixiv.net/users/1"}}
+	renamed := &fileAuthor{Name: "NewName", Aliases: []string{"Old"}, Links: []string{"https://www.pixiv.net/users/1"}}
 	other := &fileAuthor{Name: "Sam", Links: []string{"https://www.pixiv.net/users/2"}}
 	bare := &fileAuthor{Name: "Bob"}
 	for _, e := range []*fileAuthor{renamed, other, bare} {

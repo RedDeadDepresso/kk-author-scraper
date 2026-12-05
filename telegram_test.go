@@ -38,14 +38,14 @@ func TestTelegramApply(t *testing.T) {
 	rows := []AuthorRow{
 		{Name: "haku"}, // name match, case-insensitive
 		{Name: "Ashi"}, // punctuation in the hashtag is ignored
-		{Name: "Someone", Alias: []string{"Haku"}}, // alias of an already name-matched tag: skipped
-		{Name: "A", Alias: []string{"shared"}},     // two rows share this alias: ambiguous
-		{Name: "B", Alias: []string{"shared"}},
+		{Name: "Someone", Aliases: []string{"Haku"}}, // alias of an already name-matched tag: skipped
+		{Name: "A", Aliases: []string{"shared"}},     // two rows share this alias: ambiguous
+		{Name: "B", Aliases: []string{"shared"}},
 		{Name: "Kardia"},                            // override
-		{Name: "Wrongly", Alias: []string{"wrong"}}, // override "" suppresses the link
-		{Name: "Solo", Alias: []string{"nothing"}},
+		{Name: "Wrongly", Aliases: []string{"wrong"}}, // override "" suppresses the link
+		{Name: "Solo", Aliases: []string{"nothing"}},
 		{Name: "Both"},                                        // a list override gives several hashtags
-		{Name: "Multi", Alias: []string{"Ashi2", "wrongish"}}, // unused aliases: no link
+		{Name: "Multi", Aliases: []string{"Ashi2", "wrongish"}}, // unused aliases: no link
 	}
 	if n := tt.apply(rows); n != 4 {
 		t.Fatalf("linked %d: %+v", n, rows)
@@ -85,7 +85,7 @@ func TestTelegramAliasesAddExtraTags(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	rows := []AuthorRow{{Name: "HATOKO", Alias: []string{"Third", "Horai"}}}
+	rows := []AuthorRow{{Name: "HATOKO", Aliases: []string{"Third", "Horai"}}}
 	tt.apply(rows)
 	if got := []string(rows[0].Telegram); len(got) != 3 || got[0] != "#hatoko" || got[1] != "#Horai" || got[2] != "#Third" {
 		t.Fatalf("%q", got) // name tag first, then alias tags in tags-file order

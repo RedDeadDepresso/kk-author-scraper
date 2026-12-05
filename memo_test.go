@@ -6,7 +6,7 @@ import "testing"
 func TestSymbolAliasFindsEntry(t *testing.T) {
 	dir := t.TempDir()
 	path := dir + "/authors.json"
-	if err := saveJSONIndent(path, []AuthorRow{{Name: "Real", Alias: []string{"●•●", "wssb"}}}); err != nil {
+	if err := saveJSONIndent(path, []AuthorRow{{Name: "Real", Aliases: []string{"●•●", "wssb"}}}); err != nil {
 		t.Fatal(err)
 	}
 	ix, err := loadAuthorsFile(path)

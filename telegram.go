@@ -152,7 +152,7 @@ func (t *telegramTags) apply(rows []AuthorRow) int {
 			continue
 		}
 		seen := map[string]bool{}
-		for _, al := range rows[i].Alias {
+		for _, al := range rows[i].Aliases {
 			k := normName(al)
 			if k == "" || seen[k] || nameTaken[k] {
 				continue
