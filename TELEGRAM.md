@@ -87,6 +87,13 @@ that links it. Chats marked `no_lookup` are skipped; of the others a post takes 
 `telegram_chats.json` (saved as `order` in each chat's state) and a user the earliest message. The path looks like `name/123`, `c/1234567890/123`, or `name/42/123` inside forum topic 42, and the link is `https://t.me/<path>`.
 The extension then shows a **TG** badge on pixiv thumbnails of such posts and a Telegram chip on artwork and artist pages.
 
+`data/kknow_export.json` is kept up to date by the scraper itself (`kknowexport.go`), in the format of tdl's
+`chat export` (newest message first, `raw.message` holds the text). A normal run reads the public kknow chat
+(`-kknow-telegram-chat`, default `kknowcc`) with the same Telegram login, from the newest message down to the newest
+id already in the file, and puts the new messages in front. It runs when the file or `config/telegram_chats.json`
+exists and `-no-telegram` is not set; `-kknow-export-only` runs just this step. Messages already in the file are kept
+as they are (views and edits are not refreshed); delete the file to read the whole chat again.
+
 `telegram.kknow` is a third map, built from `data/kknow_export.json` (the public kknow chat, `-kknow-telegram-chat`,
 default `kknowcc`): `{"chat": "kknowcc", "posts": {"<kknow.cc post id>": <message id>}}`, the lowest message id when a
 post has several. The extension uses it to put a Telegram button on those posts on kknow.cc; the link is

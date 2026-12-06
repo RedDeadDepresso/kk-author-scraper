@@ -805,7 +805,7 @@ func run() (err error) {
 	lookupPath := flag.String("lookup", "", "write the lookup file for the browser extension to this path (not written when empty)")
 	lookupOnly := flag.Bool("lookup-only", false, "only build the lookup file from the saved <data>/mapping.json (no network) and exit; needs -lookup")
 	kknowArtworksOnly := flag.Bool("kknow-artworks-only", false, "only read the kknow.cc card sharing thread, save the posts' artwork ids in <cache>/pixiv/kknow_artworks.json and exit")
-	kknowTgExport := flag.String("kknow-telegram-export", "", "Telegram export (kknow_export.json) that matches kknow posts to channel messages for lookup.json (default <data>/kknow_export.json, skipped when missing)")
+	kknowTgExport := flag.String("kknow-telegram-export", "", "Telegram export (kknow_export.json) of the kknow chat: updated from Telegram on a normal run (new messages only) and used to match kknow posts to channel messages for lookup.json (default <data>/kknow_export.json)")
 	kknowTgChatFlag := flag.String("kknow-telegram-chat", kknowTgChat, "public Telegram chat name in the links https://t.me/<chat>/<message id>")
 	noAuthorsWrite := flag.Bool("no-authors-write", false, "do not update the authors file at the end of the run")
 	namesSrc := flag.String("names-url", namesURL, "names.json (pepper-scene-hasher): archive names -> authors.json names")
@@ -825,6 +825,7 @@ func run() (err error) {
 	kknowThread := flag.String("kknow-thread", kknowThreadDefaultURL, "kknow.cc card sharing thread that is read page by page for pixiv artworks")
 	kknowThreadMax := flag.Int("kknow-thread-max-pages", 0, "read at most this many thread pages per run (0 = all)")
 	kknowSeed := flag.String("kknow-seed", "", "posts.json of kknow-scraper: imported on the first thread scrape so only the newer pages are read")
+	kknowExportOnly := flag.Bool("kknow-export-only", false, "only update the Telegram export of the kknow chat (-kknow-telegram-export, default <data>/kknow_export.json), then exit")
 	noKknow := flag.Bool("no-kknow", false, "skip reading the kknow.cc card sharing thread for pixiv artworks")
 	noBepis := flag.Bool("no-bepis", false, "skip the bepis step (fetching the cards and matching authors)")
 	authorsFile := flag.String("authors-file", "", "authors list: read at the start of the run and rewritten at the end (default <data>/authors.json)")
@@ -917,7 +918,19 @@ func run() (err error) {
 			log.Printf("telegram: %v (continuing without it)", err)
 		}
 	}
-	if *tgOnly {
+	if *kknowExportOnly || (!*noTelegram && !*lookupOnly) {
+		exportPath := *kknowTgExport
+		if exportPath == "" {
+			exportPath = filepath.Join(*dataDir, "kknow_export.json")
+		}
+		if err := kknowExportStep(exportPath, *kknowTgChatFlag, *configDir, *tgChats, *tgSession, *kknowExportOnly); err != nil {
+			if *kknowExportOnly || errors.Is(err, context.Canceled) {
+				return err
+			}
+			log.Printf("kknow-export: %v (continuing without it)", err)
+		}
+	}
+	if *tgOnly || *kknowExportOnly {
 		return nil
 	}
 
