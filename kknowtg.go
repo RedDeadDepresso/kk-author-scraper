@@ -83,8 +83,8 @@ func kknowTgPostID(text string) string {
 	return ""
 }
 
-// loadKknowTgIndex reads the Telegram export: kknow post id -> lowest message id.
-func loadKknowTgIndex(path string) (map[string]int, error) {
+// readKknowTgExport reads the Telegram export file.
+func readKknowTgExport(path string) (*kknowTgMessages, error) {
 	b, err := os.ReadFile(path)
 	if err != nil {
 		return nil, err
@@ -92,6 +92,15 @@ func loadKknowTgIndex(path string) (map[string]int, error) {
 	var ex kknowTgMessages
 	if err := json.Unmarshal(b, &ex); err != nil {
 		return nil, fmt.Errorf("%s: %w", path, err)
+	}
+	return &ex, nil
+}
+
+// loadKknowTgIndex reads the Telegram export: kknow post id -> lowest message id.
+func loadKknowTgIndex(path string) (map[string]int, error) {
+	ex, err := readKknowTgExport(path)
+	if err != nil {
+		return nil, err
 	}
 	idx := map[string]int{}
 	for _, m := range ex.Messages {

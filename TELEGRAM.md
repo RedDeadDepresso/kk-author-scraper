@@ -132,3 +132,16 @@ never written back; `data/telegram_pixiv.json` is committed, so each run reads o
 Use a dedicated Telegram account: a session used from a datacenter IP can get flagged or logged
 out, and anyone who can read the secret controls the account. If the session dies, repeat the
 steps above.
+
+## kknow.cc card sharing thread
+
+Pixiv artworks of kknow.cc are read from the card sharing thread itself (`kknowthread.go`),
+page by page, oldest first, instead of from forum searches. A run resumes one page before the last page of the
+previous run (`thread` in `cache/pixiv/kknow.json`); `-full` starts at page 1. Flags: `-kknow-thread <url>`,
+`-kknow-thread-max-pages N`, `-kknow-source search` for the old search behaviour. `KKNOW_COOKIE` still applies.
+
+- Pixiv accounts are no longer taken from kknow.cc; only artworks are.
+- Artworks go to `cache/pixiv/kknow_artworks.json` (kknow post id -> artwork ids).
+- Matching to Telegram: a channel message is matched to its thread post by the post id at the top of the message
+  (`p1850   92041`); a message without one is matched through its pixiv artwork ids when they all belong to a
+  single thread post. The log reports how many posts with artworks have no Telegram message.

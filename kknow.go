@@ -64,6 +64,7 @@ type kknowUser struct {
 // KknowCache is cache/pixiv/kknow.json.
 type KknowCache struct {
 	NewestPost *kknowMarker         `json:"newest_post,omitempty"`
+	Thread     *kknowThreadState    `json:"thread,omitempty"` // where the card sharing thread scrape stopped (kknowthread.go)
 	Users      map[string]kknowUser `json:"users"`
 }
 
