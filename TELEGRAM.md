@@ -138,7 +138,7 @@ steps above.
 Pixiv artworks of kknow.cc are read from the card sharing thread itself (`kknowthread.go`),
 page by page, oldest first, instead of from forum searches. A run resumes one page before the last page of the
 previous run (`thread` in `cache/pixiv/kknow_artworks.json`); `-full` starts at page 1. Flags: `-kknow-thread <url>`,
-`-kknow-thread-max-pages N`, `-kknow-source search` for the old search behaviour. `KKNOW_COOKIE` still applies.
+`-kknow-thread-max-pages N`. `KKNOW_COOKIE` still applies.
 
 - Pixiv accounts are no longer taken from kknow.cc; only artworks are.
 - Artworks go to `cache/pixiv/kknow_artworks.json` (kknow post id -> artwork ids); posts without artworks are not stored.

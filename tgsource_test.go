@@ -81,7 +81,9 @@ func TestScanIncrementalAndTopic(t *testing.T) {
 	e := &tgExport{}
 	e.init()
 	cfg := tgChatCfg{Link: "t.me/x", PostTopic: 5}
-	m := func(id, topic int, text string) tgMessage { return tgMessage{ID: id, Topic: topic, Date: 1700000000, Texts: []string{text}} }
+	m := func(id, topic int, text string) tgMessage {
+		return tgMessage{ID: id, Topic: topic, Date: 1700000000, Texts: []string{text}}
+	}
 
 	n, nu, np, err := e.scanChat("x", cfg, seq(
 		m(30, 5, "pixiv.net/artworks/3 pixiv.net/users/1"),
@@ -159,13 +161,7 @@ func TestRecordKeepsOldestSighting(t *testing.T) {
 
 func TestTelegramAccountsBecomeAuthors(t *testing.T) {
 	a := kknowTestApp(t)
-	// the accounts of the kknow test app come from Telegram instead; 125 and 126 are known already
-	a.kknow = &KknowCache{}
-	a.tgPixiv = &tgExport{}
-	a.tgPixiv.init()
-	for _, id := range []string{"123", "124", "125", "126"} {
-		a.tgPixiv.PixivUsers[id] = &tgPixivUser{ID: id}
-	}
+	// the test app's accounts come from Telegram; 125 and 126 are known already
 	if got := a.extraAccounts(); !reflect.DeepEqual(got, []string{"123", "124", "125", "126"}) {
 		t.Fatalf("extraAccounts %v", got)
 	}
@@ -207,7 +203,9 @@ func TestScanCollectsFileLinksAndResumesPerFile(t *testing.T) {
 	e.init()
 	e.links.init()
 	cfg := tgChatCfg{Link: "t.me/x", PostTopic: 5}
-	m := func(id, topic int, text string) tgMessage { return tgMessage{ID: id, Topic: topic, Date: 1700000000, Texts: []string{text}} }
+	m := func(id, topic int, text string) tgMessage {
+		return tgMessage{ID: id, Topic: topic, Date: 1700000000, Texts: []string{text}}
+	}
 	// links are collected from every topic, even when post_topic limits the pixiv posts
 	if _, _, _, err := e.scanChat("x", cfg, seq(m(30, 1, "https://gofile.io/d/b"), m(10, 5, "https://gofile.io/d/a pixiv.net/artworks/1"))); err != nil {
 		t.Fatal(err)

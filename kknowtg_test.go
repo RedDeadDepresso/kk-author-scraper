@@ -10,12 +10,12 @@ import (
 
 func TestKknowTgPostID(t *testing.T) {
 	for text, want := range map[string]string{
-		"p1850   92041\nhttps://gofile.io/d/FQ2O888W":  "92041",
-		"p457\n18278\nhttps://gofile.io/d/VZAbSb":       "18278",
-		"92041":                                         "92041",
+		"p1850   92041\nhttps://gofile.io/d/FQ2O888W": "92041",
+		"p457\n18278\nhttps://gofile.io/d/VZAbSb":     "18278",
+		"92041": "92041",
 		"p343\noriginal post\nhttps://gofile.io/d/kwts": "",
 		"see https://kknow.cc/threads/x.6/post-93807":   "93807",
-		"":                                              "",
+		"": "",
 	} {
 		if got := kknowTgPostID(text); got != want {
 			t.Errorf("kknowTgPostID(%q) = %q, want %q", text, got, want)
@@ -23,23 +23,29 @@ func TestKknowTgPostID(t *testing.T) {
 	}
 }
 
-func TestLoadKknowTgIndexLowestMessage(t *testing.T) {
+func TestKknowTelegramIndexLowestMessage(t *testing.T) {
 	path := filepath.Join(t.TempDir(), "export.json")
 	data := `{"messages":[
 		{"id":30,"raw":{"message":"p9   500\nhttps://gofile.io/d/a"}},
 		{"id":10,"raw":{"message":"p9   500\nhttps://gofile.io/d/b"}},
 		{"id":20,"raw":{"message":"p9   500\nhttps://gofile.io/d/c"}},
 		{"id":40,"raw":{"message":"p9   600"}},
-		{"id":50,"raw":{"message":""}}]}`
+		{"id":50,"raw":{"message":""}},
+		{"id":60,"raw":{"message":"no post id https://www.pixiv.net/artworks/777"}},
+		{"id":70,"raw":{"message":"two posts https://www.pixiv.net/artworks/888"}}]}`
 	if err := os.WriteFile(path, []byte(data), 0o644); err != nil {
 		t.Fatal(err)
 	}
-	idx, err := loadKknowTgIndex(path)
+	cache := &kknowArtworkCache{Posts: map[string][]string{
+		"700": {"777"},
+		"801": {"888"}, "802": {"888"}, // an artwork in two posts: no match
+	}}
+	idx, byArt, err := kknowTelegramIndex(path, cache)
 	if err != nil {
 		t.Fatal(err)
 	}
-	if len(idx) != 2 || idx["500"] != 10 || idx["600"] != 40 {
-		t.Fatalf("index %v", idx)
+	if len(idx) != 3 || idx["500"] != 10 || idx["600"] != 40 || idx["700"] != 60 || byArt != 1 {
+		t.Fatalf("index %v, %d by artwork", idx, byArt)
 	}
 }
 

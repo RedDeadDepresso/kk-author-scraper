@@ -257,8 +257,6 @@ type App struct {
 	mappingPath string
 	authorPath  string
 	pixivPath   string
-	kknowPath   string      // only set by tests: the program no longer writes kknow.json
-	kknow       *KknowCache // pixiv accounts found on kknow.cc
 	searchPath  string
 	search      *SearchCache // pixiv accounts found through the artwork search (pixivsearch.go)
 	tgPixiv     *tgExport    // pixiv accounts and posts found in Telegram chats (tgsource.go)
@@ -806,8 +804,7 @@ func run() (err error) {
 	bepisMaxCards := flag.Int("bepis-max-cards", 30000, "most bepis cards fetched per run (0 = no limit); the rest follows next run")
 	lookupPath := flag.String("lookup", "", "write the lookup file for the browser extension to this path (not written when empty)")
 	lookupOnly := flag.Bool("lookup-only", false, "only build the lookup file from the saved <data>/mapping.json (no network) and exit; needs -lookup")
-	kknowArtworksOnly := flag.Bool("kknow-artworks-only", false, "only search kknow.cc for the pixiv artwork links of -kknow-telegram-search, save the posts' artwork ids in <cache>/pixiv/kknow_artworks.json and exit")
-	kknowTgSearchFlag := flag.String("kknow-telegram-search", kknowTgSearchURL, "kknow.cc search for -kknow-artworks-only (its q, o, t and c[...] parts are used)")
+	kknowArtworksOnly := flag.Bool("kknow-artworks-only", false, "only read the kknow.cc card sharing thread, save the posts' artwork ids in <cache>/pixiv/kknow_artworks.json and exit")
 	kknowTgExport := flag.String("kknow-telegram-export", "", "Telegram export (kknow_export.json) that matches kknow posts to channel messages for lookup.json (default <data>/kknow_export.json, skipped when missing)")
 	kknowTgChatFlag := flag.String("kknow-telegram-chat", kknowTgChat, "public Telegram chat name in the links https://t.me/<chat>/<message id>")
 	noAuthorsWrite := flag.Bool("no-authors-write", false, "do not update the authors file at the end of the run")
@@ -819,19 +816,16 @@ func run() (err error) {
 	pixivIcons := flag.Bool("pixiv-icons", true, "look up pixiv profile icons for authors without a pawchive account")
 	tgTags := flag.String("telegram-tags", "", "JSON file with the channel's hashtags, [{\"source\": \"\", \"tags\": [\"\"]}] (default <config>/telegram_tags.json)")
 	overridesPath := flag.String("overrides", "", `manual corrections by pixiv user id: {"<id>": {"name": "(for readability)", "telegram": ..., "pawchive": ...}} (default <config>/overrides.json)`)
-	kknowPages := flag.Int("kknow-max-pages", 30, "most result pages read per kknow.cc search")
 	kknowDelay := flag.Duration("kknow-delay", 1500*time.Millisecond, "pause between requests to kknow.cc")
 	pixivSearch := flag.Bool("pixiv-search", true, "read the pixiv artwork search for the koikatsu tag (oldest first), one date window after the other, and add the authors that are not known yet to the authors list; resumes where it stopped")
 	pixivSearchSrc := flag.String("pixiv-search-url", pixivSearchDefaultURL, "pixiv artwork search to read (only its page number, p, and the date window, scd and ecd, are changed)")
 	pixivSearchFrom := flag.String("pixiv-search-from", "2014-01-01", "first day (YYYY-MM-DD) of the first search window; only used until the search has been started")
 	pixivSearchMonths := flag.Int("pixiv-search-window-months", 12, "length of a search window in months (pixiv serves at most 60000 artworks per search; a longer window shrinks by itself when it hits that limit)")
 	pixivSearchMax := flag.Int("pixiv-search-max-pages", 0, "read at most this many search pages per run (0 = no limit)")
-	kknowThread := flag.String("kknow-thread", kknowThreadDefaultURL, "kknow.cc card sharing thread that is read page by page for pixiv accounts and artworks")
-	kknowSource := flag.String("kknow-source", "thread", `where pixiv accounts and artworks of kknow.cc come from: "thread" (the card sharing thread, default) or "search" (the old forum searches)`)
+	kknowThread := flag.String("kknow-thread", kknowThreadDefaultURL, "kknow.cc card sharing thread that is read page by page for pixiv artworks")
 	kknowThreadMax := flag.Int("kknow-thread-max-pages", 0, "read at most this many thread pages per run (0 = all)")
 	kknowSeed := flag.String("kknow-seed", "", "posts.json of kknow-scraper: imported on the first thread scrape so only the newer pages are read")
-	noKknow := flag.Bool("no-kknow", false, "skip searching kknow.cc for pixiv accounts and artworks")
-	noKknowArt := flag.Bool("no-kknow-artworks", false, "skip the kknow.cc search for pixiv artworks (the lookup file's Telegram links)")
+	noKknow := flag.Bool("no-kknow", false, "skip reading the kknow.cc card sharing thread for pixiv artworks")
 	noBepis := flag.Bool("no-bepis", false, "skip the bepis step (fetching the cards and matching authors)")
 	authorsFile := flag.String("authors-file", "", "authors list: read at the start of the run and rewritten at the end (default <data>/authors.json)")
 	tgChats := flag.String("telegram-chats", "", "JSON file with the Telegram chat links to export for pixiv links (default <config>/telegram_chats.json; the step is skipped when the file does not exist)")
@@ -864,15 +858,6 @@ func run() (err error) {
 		loadEnv(*envFile)
 		tctx, tstop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 		defer tstop()
-		if *kknowSource == "search" {
-			return runKknowArtworks(tctx, kknowTgOptions{
-				SearchURL: *kknowTgSearchFlag,
-				CachePath: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
-				MaxPages:  max(1, *kknowPages),
-				Delay:     *kknowDelay,
-				Full:      *full,
-			})
-		}
 		ta := &App{}
 		err := ta.runKknowThread(tctx, kknowThreadOptions{
 			ThreadURL:     *kknowThread,
@@ -891,11 +876,7 @@ func run() (err error) {
 			exportPath = filepath.Join(*dataDir, "kknow_export.json")
 			optional = true
 		}
-		extra := kknowThreadExtra
-		if *kknowSource == "search" {
-			extra = kknowTelegramExtra
-		}
-		lookupExtras = append(lookupExtras, extra(filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"), exportPath, *kknowTgChatFlag, optional))
+		lookupExtras = append(lookupExtras, kknowThreadExtra(filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"), exportPath, *kknowTgChatFlag, optional))
 	}
 	if *lookupOnly {
 		if *lookupPath == "" {
@@ -954,7 +935,6 @@ func run() (err error) {
 		profilePath: filepath.Join(*cacheDir, "pixiv", "profiles.json"),
 		tagPath:     filepath.Join(*cacheDir, "pixiv", "tags.json"),
 		tagCache:    map[string]PixivTagsEntry{},
-		kknow:       &KknowCache{},
 		searchPath:  filepath.Join(*cacheDir, "pixiv", "search.json"),
 		search:      &SearchCache{},
 		tgPixiv:     &tgExport{},
@@ -1097,22 +1077,9 @@ pages:
 		a.mapping.NewestPost = newest
 	}
 	// Pixiv artworks mentioned on kknow.cc, for the Telegram links of the lookup file. The card
-	// sharing thread is read page by page (kknowthread.go); -kknow-source=search keeps the old
-	// forum search. A failure only warns, and what was found so far is kept.
+	// sharing thread is read page by page (kknowthread.go). A failure only warns, and what was found so far is kept.
 	if !*noKknow && ctx.Err() == nil {
-		if *kknowSource == "search" {
-			if !*noKknowArt && ctx.Err() == nil {
-				if err := runKknowArtworks(ctx, kknowTgOptions{
-					SearchURL: *kknowTgSearchFlag,
-					CachePath: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
-					MaxPages:  max(1, *kknowPages),
-					Delay:     *kknowDelay,
-					Full:      *full,
-				}); err != nil {
-					log.Printf("warning: kknow artworks step failed: %v", err)
-				}
-			}
-		} else if err := a.runKknowThread(ctx, kknowThreadOptions{
+		if err := a.runKknowThread(ctx, kknowThreadOptions{
 			ThreadURL:     *kknowThread,
 			ArtworksCache: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
 			MaxPages:      *kknowThreadMax,
@@ -1131,10 +1098,10 @@ pages:
 	if *pixivLinks && ctx.Err() == nil {
 		a.runPixivLinks(ctx, *pixivLinksAge, *pixivLinksMax)
 	}
-	// The accounts found on kknow.cc and in Telegram chats, whose profile is known now, become
+	// The accounts found in Telegram chats and by the pixiv search, whose profile is known now, become
 	// authors.json entries before the pawchive and bepis matching, which use that list.
 	if n := a.addKknowAuthors(); n > 0 {
-		log.Printf("kknow/telegram/search: %d pixiv accounts added to the authors list", n)
+		log.Printf("telegram/search: %d pixiv accounts added to the authors list", n)
 	}
 	// Pawchive matching is recomputed over the whole mapping every run
 	// (favorited counts change), so it also covers posts from earlier runs.
@@ -1250,16 +1217,4 @@ func main() {
 		}
 		log.Fatal(err)
 	}
-}
-
-// saveKknow writes the kknow account cache when kknowPath is set. The program itself leaves it
-// empty (pixiv accounts are no longer taken from kknow.cc), so no kknow.json is created.
-func (a *App) saveKknow() error {
-	if a.kknow == nil || a.kknowPath == "" {
-		return nil
-	}
-	if a.kknow.Users == nil {
-		a.kknow.Users = map[string]kknowUser{}
-	}
-	return saveJSON(a.kknowPath, a.kknow)
 }

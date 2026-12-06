@@ -173,8 +173,8 @@ func (a *App) seedKknowThread(path string, cache *kknowArtworkCache) (int, error
 	return len(f.Posts), nil
 }
 
-// runKknowThread scrapes the card sharing thread. The
-// artworks of every post to the artwork cache file. On an error the progress made so far is
+// runKknowThread scrapes the card sharing thread and keeps the artworks of every post in the
+// artwork cache file (posts without artworks are not stored). On an error the progress made so far is
 // kept (the page counter only moves over pages that were read).
 func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
 	base := kknowPageSuffixRe.ReplaceAllString(strings.TrimRight(strings.TrimSpace(o.ThreadURL), "/"), "")
@@ -354,8 +354,8 @@ func kknowThreadReport(cache *kknowArtworkCache, idx map[string]int) string {
 		matched, len(cache.Posts)-matched, strings.Join(missing, ", "))
 }
 
-// kknowThreadExtra is kknowTelegramExtra for the thread: same lookup output, but the match
-// also uses the artwork ids (kknowTelegramIndex).
+// kknowThreadExtra adds the Telegram links to the lookup file: the Telegram message of every
+// thread post (also matched through the artwork ids, see kknowTelegramIndex).
 func kknowThreadExtra(artworksPath, exportPath, chat string, optional bool) lookupExtra {
 	return func(l *Lookup) error {
 		if _, err := os.Stat(exportPath); errors.Is(err, os.ErrNotExist) && optional {
