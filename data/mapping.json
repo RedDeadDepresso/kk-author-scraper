@@ -1,6 +1,6 @@
 {
   "newest_post": "143080849",
-  "updated_at": "2026-12-06T00:51:28Z",
+  "updated_at": "2026-12-06T02:41:45Z",
   "posts": {
     "100103318": {
       "pixiv_id": "100103318",
@@ -3972,6 +3972,7 @@
       "author_name": "Eros",
       "author_slug": "author-eros",
       "pixiv_user_id": "28009976",
+      "pawchive_url": "https://pawchive.pw/fanbox/user/28009976",
       "work_name": "Honkai: Star Rail"
     },
     "116129634": {
@@ -40874,9 +40875,6 @@
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/3986523"
       ],
-      "creator_links": [
-        "https://www.fanbox.cc/creator/113051571"
-      ],
       "bepis": [
         {
           "name": "Alucid",
@@ -41734,9 +41732,6 @@
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/12118789"
       ],
-      "creator_links": [
-        "https://www.fanbox.cc/creator/38073296"
-      ],
       "bepis": [
         {
           "name": "DEF",
@@ -42077,6 +42072,9 @@
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/28009976"
       ],
+      "creator_links": [
+        "https://www.fanbox.cc/creator/28009976"
+      ],
       "bepis": [
         {
           "name": "EROS",
@@ -42088,7 +42086,41 @@
           "url": "https://db.bepis.moe/koikatsu?cardAuthor=Eros",
           "match": "name"
         }
-      ]
+      ],
+      "pawchive": {
+        "service": "fanbox",
+        "id": "28009976",
+        "url": "https://pawchive.pw/fanbox/user/28009976",
+        "name": "Eros",
+        "favorited": 23745,
+        "match": "id",
+        "candidates": [
+          {
+            "service": "fanbox",
+            "id": "28009976",
+            "url": "https://pawchive.pw/fanbox/user/28009976",
+            "name": "Eros",
+            "favorited": 23745,
+            "match": "id"
+          },
+          {
+            "service": "patreon",
+            "id": "170182571",
+            "url": "https://pawchive.pw/patreon/user/170182571",
+            "name": "EroS",
+            "favorited": 513,
+            "match": "name"
+          },
+          {
+            "service": "patreon",
+            "id": "69634518",
+            "url": "https://pawchive.pw/patreon/user/69634518",
+            "name": "Eros",
+            "favorited": 15,
+            "match": "name"
+          }
+        ]
+      }
     },
     "author-exire": {
       "name": "exire",
@@ -44872,7 +44904,7 @@
         "https://www.pixiv.net/users/9503771"
       ],
       "creator_links": [
-        "https://www.fanbox.cc/creator/90067098"
+        "https://www.fanbox.cc/creator/9503771"
       ],
       "pawchive": {
         "service": "fanbox",
@@ -45198,9 +45230,6 @@
       ],
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/64798101"
-      ],
-      "creator_links": [
-        "https://www.fanbox.cc/creator/70504536"
       ]
     },
     "author-polarisakura": {
@@ -45251,9 +45280,6 @@
       ],
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/819922"
-      ],
-      "creator_links": [
-        "https://www.fanbox.cc/creator/88905926"
       ]
     },
     "author-rac": {
@@ -53407,7 +53433,41 @@
       "sources": [
         "authors.json",
         "pixiv_api"
-      ]
+      ],
+      "pawchive": {
+        "service": "fanbox",
+        "id": "28009976",
+        "url": "https://pawchive.pw/fanbox/user/28009976",
+        "name": "Eros",
+        "favorited": 23745,
+        "match": "id",
+        "candidates": [
+          {
+            "service": "fanbox",
+            "id": "28009976",
+            "url": "https://pawchive.pw/fanbox/user/28009976",
+            "name": "Eros",
+            "favorited": 23745,
+            "match": "id"
+          },
+          {
+            "service": "patreon",
+            "id": "170182571",
+            "url": "https://pawchive.pw/patreon/user/170182571",
+            "name": "EroS",
+            "favorited": 513,
+            "match": "name"
+          },
+          {
+            "service": "patreon",
+            "id": "69634518",
+            "url": "https://pawchive.pw/patreon/user/69634518",
+            "name": "Eros",
+            "favorited": 15,
+            "match": "name"
+          }
+        ]
+      }
     },
     "28081641": {
       "id": "28081641",
@@ -163158,6 +163218,18 @@
         "https://www.pixiv.net/users/27248085"
       ]
     },
+    "https://pawchive.pw/fanbox/user/28009976": {
+      "service": "fanbox",
+      "id": "28009976",
+      "name": "Eros",
+      "favorited": 23745,
+      "koikatsu_author_urls": [
+        "https://koikatsucards.com/search?author=author-eros"
+      ],
+      "pixiv_user_urls": [
+        "https://www.pixiv.net/users/28009976"
+      ]
+    },
     "https://pawchive.pw/fanbox/user/28081641": {
       "service": "fanbox",
       "id": "28081641",
@@ -164088,6 +164160,18 @@
       ],
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/55568836"
+      ]
+    },
+    "https://pawchive.pw/patreon/user/170182571": {
+      "service": "patreon",
+      "id": "170182571",
+      "name": "EroS",
+      "favorited": 513,
+      "koikatsu_author_urls": [
+        "https://koikatsucards.com/search?author=author-eros"
+      ],
+      "pixiv_user_urls": [
+        "https://www.pixiv.net/users/28009976"
       ]
     },
     "https://pawchive.pw/patreon/user/175370914": {
@@ -165036,6 +165120,18 @@
       ],
       "pixiv_user_urls": [
         "https://www.pixiv.net/users/62881978"
+      ]
+    },
+    "https://pawchive.pw/patreon/user/69634518": {
+      "service": "patreon",
+      "id": "69634518",
+      "name": "Eros",
+      "favorited": 15,
+      "koikatsu_author_urls": [
+        "https://koikatsucards.com/search?author=author-eros"
+      ],
+      "pixiv_user_urls": [
+        "https://www.pixiv.net/users/28009976"
       ]
     },
     "https://pawchive.pw/patreon/user/70296183": {
@@ -167643,7 +167739,7 @@
     "Allithean": {
       "name": "Allithean",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Allithean",
-      "card_count": 907,
+      "card_count": 908,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -173937,7 +174033,7 @@
     "Commando Kitty": {
       "name": "Commando Kitty",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Commando%20Kitty",
-      "card_count": 132,
+      "card_count": 133,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -192039,7 +192135,7 @@
     "Millahero": {
       "name": "Millahero",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Millahero",
-      "card_count": 31,
+      "card_count": 32,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -194839,7 +194935,7 @@
     "Nishika": {
       "name": "Nishika",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=Nishika",
-      "card_count": 136,
+      "card_count": 137,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },
@@ -213191,7 +213287,7 @@
     "dtb": {
       "name": "dtb",
       "url": "https://db.bepis.moe/koikatsu?cardAuthor=dtb",
-      "card_count": 611,
+      "card_count": 612,
       "koikatsu_author_urls": null,
       "pixiv_user_urls": null
     },

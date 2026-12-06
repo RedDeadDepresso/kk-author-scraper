@@ -49,6 +49,62 @@
     }
   },
   {
+    "id": 2259,
+    "name": "ErosEnro",
+    "telegram": [],
+    "aliases": [
+      "Eros"
+    ],
+    "series": [
+      "Honkai: Star Rail",
+      "Genshin Impact",
+      "VTubers",
+      "Blue Archive",
+      "Wuthering Waves",
+      "Zenless Zone Zero",
+      "Azur Lane",
+      "Comic Girls",
+      "Kaguya-sama: Love Is War",
+      "Umamusume: Pretty Derby"
+    ],
+    "seriesTags": {
+      "Azur Lane": "アズールレーン",
+      "Blue Archive": "ブルーアーカイブ",
+      "Comic Girls": "こみっくがーるず",
+      "Genshin Impact": "原神",
+      "Honkai: Star Rail": "崩壊スターレイル",
+      "Kaguya-sama: Love Is War": "かぐや様は告らせたい",
+      "Umamusume: Pretty Derby": "ウマ娘プリティーダービー",
+      "VTubers": "VTuber",
+      "Wuthering Waves": "鸣潮",
+      "Zenless Zone Zero": "ゼンレスゾーンゼロ"
+    },
+    "characters": [
+      "Huohuo"
+    ],
+    "characterTags": {
+      "Huohuo": "フォフォ"
+    },
+    "isRecommended": true,
+    "inSceneArchive": true,
+    "makesScenes": true,
+    "favorited": 23745,
+    "icon": "https://pawchive.pw/icons/fanbox/28009976",
+    "banner": "https://pawchive.pw/banners/fanbox/28009976",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/28009976",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "https://buzzheavier.com/58by93o53s8u",
+        "fileditch": ""
+      },
+      "pawchive": "https://pawchive.pw/fanbox/user/28009976",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Eros",
+      "koikatsucards": "https://koikatsucards.com/search?author=author-eros"
+    }
+  },
+  {
     "id": 2,
     "name": "PastaPaprika",
     "telegram": [],
@@ -9325,6 +9381,36 @@
     }
   },
   {
+    "id": 334,
+    "name": "Hotaru",
+    "telegram": [],
+    "aliases": [],
+    "series": [
+      "Genshin Impact"
+    ],
+    "seriesTags": {
+      "Genshin Impact": "GenshinImpact"
+    },
+    "isRecommended": false,
+    "inSceneArchive": true,
+    "makesScenes": true,
+    "favorited": 2300,
+    "icon": "https://pawchive.pw/icons/patreon/201302751",
+    "banner": "https://pawchive.pw/banners/patreon/201302751",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/19733129",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "https://pawchive.pw/patreon/user/201302751",
+      "bepis": "",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 128,
     "name": "Shibal",
     "telegram": [
@@ -16474,7 +16560,7 @@
       "Arpeggio of Blue Steel -Ars Nova-": "蒼き鋼のアルペジオ",
       "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World": "転生貴族、鑑定スキルで成り上がる",
       "Azur Lane": "AzurLane",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "BLACK CAT": "BLACKCAT",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
@@ -18044,7 +18130,7 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/fanbox/user/35907235",
-      "bepis": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=David",
       "koikatsucards": ""
     }
   },
@@ -29884,36 +29970,6 @@
       },
       "pawchive": "https://pawchive.pw/fanbox/user/66707615",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Hotaru",
-      "koikatsucards": ""
-    }
-  },
-  {
-    "id": 334,
-    "name": "Hotaru",
-    "telegram": [],
-    "aliases": [],
-    "series": [
-      "Genshin Impact"
-    ],
-    "seriesTags": {
-      "Genshin Impact": "GenshinImpact"
-    },
-    "isRecommended": false,
-    "inSceneArchive": true,
-    "makesScenes": true,
-    "favorited": 1120,
-    "icon": "https://pawchive.pw/icons/fanbox/66707615",
-    "banner": "https://pawchive.pw/banners/fanbox/66707615",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/19733129",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "https://pawchive.pw/fanbox/user/66707615",
-      "bepis": "",
       "koikatsucards": ""
     }
   },
@@ -43022,7 +43078,9 @@
   {
     "id": 528,
     "name": "ねむ",
-    "telegram": [],
+    "telegram": [
+      "#nemuvsp"
+    ],
     "aliases": [],
     "series": [
       "VTubers"
@@ -60981,7 +61039,7 @@
     }
   },
   {
-    "id": 805,
+    "id": 19748,
     "name": "Owl",
     "telegram": [
       "#Owl"
@@ -61179,7 +61237,7 @@
     }
   },
   {
-    "id": 19743,
+    "id": 19749,
     "name": "NightOwlZzz",
     "telegram": [],
     "aliases": [
@@ -74838,6 +74896,256 @@
     }
   },
   {
+    "id": 1047,
+    "name": "Kiro",
+    "telegram": [],
+    "aliases": [],
+    "series": [
+      "MY HERO ACADEMIA",
+      "Fate/Grand Order -First Order-",
+      "Genshin Impact",
+      "Naruto",
+      "Fate/Grand Order",
+      "ONE PIECE",
+      "BLEACH",
+      "FAIRY TAIL",
+      "Love Live ! School idol project",
+      "Toaru Kagaku no Railgun",
+      "Sailor Moon",
+      "KonoSuba: God's Blessing on this Wonderful World!",
+      "AKAME GA KILL!",
+      "VTubers",
+      "FINAL FANTASY",
+      "Fate/stay night",
+      "Love Live! Sunshine!!",
+      "SWORD ART ONLINE",
+      "Blue Archive",
+      "Fate/Apocrypha",
+      "HAIKYU",
+      "ICE",
+      "SPY×FAMILY",
+      "Bakemonogatari",
+      "Fire Emblem",
+      "One Punch Man",
+      "Persona",
+      "Pokemon",
+      "Re: ZERO -Starting Life in Another World-",
+      "捏造トラップ -NTR-",
+      "Azur Lane",
+      "DARLING in the FRANXX",
+      "Dagashi Kashi",
+      "Demon Slayer: Kimetsu no Yaiba",
+      "K-ON!",
+      "Neon Genesis Evangelion",
+      "Persona 5",
+      "QUEEN’S BLADE -VANQUISHED QUEENS-",
+      "STEINS;GATE",
+      "Senran Kagura",
+      "The Seven Deadly Sins",
+      "Toaru Kagaku no Railgun T",
+      "とある魔術の禁書目録",
+      "宇崎ちゃんは遊びたい!",
+      "ANGEL",
+      "Ace Attorney",
+      "Aho-girl",
+      "CHAINSAW MAN",
+      "DAN DA DAN",
+      "DEATH NOTE",
+      "Dragon Quest: Dai no Daiboken",
+      "Fire Force",
+      "High School D×D",
+      "Honkai: Star Rail",
+      "My Dress-Up Darling",
+      "OVERLORD",
+      "PRINCESS CONNECT! Re:Dive",
+      "Prison Schoo",
+      "Rascal Does Not Dream of Bunny Girl Senpai",
+      "STRIKE THE BLOOD",
+      "Shin Megami Tensei: Persona4",
+      "Shokugeki no Soma",
+      "The Testament of Sister New Devil",
+      "Watamote: No Matter How I Look at It, It`s You Guys` Fault I`m Not Popular!",
+      "みずいろ",
+      "涼宮ハルヒの憂鬱"
+    ],
+    "seriesTags": {
+      "AKAME GA KILL!": "アカメが斬る!",
+      "ANGEL": "アンヘル",
+      "Ace Attorney": "逆転裁判",
+      "Aho-girl": "アホガール",
+      "Azur Lane": "アズールレーン",
+      "BLEACH": "ブリーチ",
+      "Bakemonogatari": "化物語",
+      "Blue Archive": "ブルーアーカイブ",
+      "CHAINSAW MAN": "チェンソーマン",
+      "DAN DA DAN": "ダンダダン",
+      "DARLING in the FRANXX": "DARLINGintheFRANXX",
+      "DEATH NOTE": "デスノート",
+      "Dagashi Kashi": "だがしかし",
+      "Demon Slayer: Kimetsu no Yaiba": "鬼滅の刃",
+      "Dragon Quest: Dai no Daiboken": "ドラゴンクエスト",
+      "FAIRY TAIL": "フェアリーテイル",
+      "FINAL FANTASY": "ファイナルファンタジー",
+      "Fate/Apocrypha": "Fate/Apocrypha",
+      "Fate/Grand Order": "FGO",
+      "Fate/Grand Order -First Order-": "Fate/GrandOrder",
+      "Fate/stay night": "Fate/staynight",
+      "Fire Emblem": "ファイアーエムブレム",
+      "Fire Force": "炎炎ノ消防隊",
+      "Genshin Impact": "原神",
+      "HAIKYU": "ハイキュー!!",
+      "High School D×D": "ハイスクールD×D",
+      "Honkai: Star Rail": "崩壊スターレイル",
+      "ICE": "氷",
+      "K-ON!": "K-on",
+      "KonoSuba: God's Blessing on this Wonderful World!": "このすば",
+      "Love Live ! School idol project": "ラブライブ!",
+      "Love Live! Sunshine!!": "ラブライブ!サンシャイン!!",
+      "MY HERO ACADEMIA": "僕のヒーローアカデミア",
+      "My Dress-Up Darling": "その着せ替え人形は恋をする",
+      "Naruto": "NARUTO",
+      "Neon Genesis Evangelion": "新世纪福音战士",
+      "ONE PIECE": "ワンピース",
+      "OVERLORD": "オーバーロード",
+      "One Punch Man": "ワンパンマン",
+      "PRINCESS CONNECT! Re:Dive": "プリンセスコネクト!Re:Dive",
+      "Persona": "ペルソナ",
+      "Persona 5": "ペルソナ5",
+      "Pokemon": "ポケモン",
+      "Prison Schoo": "PrisonSchool",
+      "QUEEN’S BLADE -VANQUISHED QUEENS-": "クイーンズブレイド",
+      "Rascal Does Not Dream of Bunny Girl Senpai": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+      "Re: ZERO -Starting Life in Another World-": "リゼロ",
+      "SPY×FAMILY": "SPY×FAMILY",
+      "STEINS;GATE": "シュタインズ・ゲート",
+      "STRIKE THE BLOOD": "ストライク・ザ・ブラッド",
+      "SWORD ART ONLINE": "ソードアート・オンライン",
+      "Sailor Moon": "セーラームーン",
+      "Senran Kagura": "閃乱カグラ",
+      "Shin Megami Tensei: Persona4": "ペルソナ4",
+      "Shokugeki no Soma": "食戟のソーマ",
+      "The Seven Deadly Sins": "七つの大罪",
+      "The Testament of Sister New Devil": "新妹魔王の契約者",
+      "Toaru Kagaku no Railgun": "とある科学の超電磁砲",
+      "Toaru Kagaku no Railgun T": "とある科学の超電磁砲T",
+      "VTubers": "VTuber",
+      "Watamote: No Matter How I Look at It, It`s You Guys` Fault I`m Not Popular!": "私がモテないのはどう考えてもお前らが悪い!",
+      "とある魔術の禁書目録": "とある魔術の禁書目録",
+      "みずいろ": "水色",
+      "宇崎ちゃんは遊びたい!": "宇崎ちゃんは遊びたい!",
+      "捏造トラップ -NTR-": "NTR",
+      "涼宮ハルヒの憂鬱": "涼宮ハルヒの憂鬱"
+    },
+    "characters": [
+      "YuRi",
+      "Yaoyorozu, Momo",
+      "Uraraka, Ochako",
+      "Jirou, Kyouka",
+      "Fairy Tail",
+      "Nami",
+      "Misaka, Mikoto",
+      "Shirai, Kuroko",
+      "Shokuhou, Misaki",
+      "Altria Pendragon (Fate/stay night)",
+      "Saten, Ruiko",
+      "Hyuuga, Hinata",
+      "Shihouin, Yoruichi",
+      "Erza Scarlet",
+      "Izayoi, Sakuya",
+      "Asui, Tsuyu",
+      "Nico, Robin",
+      "Boa, Hancock",
+      "Lucy Heartfilia",
+      "Doll",
+      "KizunaAI",
+      "輝夜月",
+      "Inoue, Orihime",
+      "Tsukino, Usagi",
+      "Haruno, Sakura",
+      "Yamanaka, Ino",
+      "Kana, Alberona",
+      "Chocolate",
+      "Megumin",
+      "Ashido, Mina",
+      "先生 (Love Live! Sunshine!!)",
+      "Sakuya (SWORD ART ONLINE)",
+      "Cana Alberona",
+      "ice",
+      "Lisa",
+      "Saber",
+      "Matsumoto, Rangiku",
+      "Toosaka, Rin",
+      "Medusa",
+      "Yuki, Asuna",
+      "Harley Quinn",
+      "Yoru, Buraia",
+      "Mei (Toaru Kagaku no Railgun T)"
+    ],
+    "characterTags": {
+      "Altria Pendragon (Fate/stay night)": "アルトリア・ペンドラゴン",
+      "Ashido, Mina": "芦戸三奈",
+      "Asui, Tsuyu": "蛙吹梅雨",
+      "Boa, Hancock": "ボア・ハンコック",
+      "Cana Alberona": "カナ・アルベローナ",
+      "Chocolate": "チョコレート",
+      "Doll": "人形",
+      "Erza Scarlet": "エルザ・スカーレット",
+      "Fairy Tail": "フェアリーテイル",
+      "Harley Quinn": "HarleyQuinn",
+      "Haruno, Sakura": "春野サクラ",
+      "Hyuuga, Hinata": "日向ヒナタ",
+      "Inoue, Orihime": "井上織姫",
+      "Izayoi, Sakuya": "十六夜咲夜",
+      "Jirou, Kyouka": "耳郎響香",
+      "Kana, Alberona": "カナ・アルベローナ",
+      "KizunaAI": "キズナアイ",
+      "Lisa": "リサ",
+      "Lucy Heartfilia": "ルーシィ・ハートフィリア",
+      "Matsumoto, Rangiku": "松本乱菊",
+      "Medusa": "Medusa",
+      "Megumin": "めぐみん",
+      "Mei (Toaru Kagaku no Railgun T)": "Mei",
+      "Misaka, Mikoto": "御坂美琴",
+      "Nami": "ナミ",
+      "Nico, Robin": "ニコ・ロビン",
+      "Saber": "セイバー",
+      "Sakuya (SWORD ART ONLINE)": "Sakuya",
+      "Saten, Ruiko": "佐天涙子",
+      "Shihouin, Yoruichi": "四楓院夜一",
+      "Shirai, Kuroko": "白井黒子",
+      "Shokuhou, Misaki": "食蜂操祈",
+      "Toosaka, Rin": "遠坂凛",
+      "Tsukino, Usagi": "セーラームーン",
+      "Uraraka, Ochako": "麗日お茶子",
+      "Yamanaka, Ino": "山中いの",
+      "Yaoyorozu, Momo": "八百万百",
+      "Yoru, Buraia": "ヨル・フォージャー",
+      "YuRi": "百合",
+      "Yuki, Asuna": "アスナ",
+      "ice": "氷",
+      "先生 (Love Live! Sunshine!!)": "先生",
+      "輝夜月": "輝夜月"
+    },
+    "isRecommended": false,
+    "inSceneArchive": true,
+    "makesScenes": true,
+    "favorited": 251,
+    "icon": "https://pawchive.pw/icons/patreon/35701000",
+    "banner": "https://pawchive.pw/banners/patreon/35701000",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/12548877",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "https://pawchive.pw/patreon/user/35701000",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Kiro",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 1046,
     "name": "Kingcolmena",
     "telegram": [],
@@ -75133,256 +75441,6 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/patreon/user/44573790",
-      "bepis": "",
-      "koikatsucards": ""
-    }
-  },
-  {
-    "id": 1047,
-    "name": "Kiro",
-    "telegram": [],
-    "aliases": [],
-    "series": [
-      "MY HERO ACADEMIA",
-      "Fate/Grand Order -First Order-",
-      "Genshin Impact",
-      "Naruto",
-      "Fate/Grand Order",
-      "ONE PIECE",
-      "BLEACH",
-      "FAIRY TAIL",
-      "Love Live ! School idol project",
-      "Toaru Kagaku no Railgun",
-      "Sailor Moon",
-      "KonoSuba: God's Blessing on this Wonderful World!",
-      "AKAME GA KILL!",
-      "VTubers",
-      "FINAL FANTASY",
-      "Fate/stay night",
-      "Love Live! Sunshine!!",
-      "SWORD ART ONLINE",
-      "Blue Archive",
-      "Fate/Apocrypha",
-      "HAIKYU",
-      "ICE",
-      "SPY×FAMILY",
-      "Bakemonogatari",
-      "Fire Emblem",
-      "One Punch Man",
-      "Persona",
-      "Pokemon",
-      "Re: ZERO -Starting Life in Another World-",
-      "捏造トラップ -NTR-",
-      "Azur Lane",
-      "DARLING in the FRANXX",
-      "Dagashi Kashi",
-      "Demon Slayer: Kimetsu no Yaiba",
-      "K-ON!",
-      "Neon Genesis Evangelion",
-      "Persona 5",
-      "QUEEN’S BLADE -VANQUISHED QUEENS-",
-      "STEINS;GATE",
-      "Senran Kagura",
-      "The Seven Deadly Sins",
-      "Toaru Kagaku no Railgun T",
-      "とある魔術の禁書目録",
-      "宇崎ちゃんは遊びたい!",
-      "ANGEL",
-      "Ace Attorney",
-      "Aho-girl",
-      "CHAINSAW MAN",
-      "DAN DA DAN",
-      "DEATH NOTE",
-      "Dragon Quest: Dai no Daiboken",
-      "Fire Force",
-      "High School D×D",
-      "Honkai: Star Rail",
-      "My Dress-Up Darling",
-      "OVERLORD",
-      "PRINCESS CONNECT! Re:Dive",
-      "Prison Schoo",
-      "Rascal Does Not Dream of Bunny Girl Senpai",
-      "STRIKE THE BLOOD",
-      "Shin Megami Tensei: Persona4",
-      "Shokugeki no Soma",
-      "The Testament of Sister New Devil",
-      "Watamote: No Matter How I Look at It, It`s You Guys` Fault I`m Not Popular!",
-      "みずいろ",
-      "涼宮ハルヒの憂鬱"
-    ],
-    "seriesTags": {
-      "AKAME GA KILL!": "アカメが斬る!",
-      "ANGEL": "アンヘル",
-      "Ace Attorney": "逆転裁判",
-      "Aho-girl": "アホガール",
-      "Azur Lane": "アズールレーン",
-      "BLEACH": "ブリーチ",
-      "Bakemonogatari": "化物語",
-      "Blue Archive": "ブルーアーカイブ",
-      "CHAINSAW MAN": "チェンソーマン",
-      "DAN DA DAN": "ダンダダン",
-      "DARLING in the FRANXX": "DARLINGintheFRANXX",
-      "DEATH NOTE": "デスノート",
-      "Dagashi Kashi": "だがしかし",
-      "Demon Slayer: Kimetsu no Yaiba": "鬼滅の刃",
-      "Dragon Quest: Dai no Daiboken": "ドラゴンクエスト",
-      "FAIRY TAIL": "フェアリーテイル",
-      "FINAL FANTASY": "ファイナルファンタジー",
-      "Fate/Apocrypha": "Fate/Apocrypha",
-      "Fate/Grand Order": "FGO",
-      "Fate/Grand Order -First Order-": "Fate/GrandOrder",
-      "Fate/stay night": "Fate/staynight",
-      "Fire Emblem": "ファイアーエムブレム",
-      "Fire Force": "炎炎ノ消防隊",
-      "Genshin Impact": "原神",
-      "HAIKYU": "ハイキュー!!",
-      "High School D×D": "ハイスクールD×D",
-      "Honkai: Star Rail": "崩壊スターレイル",
-      "ICE": "氷",
-      "K-ON!": "K-on",
-      "KonoSuba: God's Blessing on this Wonderful World!": "このすば",
-      "Love Live ! School idol project": "ラブライブ!",
-      "Love Live! Sunshine!!": "ラブライブ!サンシャイン!!",
-      "MY HERO ACADEMIA": "僕のヒーローアカデミア",
-      "My Dress-Up Darling": "その着せ替え人形は恋をする",
-      "Naruto": "NARUTO",
-      "Neon Genesis Evangelion": "新世纪福音战士",
-      "ONE PIECE": "ワンピース",
-      "OVERLORD": "オーバーロード",
-      "One Punch Man": "ワンパンマン",
-      "PRINCESS CONNECT! Re:Dive": "プリンセスコネクト!Re:Dive",
-      "Persona": "ペルソナ",
-      "Persona 5": "ペルソナ5",
-      "Pokemon": "ポケモン",
-      "Prison Schoo": "PrisonSchool",
-      "QUEEN’S BLADE -VANQUISHED QUEENS-": "クイーンズブレイド",
-      "Rascal Does Not Dream of Bunny Girl Senpai": "青春ブタ野郎はバニーガール先輩の夢を見ない",
-      "Re: ZERO -Starting Life in Another World-": "リゼロ",
-      "SPY×FAMILY": "SPY×FAMILY",
-      "STEINS;GATE": "シュタインズ・ゲート",
-      "STRIKE THE BLOOD": "ストライク・ザ・ブラッド",
-      "SWORD ART ONLINE": "ソードアート・オンライン",
-      "Sailor Moon": "セーラームーン",
-      "Senran Kagura": "閃乱カグラ",
-      "Shin Megami Tensei: Persona4": "ペルソナ4",
-      "Shokugeki no Soma": "食戟のソーマ",
-      "The Seven Deadly Sins": "七つの大罪",
-      "The Testament of Sister New Devil": "新妹魔王の契約者",
-      "Toaru Kagaku no Railgun": "とある科学の超電磁砲",
-      "Toaru Kagaku no Railgun T": "とある科学の超電磁砲T",
-      "VTubers": "VTuber",
-      "Watamote: No Matter How I Look at It, It`s You Guys` Fault I`m Not Popular!": "私がモテないのはどう考えてもお前らが悪い!",
-      "とある魔術の禁書目録": "とある魔術の禁書目録",
-      "みずいろ": "水色",
-      "宇崎ちゃんは遊びたい!": "宇崎ちゃんは遊びたい!",
-      "捏造トラップ -NTR-": "NTR",
-      "涼宮ハルヒの憂鬱": "涼宮ハルヒの憂鬱"
-    },
-    "characters": [
-      "YuRi",
-      "Yaoyorozu, Momo",
-      "Uraraka, Ochako",
-      "Jirou, Kyouka",
-      "Fairy Tail",
-      "Nami",
-      "Misaka, Mikoto",
-      "Shirai, Kuroko",
-      "Shokuhou, Misaki",
-      "Altria Pendragon (Fate/stay night)",
-      "Saten, Ruiko",
-      "Hyuuga, Hinata",
-      "Shihouin, Yoruichi",
-      "Erza Scarlet",
-      "Izayoi, Sakuya",
-      "Asui, Tsuyu",
-      "Nico, Robin",
-      "Boa, Hancock",
-      "Lucy Heartfilia",
-      "Doll",
-      "KizunaAI",
-      "輝夜月",
-      "Inoue, Orihime",
-      "Tsukino, Usagi",
-      "Haruno, Sakura",
-      "Yamanaka, Ino",
-      "Kana, Alberona",
-      "Chocolate",
-      "Megumin",
-      "Ashido, Mina",
-      "先生 (Love Live! Sunshine!!)",
-      "Sakuya (SWORD ART ONLINE)",
-      "Cana Alberona",
-      "ice",
-      "Lisa",
-      "Saber",
-      "Matsumoto, Rangiku",
-      "Toosaka, Rin",
-      "Medusa",
-      "Yuki, Asuna",
-      "Harley Quinn",
-      "Yoru, Buraia",
-      "Mei (Toaru Kagaku no Railgun T)"
-    ],
-    "characterTags": {
-      "Altria Pendragon (Fate/stay night)": "アルトリア・ペンドラゴン",
-      "Ashido, Mina": "芦戸三奈",
-      "Asui, Tsuyu": "蛙吹梅雨",
-      "Boa, Hancock": "ボア・ハンコック",
-      "Cana Alberona": "カナ・アルベローナ",
-      "Chocolate": "チョコレート",
-      "Doll": "人形",
-      "Erza Scarlet": "エルザ・スカーレット",
-      "Fairy Tail": "フェアリーテイル",
-      "Harley Quinn": "HarleyQuinn",
-      "Haruno, Sakura": "春野サクラ",
-      "Hyuuga, Hinata": "日向ヒナタ",
-      "Inoue, Orihime": "井上織姫",
-      "Izayoi, Sakuya": "十六夜咲夜",
-      "Jirou, Kyouka": "耳郎響香",
-      "Kana, Alberona": "カナ・アルベローナ",
-      "KizunaAI": "キズナアイ",
-      "Lisa": "リサ",
-      "Lucy Heartfilia": "ルーシィ・ハートフィリア",
-      "Matsumoto, Rangiku": "松本乱菊",
-      "Medusa": "Medusa",
-      "Megumin": "めぐみん",
-      "Mei (Toaru Kagaku no Railgun T)": "Mei",
-      "Misaka, Mikoto": "御坂美琴",
-      "Nami": "ナミ",
-      "Nico, Robin": "ニコ・ロビン",
-      "Saber": "セイバー",
-      "Sakuya (SWORD ART ONLINE)": "Sakuya",
-      "Saten, Ruiko": "佐天涙子",
-      "Shihouin, Yoruichi": "四楓院夜一",
-      "Shirai, Kuroko": "白井黒子",
-      "Shokuhou, Misaki": "食蜂操祈",
-      "Toosaka, Rin": "遠坂凛",
-      "Tsukino, Usagi": "セーラームーン",
-      "Uraraka, Ochako": "麗日お茶子",
-      "Yamanaka, Ino": "山中いの",
-      "Yaoyorozu, Momo": "八百万百",
-      "Yoru, Buraia": "ヨル・フォージャー",
-      "YuRi": "百合",
-      "Yuki, Asuna": "アスナ",
-      "ice": "氷",
-      "先生 (Love Live! Sunshine!!)": "先生",
-      "輝夜月": "輝夜月"
-    },
-    "isRecommended": false,
-    "inSceneArchive": true,
-    "makesScenes": true,
-    "favorited": 251,
-    "icon": "https://pawchive.pw/icons/patreon/35701000",
-    "banner": "https://pawchive.pw/banners/patreon/35701000",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/12548877",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "https://pawchive.pw/patreon/user/35701000",
       "bepis": "",
       "koikatsucards": ""
     }
@@ -106037,6 +106095,60 @@
     }
   },
   {
+    "id": 1592,
+    "name": "mu",
+    "telegram": [
+      "#MuraraMusisi"
+    ],
+    "aliases": [],
+    "series": [
+      "Fate/Grand Order -First Order-",
+      "Fate/Grand Order",
+      "GRANBLUE FANTASY The Animation",
+      "SSSS.GRIDMAN",
+      "The Legend of Heroes: Trails through Daybreak",
+      "VALKYRIA CHRONICLES",
+      "Jujutsu Kaisen"
+    ],
+    "seriesTags": {
+      "Fate/Grand Order": "FGO",
+      "Fate/Grand Order -First Order-": "Fate/GrandOrder",
+      "GRANBLUE FANTASY The Animation": "グランブルーファンタジー",
+      "Jujutsu Kaisen": "呪術廻戦",
+      "SSSS.GRIDMAN": "SSSS.GRIDMAN",
+      "The Legend of Heroes: Trails through Daybreak": "黎の軌跡",
+      "VALKYRIA CHRONICLES": "戦場のヴァルキュリア"
+    },
+    "characters": [
+      "Mizuki, Shiranui",
+      "Selvaria Bles",
+      "Akiyama, rinko"
+    ],
+    "characterTags": {
+      "Akiyama, rinko": "秋山凜子",
+      "Mizuki, Shiranui": "水城不知火",
+      "Selvaria Bles": "セルベリア・ブレス"
+    },
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 76,
+    "icon": "https://pawchive.pw/icons/patreon/33144217",
+    "banner": "https://pawchive.pw/banners/patreon/33144217",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/36429435",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "https://pawchive.pw/patreon/user/33144217",
+      "bepis": "",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 1591,
     "name": "Albyon",
     "telegram": [],
@@ -106086,58 +106198,6 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/patreon/user/19603352",
-      "bepis": "",
-      "koikatsucards": ""
-    }
-  },
-  {
-    "id": 1592,
-    "name": "mu",
-    "telegram": [],
-    "aliases": [],
-    "series": [
-      "Fate/Grand Order -First Order-",
-      "Fate/Grand Order",
-      "GRANBLUE FANTASY The Animation",
-      "SSSS.GRIDMAN",
-      "The Legend of Heroes: Trails through Daybreak",
-      "VALKYRIA CHRONICLES",
-      "Jujutsu Kaisen"
-    ],
-    "seriesTags": {
-      "Fate/Grand Order": "FGO",
-      "Fate/Grand Order -First Order-": "Fate/GrandOrder",
-      "GRANBLUE FANTASY The Animation": "グランブルーファンタジー",
-      "Jujutsu Kaisen": "呪術廻戦",
-      "SSSS.GRIDMAN": "SSSS.GRIDMAN",
-      "The Legend of Heroes: Trails through Daybreak": "黎の軌跡",
-      "VALKYRIA CHRONICLES": "戦場のヴァルキュリア"
-    },
-    "characters": [
-      "Mizuki, Shiranui",
-      "Selvaria Bles",
-      "Akiyama, rinko"
-    ],
-    "characterTags": {
-      "Akiyama, rinko": "秋山凜子",
-      "Mizuki, Shiranui": "水城不知火",
-      "Selvaria Bles": "セルベリア・ブレス"
-    },
-    "isRecommended": false,
-    "inSceneArchive": false,
-    "makesScenes": false,
-    "favorited": 76,
-    "icon": "https://pawchive.pw/icons/patreon/33144217",
-    "banner": "https://pawchive.pw/banners/patreon/33144217",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/36429435",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "https://pawchive.pw/patreon/user/33144217",
       "bepis": "",
       "koikatsucards": ""
     }
@@ -113998,7 +114058,7 @@
       "Asobi ni Ikuyo: Bombshells from the Sky": "あそびにいくヨ",
       "Azur Lane": "アズールレーン",
       "BEELZEBUB": "べるぜバブ",
-      "BERSERK": "Berserk",
+      "BERSERK": "ベルセルク",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
       "BLEACH": "BLEACH",
@@ -130616,52 +130676,6 @@
     }
   },
   {
-    "id": 205,
-    "name": "David",
-    "telegram": [],
-    "aliases": [],
-    "series": [
-      "Xenoblade Chronicles 2",
-      "The Legend of Heroes: Trails through Daybreak",
-      "Fleet Girls Collection KanColle Animation Sequence",
-      "SWORD ART ONLINE",
-      "Saenai heroine no sodate kata."
-    ],
-    "seriesTags": {
-      "Fleet Girls Collection KanColle Animation Sequence": "艦隊これくしょん",
-      "SWORD ART ONLINE": "SAO",
-      "Saenai heroine no sodate kata.": "冴えない彼女の育てかた",
-      "The Legend of Heroes: Trails through Daybreak": "黎の軌跡",
-      "Xenoblade Chronicles 2": "ゼノブレイド2"
-    },
-    "characters": [
-      "Pyra",
-      "Agnès Claudel"
-    ],
-    "characterTags": {
-      "Agnès Claudel": "アニエス・クローデル",
-      "Pyra": "Pyra"
-    },
-    "isRecommended": false,
-    "inSceneArchive": false,
-    "makesScenes": true,
-    "favorited": 10,
-    "icon": "https://pawchive.pw/icons/patreon/71719364",
-    "banner": "https://pawchive.pw/banners/patreon/71719364",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/1222158",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "https://pawchive.pw/patreon/user/71719364",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=David",
-      "koikatsucards": ""
-    }
-  },
-  {
     "id": 965,
     "name": "ko",
     "telegram": [],
@@ -130800,6 +130814,52 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/patreon/user/57064480",
+      "bepis": "",
+      "koikatsucards": ""
+    }
+  },
+  {
+    "id": 205,
+    "name": "David",
+    "telegram": [],
+    "aliases": [],
+    "series": [
+      "Xenoblade Chronicles 2",
+      "The Legend of Heroes: Trails through Daybreak",
+      "Fleet Girls Collection KanColle Animation Sequence",
+      "SWORD ART ONLINE",
+      "Saenai heroine no sodate kata."
+    ],
+    "seriesTags": {
+      "Fleet Girls Collection KanColle Animation Sequence": "艦隊これくしょん",
+      "SWORD ART ONLINE": "SAO",
+      "Saenai heroine no sodate kata.": "冴えない彼女の育てかた",
+      "The Legend of Heroes: Trails through Daybreak": "黎の軌跡",
+      "Xenoblade Chronicles 2": "ゼノブレイド2"
+    },
+    "characters": [
+      "Pyra",
+      "Agnès Claudel"
+    ],
+    "characterTags": {
+      "Agnès Claudel": "アニエス・クローデル",
+      "Pyra": "Pyra"
+    },
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": true,
+    "favorited": 10,
+    "icon": "https://pawchive.pw/icons/patreon/71719364",
+    "banner": "https://pawchive.pw/banners/patreon/71719364",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/1222158",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "https://pawchive.pw/patreon/user/71719364",
       "bepis": "",
       "koikatsucards": ""
     }
@@ -138040,62 +138100,6 @@
       "pawchive": "",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=DEF",
       "koikatsucards": "https://koikatsucards.com/search?author=author-def"
-    }
-  },
-  {
-    "id": 2259,
-    "name": "ErosEnro",
-    "telegram": [],
-    "aliases": [
-      "Eros"
-    ],
-    "series": [
-      "Honkai: Star Rail",
-      "Genshin Impact",
-      "VTubers",
-      "Blue Archive",
-      "Wuthering Waves",
-      "Zenless Zone Zero",
-      "Azur Lane",
-      "Comic Girls",
-      "Kaguya-sama: Love Is War",
-      "Umamusume: Pretty Derby"
-    ],
-    "seriesTags": {
-      "Azur Lane": "アズールレーン",
-      "Blue Archive": "ブルーアーカイブ",
-      "Comic Girls": "こみっくがーるず",
-      "Genshin Impact": "原神",
-      "Honkai: Star Rail": "崩壊スターレイル",
-      "Kaguya-sama: Love Is War": "かぐや様は告らせたい",
-      "Umamusume: Pretty Derby": "ウマ娘プリティーダービー",
-      "VTubers": "VTuber",
-      "Wuthering Waves": "鸣潮",
-      "Zenless Zone Zero": "ゼンレスゾーンゼロ"
-    },
-    "characters": [
-      "Huohuo"
-    ],
-    "characterTags": {
-      "Huohuo": "フォフォ"
-    },
-    "isRecommended": true,
-    "inSceneArchive": true,
-    "makesScenes": true,
-    "favorited": 0,
-    "icon": "https://i.pximg.net/user-profile/img/2024/04/25/04/06/39/25805264_c37fcdb46c143aa228f05e6a5bf7440e_170.jpg",
-    "banner": "",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/28009976",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "https://buzzheavier.com/58by93o53s8u",
-        "fileditch": ""
-      },
-      "pawchive": "",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Eros",
-      "koikatsucards": "https://koikatsucards.com/search?author=author-eros"
     }
   },
   {
@@ -163324,60 +163328,6 @@
     }
   },
   {
-    "id": 824,
-    "name": "Kiro",
-    "telegram": [],
-    "aliases": [],
-    "series": [
-      "Blue Archive",
-      "Blue Archive The Animation",
-      "Azur Lane",
-      "Chiikawa",
-      "_summer",
-      "【Oshi No Ko】",
-      "ゲッターロボ"
-    ],
-    "seriesTags": {
-      "Azur Lane": "アズールレーン",
-      "Blue Archive": "ブルーアーカイブ",
-      "Blue Archive The Animation": "ブルアカ",
-      "Chiikawa": "ちいかわ",
-      "_summer": "夏",
-      "【Oshi No Ko】": "推しの子",
-      "ゲッターロボ": "ゲッターロボ"
-    },
-    "characters": [
-      "Tendou, Aris",
-      "Ogata, Kanna",
-      "Asuma, Toki",
-      "Sorasaki, Hina (Blue Archive The Animation)"
-    ],
-    "characterTags": {
-      "Asuma, Toki": "飛鳥馬トキ",
-      "Ogata, Kanna": "尾刃カンナ",
-      "Sorasaki, Hina (Blue Archive The Animation)": "空崎ヒナ",
-      "Tendou, Aris": "天童アリス"
-    },
-    "isRecommended": false,
-    "inSceneArchive": true,
-    "makesScenes": true,
-    "favorited": 0,
-    "icon": "https://i.pximg.net/user-profile/img/2022/12/31/04/51/19/23810817_f64e3979c5af42e2cd40db88f666d782_170.gif",
-    "banner": "",
-    "links": {
-      "pixiv": "https://www.pixiv.net/users/20135006",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Kiro",
-      "koikatsucards": ""
-    }
-  },
-  {
     "id": 2690,
     "name": "Kiwi-kun",
     "telegram": [],
@@ -169762,36 +169712,6 @@
     }
   },
   {
-    "id": 2797,
-    "name": "murara",
-    "telegram": [
-      "#MuraraMusisi"
-    ],
-    "aliases": [
-      "musisi",
-      "MuraraMusisi"
-    ],
-    "series": [],
-    "isRecommended": false,
-    "inSceneArchive": false,
-    "makesScenes": false,
-    "favorited": 0,
-    "icon": "",
-    "banner": "",
-    "links": {
-      "pixiv": "",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=murara",
-      "koikatsucards": ""
-    }
-  },
-  {
     "id": 2798,
     "name": "MussoFusso",
     "telegram": [
@@ -170925,35 +170845,6 @@
     }
   },
   {
-    "id": 2814,
-    "name": "nemu",
-    "telegram": [
-      "#nemuvsp"
-    ],
-    "aliases": [
-      "nemuvsp"
-    ],
-    "series": [],
-    "isRecommended": false,
-    "inSceneArchive": false,
-    "makesScenes": false,
-    "favorited": 0,
-    "icon": "",
-    "banner": "",
-    "links": {
-      "pixiv": "",
-      "download": {
-        "mega": "",
-        "drive": "",
-        "buzzheavier": "",
-        "fileditch": ""
-      },
-      "pawchive": "",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=nemu",
-      "koikatsucards": ""
-    }
-  },
-  {
     "id": 2815,
     "name": "Nerdyfur64",
     "telegram": [],
@@ -171041,7 +170932,6 @@
     "id": 2818,
     "name": "Newbie",
     "telegram": [
-      "#mmmmm",
       "#NewBie"
     ],
     "aliases": [],
@@ -188808,7 +188698,7 @@
     ],
     "seriesTags": {
       "Another": "Another",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "Berserk",
       "Blue Archive": "ブルーアーカイブ",
       "Blue Archive The Animation": "ブルアカ",
       "CHAINSAW MAN": "チェンソーマン",
@@ -330622,7 +330512,7 @@
       "Action Taimanin": "アクション対魔忍",
       "Asura": "アスラ",
       "Azur Lane": "アズールレーン",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "BLACK CAT": "ブラックキャット",
       "BLACK CLOVER": "ブラッククローバー",
       "BLEACH": "BLEACH",
@@ -383813,6 +383703,60 @@
       },
       "pawchive": "",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Kirlia",
+      "koikatsucards": ""
+    }
+  },
+  {
+    "id": 824,
+    "name": "Kiro",
+    "telegram": [],
+    "aliases": [],
+    "series": [
+      "Blue Archive",
+      "Blue Archive The Animation",
+      "Azur Lane",
+      "Chiikawa",
+      "_summer",
+      "【Oshi No Ko】",
+      "ゲッターロボ"
+    ],
+    "seriesTags": {
+      "Azur Lane": "アズールレーン",
+      "Blue Archive": "ブルーアーカイブ",
+      "Blue Archive The Animation": "ブルアカ",
+      "Chiikawa": "ちいかわ",
+      "_summer": "夏",
+      "【Oshi No Ko】": "推しの子",
+      "ゲッターロボ": "ゲッターロボ"
+    },
+    "characters": [
+      "Tendou, Aris",
+      "Ogata, Kanna",
+      "Asuma, Toki",
+      "Sorasaki, Hina (Blue Archive The Animation)"
+    ],
+    "characterTags": {
+      "Asuma, Toki": "飛鳥馬トキ",
+      "Ogata, Kanna": "尾刃カンナ",
+      "Sorasaki, Hina (Blue Archive The Animation)": "空崎ヒナ",
+      "Tendou, Aris": "天童アリス"
+    },
+    "isRecommended": false,
+    "inSceneArchive": true,
+    "makesScenes": true,
+    "favorited": 0,
+    "icon": "https://i.pximg.net/user-profile/img/2022/12/31/04/51/19/23810817_f64e3979c5af42e2cd40db88f666d782_170.gif",
+    "banner": "",
+    "links": {
+      "pixiv": "https://www.pixiv.net/users/20135006",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "",
       "koikatsucards": ""
     }
   },
@@ -448324,6 +448268,34 @@
     }
   },
   {
+    "id": 2797,
+    "name": "murara",
+    "telegram": [],
+    "aliases": [
+      "musisi",
+      "MuraraMusisi"
+    ],
+    "series": [],
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "",
+    "banner": "",
+    "links": {
+      "pixiv": "",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=murara",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 10621,
     "name": "Murasaki-02",
     "telegram": [],
@@ -455787,6 +455759,33 @@
       },
       "pawchive": "",
       "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=NemNgu",
+      "koikatsucards": ""
+    }
+  },
+  {
+    "id": 2814,
+    "name": "nemu",
+    "telegram": [],
+    "aliases": [
+      "nemuvsp"
+    ],
+    "series": [],
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "",
+    "banner": "",
+    "links": {
+      "pixiv": "",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=nemu",
       "koikatsucards": ""
     }
   },

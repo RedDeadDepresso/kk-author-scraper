@@ -1,5 +1,5 @@
 {
-  "next": 19745,
+  "next": 19750,
   "authors": [
     {
       "id": 1,
@@ -1317,13 +1317,13 @@
     {
       "id": 205,
       "anchors": [
-        "bepis:david",
         "pixiv:1222158"
       ]
     },
     {
       "id": 206,
       "anchors": [
+        "bepis:david",
         "pixiv:35907235"
       ]
     },
@@ -5084,13 +5084,6 @@
       ]
     },
     {
-      "id": 805,
-      "anchors": [
-        "bepis:owl",
-        "kc:author-owl"
-      ]
-    },
-    {
       "id": 806,
       "anchors": [
         "pixiv:20641842"
@@ -5206,7 +5199,6 @@
     {
       "id": 824,
       "anchors": [
-        "bepis:kiro",
         "pixiv:20135006"
       ]
     },
@@ -6612,6 +6604,7 @@
     {
       "id": 1047,
       "anchors": [
+        "bepis:kiro",
         "pixiv:12548877"
       ]
     },
@@ -120011,20 +120004,32 @@
       ]
     },
     {
-      "id": 19743,
-      "anchors": [
-        "bepis:nightowlzzz",
-        "pixiv:107782781"
-      ]
-    },
-    {
       "id": 19744,
       "anchors": [
         "pixiv:131406515"
       ]
+    },
+    {
+      "id": 19748,
+      "anchors": [
+        "bepis:owl",
+        "kc:author-owl"
+      ]
+    },
+    {
+      "id": 19749,
+      "anchors": [
+        "bepis:nightowlzzz",
+        "pixiv:107782781"
+      ]
     }
   ],
   "merged": {
-    "803": 805
+    "19743": 19748,
+    "19745": 19748,
+    "19746": 19748,
+    "19747": 19748,
+    "803": 19748,
+    "805": 19748
   }
 }
