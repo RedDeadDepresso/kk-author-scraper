@@ -21,9 +21,11 @@ func TestResolve(t *testing.T) {
 	}
 	ix := buildIndex(cs)
 
-	// id match on fanbox, patreon found by the fanbox creator's name, patreon wins on favorited
+	// id match on fanbox, patreon found only by the fanbox creator's name: fanbox wins although
+	// the patreon creator has more favorites
 	r := ix.resolve([]string{"100"}, []string{"Alucid"}, nil)
-	if r == nil || r.Service != "patreon" || r.ID != "9" || len(r.Candidates) != 2 {
+	if r == nil || r.Service != "fanbox" || r.ID != "100" || r.Match != "id" || len(r.Candidates) != 2 ||
+		r.Candidates[0].ID != "100" || r.Candidates[1].ID != "9" {
 		t.Fatalf("%+v", r)
 	}
 	// fanbox wins when it has more favorites; id match shields against a same-service name match
@@ -156,5 +158,31 @@ func TestRealLinkCoverage(t *testing.T) {
 	t.Logf("%d authors have fanbox/patreon links; %d resolved to a pawchive creator", withHandles, matched)
 	if withHandles == 0 || matched == 0 {
 		t.Fatal("expected matches")
+	}
+}
+
+func TestResolveFanboxBeatsPatreonByName(t *testing.T) {
+	cs := []Creator{
+		{ID: "100", Name: "Alucid", PublicID: "alucid", Service: "fanbox", Favorited: 50},
+		{ID: "9", Name: "Alucid", PublicID: "alucid_art", Service: "patreon", Favorited: 900},
+	}
+	ix := buildIndex(cs)
+
+	// fanbox found by a profile link, patreon only by name: fanbox wins
+	r := ix.resolve([]string{"100"}, []string{"Alucid"}, creatorHandles([]string{"https://alucid.fanbox.cc/"}))
+	if r == nil || r.Service != "fanbox" || r.ID != "100" {
+		t.Fatalf("%+v", r)
+	}
+
+	// patreon found by a link too (not by name): favorited still decides, patreon wins
+	r = ix.resolve([]string{"100"}, []string{"Alucid"}, creatorHandles([]string{"https://alucid.fanbox.cc/", "https://www.patreon.com/alucid_art"}))
+	if r == nil || r.Service != "patreon" || r.ID != "9" || r.Match != "link" {
+		t.Fatalf("%+v", r)
+	}
+
+	// no fanbox id/link match: the name-matched patreon creator is kept
+	r = ix.resolve([]string{"555"}, []string{"Alucid"}, nil)
+	if r == nil || r.Service != "patreon" || r.ID != "9" {
+		t.Fatalf("%+v", r)
 	}
 }

@@ -294,6 +294,19 @@ func (ix *creatorIndex) resolve(ids, names []string, handles []Handle) *Pawchive
 		return a.c.ID < b.c.ID
 	})
 
+	// A patreon creator that was only found by name never beats a fanbox creator that was found
+	// by id or link, whatever their favorited counts: that fanbox match is firm evidence, the
+	// patreon one a guess. The fanbox creator then leads the candidates.
+	if first := list[0]; first.c.Service == "patreon" && first.match == "name" {
+		for i, c := range list {
+			if c.c.Service == "fanbox" && (c.match == "id" || c.match == "link") {
+				copy(list[1:i+1], list[:i])
+				list[0] = c
+				break
+			}
+		}
+	}
+
 	best := list[0]
 	res := &PawchiveMatch{
 		Service:   best.c.Service,
