@@ -26,7 +26,7 @@ func TestTelegramApply(t *testing.T) {
 	tags := filepath.Join(dir, "tags.json")
 	ov := filepath.Join(dir, "ov.json")
 	os.WriteFile(tags, []byte(`[{"source":"a","tags":["Haku","As@hi","shared"]},{"source":"b","tags":["#kard","wrong","HAKU"]}]`), 0o644)
-	os.WriteFile(ov, []byte(`{"Kardia": {"telegram": "#kard"}, "Wrongly": {"telegram": ""}, "Both": {"telegram": ["#Haku", "kard"]}}`), 0o644)
+	os.WriteFile(ov, []byte(`{"101": {"name": "Kardia", "telegram": "#kard"}, "102": {"name": "Wrongly", "telegram": ""}, "103": {"telegram": ["#Haku", "kard"]}}`), 0o644)
 	o, err := loadOverrides(ov)
 	if err != nil {
 		t.Fatal(err)
@@ -41,10 +41,10 @@ func TestTelegramApply(t *testing.T) {
 		{Name: "Someone", Aliases: []string{"Haku"}}, // alias of an already name-matched tag: skipped
 		{Name: "A", Aliases: []string{"shared"}},     // two rows share this alias: ambiguous
 		{Name: "B", Aliases: []string{"shared"}},
-		{Name: "Kardia"},                            // override
-		{Name: "Wrongly", Aliases: []string{"wrong"}}, // override "" suppresses the link
+		{Name: "Kardia", Links: AuthorLinks{Pixiv: pixivBase + "/users/101"}},                            // override
+		{Name: "Wrongly", Aliases: []string{"wrong"}, Links: AuthorLinks{Pixiv: pixivBase + "/users/102"}}, // override "" suppresses the link
 		{Name: "Solo", Aliases: []string{"nothing"}},
-		{Name: "Both"},                                        // a list override gives several hashtags
+		{Name: "Both", Links: AuthorLinks{Pixiv: pixivBase + "/users/1"}, pixivIDs: []string{"103"}}, // a list override (on its second account) gives several hashtags
 		{Name: "Multi", Aliases: []string{"Ashi2", "wrongish"}}, // unused aliases: no link
 	}
 	if n := tt.apply(rows); n != 4 {

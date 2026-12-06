@@ -24,57 +24,60 @@ func TestLoadOverrides(t *testing.T) {
 	}
 
 	o, err := loadOverrides(writeOverrides(t, `{
-		"A": {"telegram": "#Tag", "pawchive": "https://pawchive.pw/fanbox/user/1"},
-		"B": {"telegram": ["x", "#y", ""], "pawchive": ""},
-		"C": {"telegram": ""},
-		"D": {"telegram": []},
-		"E": {"pawchive": "patreon/2"},
-		"F": {}
+		"1": {"name": "A", "telegram": "#Tag", "pawchive": "https://pawchive.pw/fanbox/user/1"},
+		"2": {"telegram": ["x", "#y", ""], "pawchive": ""},
+		"3": {"telegram": ""},
+		"4": {"telegram": []},
+		"5": {"name": "E", "pawchive": "patreon/2"},
+		"6": {}
 	}`))
 	if err != nil {
 		t.Fatal(err)
 	}
-	if got := o.Telegram["A"]; len(got) != 1 || got[0] != "Tag" {
-		t.Errorf("A telegram = %v", got)
+	if got := o.Telegram["1"]; len(got) != 1 || got[0] != "Tag" {
+		t.Errorf("1 telegram = %v", got)
 	}
-	if got := o.Telegram["B"]; len(got) != 2 || got[0] != "x" || got[1] != "y" {
-		t.Errorf("B telegram = %v", got)
+	if got := o.Telegram["2"]; len(got) != 2 || got[0] != "x" || got[1] != "y" {
+		t.Errorf("2 telegram = %v", got)
 	}
-	for _, n := range []string{"C", "D"} { // given and empty: the author gets none
+	for _, n := range []string{"3", "4"} { // given and empty: the author gets none
 		if got, ok := o.Telegram[n]; !ok || len(got) != 0 {
 			t.Errorf("%s telegram = %v %v", n, got, ok)
 		}
 	}
-	for _, n := range []string{"E", "F"} { // not given: left to the automatic matching
+	for _, n := range []string{"5", "6"} { // not given: left to the automatic matching
 		if _, ok := o.Telegram[n]; ok {
 			t.Errorf("%s must have no telegram override", n)
 		}
 	}
-	if _, ok := o.Pawchive["F"]; ok {
-		t.Error("F must have no pawchive override")
+	if _, ok := o.Pawchive["6"]; ok {
+		t.Error("6 must have no pawchive override")
 	}
-	if p := o.Pawchive["A"]; p.None || p.Service != "fanbox" || p.ID != "1" {
-		t.Errorf("A pawchive = %+v", p)
+	if p := o.Pawchive["1"]; p.None || p.Service != "fanbox" || p.ID != "1" {
+		t.Errorf("1 pawchive = %+v", p)
 	}
-	if !o.Pawchive["B"].None {
-		t.Errorf("B pawchive = %+v", o.Pawchive["B"])
+	if !o.Pawchive["2"].None {
+		t.Errorf("2 pawchive = %+v", o.Pawchive["2"])
 	}
-	if p := o.Pawchive["E"]; p.Service != "patreon" || p.ID != "2" {
-		t.Errorf("E pawchive = %+v", p)
+	if p := o.Pawchive["5"]; p.Service != "patreon" || p.ID != "2" {
+		t.Errorf("5 pawchive = %+v", p)
 	}
-	if _, ok := o.Pawchive["C"]; ok {
-		t.Error("C must have no pawchive override")
+	if _, ok := o.Pawchive["3"]; ok {
+		t.Error("3 must have no pawchive override")
 	}
-	if o.count() != 4+3 { // telegram: A B C D, pawchive: A B E
+	if o.count() != 4+3 { // telegram: 1 2 3 4, pawchive: 1 2 5
 		t.Errorf("count = %d", o.count())
 	}
 }
 
 func TestLoadOverridesRejectsMistakes(t *testing.T) {
 	for name, content := range map[string]string{
-		"unknown field":   `{"A": {"telegran": "x"}}`,
-		"bad creator":     `{"A": {"pawchive": "nonsense"}}`,
-		"old flat format": `{"A": "#tag"}`,
+		"unknown field":   `{"1": {"telegran": "x"}}`,
+		"bad creator":     `{"1": {"pawchive": "nonsense"}}`,
+		"old flat format": `{"1": "#tag"}`,
+		"name as key":     `{"Some Author": {"pawchive": ""}}`,
+		"url as key":      `{"https://www.pixiv.net/users/1": {"pawchive": ""}}`,
+		"id twice":        `{"1": {}, " 1": {}}`,
 		"not an object":   `[1]`,
 		"broken json":     `{"A": `,
 	} {

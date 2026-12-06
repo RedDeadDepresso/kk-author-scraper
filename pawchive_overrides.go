@@ -1,21 +1,22 @@
 package main
 
 // Manual pawchive matches, for the authors where the automatic one is wrong. They are the
-// "pawchive" field of config/overrides.json (see overrides.go), keyed by the exact name of a row
-// of authors.json:
+// "pawchive" field of config/overrides.json (see overrides.go), keyed by the pixiv user id of the
+// author ("name" is only there for readability):
 //
-//	"Some Author":  { "pawchive": "https://pawchive.pw/fanbox/user/123456" }
-//	"Other Author": { "pawchive": "patreon/987654" }
-//	"Wrong Match":  { "pawchive": "" }
+//	"123456": { "name": "Some Author",  "pawchive": "https://pawchive.pw/fanbox/user/123456" }
+//	"987654": { "name": "Other Author", "pawchive": "patreon/987654" }
+//	"555":    { "name": "Wrong Match",   "pawchive": "" }
 //
 // A creator (a pawchive URL, or "<service>/<id>") replaces the automatic match, an empty value
 // removes it: the row then has no pawchive link, no favorited count and no pawchive icon or
 // banner (its icon is the pixiv one again). An override that names a creator the pawchive list
 // does not have is ignored with a warning.
 //
-// The overrides apply to authors.json (the row with that exact name) and to mapping.json (the
-// koikatsucards authors of that row, the pixiv accounts of its authors and entry, and through
-// them the posts and the lookup file), where the match then says "match": "override".
+// The overrides apply to authors.json (the rows that have that pixiv account) and to mapping.json
+// (the pixiv account, the koikatsucards authors that have it and, through them, the posts and the
+// lookup file), where the match then says "match": "override". They are the one way to match a
+// fanbox creator whose id is not the pixiv user id.
 
 import (
 	"fmt"
@@ -78,76 +79,40 @@ func (ix *creatorIndex) overrideMatch(ov pawchiveOverride) (*PawchiveMatch, bool
 	}, true
 }
 
-// pawchiveOverrideTargets finds what the overrides apply to in the mapping: the koikatsucards
-// authors whose authors.json row (or own) name is the key, and the pixiv accounts of those
-// authors and of the authors.json entries with that name. When two overrides reach the same
-// target, the first name in alphabetical order wins.
-func (m *Mapping) pawchiveOverrideTargets(overrides pawchiveOverrides, fileIdx *authorIndex) (bySlug map[string]pawchiveOverride, byID map[string]pawchiveOverride) {
+// pawchiveOverrideTargets finds what the overrides apply to in the mapping: the pixiv account
+// whose id is the key, and the koikatsucards authors that have that account. When two overrides
+// reach the same author (it has several accounts), the lowest id wins.
+func (m *Mapping) pawchiveOverrideTargets(overrides pawchiveOverrides) (bySlug map[string]pawchiveOverride, byID map[string]pawchiveOverride) {
 	bySlug, byID = map[string]pawchiveOverride{}, map[string]pawchiveOverride{}
 	if len(overrides) == 0 {
 		return
 	}
-	names := make([]string, 0, len(overrides))
-	for n := range overrides {
-		names = append(names, n)
+	ids := make([]string, 0, len(overrides))
+	for id := range overrides {
+		ids = append(ids, id)
 	}
-	sort.Strings(names)
-
-	rowName := map[string]string{} // slug -> name of its row in authors.json
+	sort.Strings(ids)
+	for _, id := range ids {
+		byID[id] = overrides[id]
+	}
 	for slug, au := range m.Authors {
-		rowName[slug] = au.Name
-		if fileIdx != nil {
-			if e, _ := fileIdx.find(au.Name); e != nil && e.Name != "" {
-				rowName[slug] = e.Name
-			}
-		}
-	}
-	slugs := make([]string, 0, len(m.Authors))
-	for slug := range m.Authors {
-		slugs = append(slugs, slug)
-	}
-	sort.Strings(slugs)
-
-	for _, name := range names {
-		ov := overrides[name]
-		for _, slug := range slugs {
-			au := m.Authors[slug]
-			if rowName[slug] != name && au.Name != name {
-				continue
-			}
-			if _, taken := bySlug[slug]; !taken {
-				bySlug[slug] = ov
-			}
-			for _, id := range au.PixivUserIDs {
-				if _, taken := byID[id]; !taken {
-					byID[id] = ov
-				}
-			}
-		}
-		if fileIdx != nil {
-			for _, e := range fileIdx.entries {
-				if e.Name != name {
-					continue
-				}
-				ids := pixivAccountIDs(e.Links)
-				for _, id := range ids {
-					if _, taken := byID[id]; !taken {
-						byID[id] = ov
-					}
-				}
+		for _, id := range ids { // sorted: the lowest id wins
+			if containsString(au.PixivUserIDs, id) {
+				bySlug[slug] = overrides[id]
+				break
 			}
 		}
 	}
 	return
 }
 
-// applyPawchiveOverrides replaces the pawchive match of the rows that have an override (by exact
-// name). icon gives the pixiv icon of a pixiv account id, for a row that loses its pawchive icon.
+// applyPawchiveOverrides replaces the pawchive match of the rows that have an override (by the
+// pixiv user id of one of their accounts). icon gives the pixiv icon of a pixiv account id, for a row that loses its pawchive icon.
 // Returns how many rows were changed.
 func (a *App) applyPawchiveOverrides(rows []AuthorRow, icon func(userID string) string) int {
 	n := 0
 	for i := range rows {
-		ov, ok := a.pawOverrides[rows[i].Name]
+		ov, ok := rowOverride(&rows[i], a.pawOverrides)
 		if !ok {
 			continue
 		}

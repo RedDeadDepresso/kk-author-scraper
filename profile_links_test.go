@@ -59,19 +59,29 @@ func TestProfileFromBody(t *testing.T) {
 	}
 }
 
-// A fanbox link on the profile beats a creator that only shares the pixiv name.
+// The links on the profile find the patreon page; a fanbox link (or a same-name fanbox creator)
+// whose id is not the pixiv user id is not matched at all.
 func TestApplyPawchiveUsesProfileLinks(t *testing.T) {
 	m := &Mapping{}
 	m.init()
 	m.PixivUsers["9"] = &PixivUser{ID: "9", URL: pixivBase + "/users/9", Name: "Fake"}
 	m.PixivProfiles["9"] = &PixivProfile{Links: []ProfileLink{{URL: "https://realname.fanbox.cc/", Source: "comment"}, {URL: "https://patreon.com/patname", Source: "comment"}}}
 	m.applyPawchive([]Creator{
-		{ID: "111", Name: "Somebody", PublicID: "realname", Service: "fanbox", Favorited: 5},
-		{ID: "333", Name: "Fake", Service: "fanbox", Favorited: 50}, // same name, wrong person
+		{ID: "111", Name: "Somebody", PublicID: "realname", Service: "fanbox", Favorited: 5}, // linked, but its id is not 9
+		{ID: "333", Name: "Fake", Service: "fanbox", Favorited: 50},                         // same name, wrong person
 		{ID: "222", Name: "Other", PublicID: "patname", Service: "patreon", Favorited: 3},
 	})
 	p := m.PixivUsers["9"].Pawchive
-	if p == nil || p.ID != "111" || p.Match != "link" || len(p.Candidates) != 2 {
+	if p == nil || p.ID != "222" || p.Match != "link" || len(p.Candidates) != 1 {
+		t.Fatalf("%+v", p)
+	}
+
+	// the fanbox creator whose id is the pixiv user id is matched, and its link is not needed
+	m.applyPawchive([]Creator{
+		{ID: "9", Name: "Somebody", PublicID: "realname", Service: "fanbox", Favorited: 5},
+		{ID: "222", Name: "Other", PublicID: "patname", Service: "patreon", Favorited: 3},
+	})
+	if p = m.PixivUsers["9"].Pawchive; p == nil || p.ID != "9" || p.Match != "id" || len(p.Candidates) != 2 {
 		t.Fatalf("%+v", p)
 	}
 }

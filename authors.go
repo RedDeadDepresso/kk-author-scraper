@@ -94,6 +94,31 @@ type AuthorRow struct {
 	Icon           string            `json:"icon"`
 	Banner         string            `json:"banner"`
 	Links          AuthorLinks       `json:"links"`
+
+	// pixivIDs are all the pixiv accounts of the author, for the manual overrides (which are
+	// keyed by pixiv user id); Links.Pixiv is only the primary one. Not written to the file.
+	pixivIDs []string
+}
+
+// accountIDs lists the pixiv user ids of the row: the primary account first, then the others.
+func (r *AuthorRow) accountIDs() []string {
+	ids := pixivAccountIDs([]string{r.Links.Pixiv})
+	for _, id := range r.pixivIDs {
+		ids = addUnique(ids, id)
+	}
+	return ids
+}
+
+// rowOverride returns the entry of an overrides map (keyed by pixiv user id) that belongs to the
+// row: the one of its first account that has one.
+func rowOverride[T any](r *AuthorRow, overrides map[string]T) (T, bool) {
+	for _, id := range r.accountIDs() {
+		if v, ok := overrides[id]; ok {
+			return v, true
+		}
+	}
+	var zero T
+	return zero, false
 }
 
 // ---------------------------------------------------------------------------
@@ -637,6 +662,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 				profileIDs = addUnique(profileIDs, id)
 			}
 		}
+		row.pixivIDs = profileIDs
 		row.Links.Download.Mega, row.Links.Download.Drive = m.profileFileLinks(profileIDs)
 
 		makesScenes, dl, ok := src.find(lookupNames...)
@@ -799,6 +825,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 				entryLinks = append(entryLinks, e.Links...)
 			}
 			if len(ids) > 0 {
+				row.pixivIDs = ids
 				row.Links.Pixiv = pixivBase + "/users/" + ids[0]
 				row.Links.Download.Mega, row.Links.Download.Drive = m.profileFileLinks(ids)
 				row.Icon = icon(ids[0])
@@ -850,7 +877,7 @@ func (a *App) buildAuthorRows(ctx context.Context, src *authorSources, lookupIco
 			if shared {
 				continue
 			}
-			row := AuthorRow{Name: e.Name, Aliases: []string{}, Series: []string{}}
+			row := AuthorRow{Name: e.Name, Aliases: []string{}, Series: []string{}, pixivIDs: ids}
 			aliases := newAliasSet(e.Name)
 			for _, al := range e.Aliases {
 				aliases.add(al)

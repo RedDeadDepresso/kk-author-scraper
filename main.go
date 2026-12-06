@@ -819,7 +819,7 @@ func run() (err error) {
 	sourceMaxAge := flag.Duration("source-max-age", 24*time.Hour, "re-download names.json and the rentry page when older than this")
 	pixivIcons := flag.Bool("pixiv-icons", true, "look up pixiv profile icons for authors without a pawchive account")
 	tgTags := flag.String("telegram-tags", "", "JSON file with the channel's hashtags, [{\"source\": \"\", \"tags\": [\"\"]}] (default <config>/telegram_tags.json)")
-	overridesPath := flag.String("overrides", "", `manual corrections by authors.json row name: {"name": {"telegram": ..., "pawchive": ...}} (default <config>/overrides.json)`)
+	overridesPath := flag.String("overrides", "", `manual corrections by pixiv user id: {"<id>": {"name": "(for readability)", "telegram": ..., "pawchive": ...}} (default <config>/overrides.json)`)
 	kknowURL := flag.String("kknow-search", kknowSearchURL, "kknow.cc search whose posts are read for pixiv user links (only its query and ordering are used)")
 	kknowPages := flag.Int("kknow-max-pages", 30, "most result pages read per kknow.cc search")
 	kknowDelay := flag.Duration("kknow-delay", 1500*time.Millisecond, "pause between requests to kknow.cc")

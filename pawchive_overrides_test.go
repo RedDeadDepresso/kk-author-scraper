@@ -46,7 +46,7 @@ func TestApplyPawchiveOverrides(t *testing.T) {
 	}
 
 	// removed
-	a.pawOverrides = pawchiveOverrides{"Foo": {None: true}}
+	a.pawOverrides = pawchiveOverrides{"123": {None: true}}
 	a.profileCache["123"] = ProfileEntry{Available: true, Name: "Foo", Image: "https://img/foo.png", Profile: true}
 	r := find("Foo")
 	if r.Links.Pawchive != "" || r.Favorited != 0 || r.Banner != "" || r.Icon != "https://img/foo.png" {
@@ -54,16 +54,17 @@ func TestApplyPawchiveOverrides(t *testing.T) {
 	}
 
 	// replaced
-	a.pawOverrides = pawchiveOverrides{"Foo": {Service: "patreon", ID: "777"}}
+	a.pawOverrides = pawchiveOverrides{"123": {Service: "patreon", ID: "777"}}
 	r = find("Foo")
 	if r.Links.Pawchive != "https://pawchive.pw/patreon/user/777" || r.Favorited != 3 || r.Icon != pawchiveIcon("patreon", "777") || r.Banner != pawchiveBanner("patreon", "777") {
 		t.Errorf("override with a creator: %+v", r)
 	}
 
-	// a creator that does not exist is ignored; the name must match exactly
-	a.pawOverrides = pawchiveOverrides{"Foo": {Service: "patreon", ID: "404"}, "foo": {None: true}}
+	// a creator that does not exist is ignored; an override of another pixiv account (or a
+	// name instead of an id) does not touch the row
+	a.pawOverrides = pawchiveOverrides{"123": {Service: "patreon", ID: "404"}, "124": {None: true}, "Foo": {None: true}}
 	if r = find("Foo"); r.Links.Pawchive != "https://pawchive.pw/fanbox/user/123" {
-		t.Errorf("unknown creator / inexact name must not change the row: %+v", r)
+		t.Errorf("unknown creator / other account must not change the row: %+v", r)
 	}
 }
 
@@ -91,23 +92,21 @@ func TestPawchiveOverridesInMappingAndLookup(t *testing.T) {
 	}
 
 	m := newMapping()
-	m.applyPawchiveWith(creators, nil, nil)
+	m.applyPawchiveWith(creators, nil)
 	if p := lookupPaw(m); p == nil || p.ID != "123" || m.Authors["foo"].Pawchive.Match != "id" {
 		t.Fatalf("automatic match missing: %+v", p)
 	}
 
-	// removed (the key is the author's own name)
+	// removed (the key is the pixiv user id)
 	m = newMapping()
-	m.applyPawchiveWith(creators, pawchiveOverrides{"Foo": {None: true}}, nil)
+	m.applyPawchiveWith(creators, pawchiveOverrides{"123": {None: true}})
 	if m.Authors["foo"].Pawchive != nil || m.PixivUsers["123"].Pawchive != nil || lookupPaw(m) != nil || len(m.PawchiveUsers) != 0 || m.Posts["1"].PawchiveURL != "" {
 		t.Errorf("override with no creator left a match: %+v %+v %v", m.Authors["foo"].Pawchive, m.PixivUsers["123"].Pawchive, m.PawchiveUsers)
 	}
 
-	// replaced, with the key being the authors.json row name of the author
+	// replaced
 	m = newMapping()
-	idx := newAuthorIndex()
-	idx.add(&fileAuthor{Name: "Foo Renamed", Aliases: []string{"Foo"}})
-	m.applyPawchiveWith(creators, pawchiveOverrides{"Foo Renamed": {Service: "patreon", ID: "777"}}, idx)
+	m.applyPawchiveWith(creators, pawchiveOverrides{"123": {Service: "patreon", ID: "777"}})
 	au := m.Authors["foo"].Pawchive
 	if au == nil || au.ID != "777" || au.Match != "override" || au.Favorited != 3 || len(au.Candidates) != 1 {
 		t.Fatalf("author = %+v", au)
@@ -122,19 +121,24 @@ func TestPawchiveOverridesInMappingAndLookup(t *testing.T) {
 		t.Errorf("reverse index = %+v", m.PawchiveUsers)
 	}
 
-	// an authors.json entry that is not a koikatsucards author: its pixiv account is overridden
+	// the override of another pixiv account, or one keyed by a name, changes nothing
+	m = newMapping()
+	m.applyPawchiveWith(creators, pawchiveOverrides{"124": {None: true}, "Foo": {None: true}})
+	if m.Authors["foo"].Pawchive == nil || m.PixivUsers["123"].Pawchive == nil {
+		t.Errorf("override of another account removed the match: %+v", m.Authors["foo"].Pawchive)
+	}
+
+	// an account that is not a koikatsucards author's is overridden too
 	m = newMapping()
 	m.Authors = map[string]*Author{}
-	idx = newAuthorIndex()
-	idx.add(&fileAuthor{Name: "FileOnly", Links: []string{pixivBase + "/users/123"}})
-	m.applyPawchiveWith(creators, pawchiveOverrides{"FileOnly": {None: true}}, idx)
+	m.applyPawchiveWith(creators, pawchiveOverrides{"123": {None: true}})
 	if m.PixivUsers["123"].Pawchive != nil {
-		t.Errorf("account of an authors.json entry not overridden: %+v", m.PixivUsers["123"].Pawchive)
+		t.Errorf("account not overridden: %+v", m.PixivUsers["123"].Pawchive)
 	}
 
 	// an unknown creator keeps the automatic match
 	m = newMapping()
-	m.applyPawchiveWith(creators, pawchiveOverrides{"Foo": {Service: "patreon", ID: "404"}}, nil)
+	m.applyPawchiveWith(creators, pawchiveOverrides{"123": {Service: "patreon", ID: "404"}})
 	if m.Authors["foo"].Pawchive == nil || m.Authors["foo"].Pawchive.ID != "123" {
 		t.Errorf("unknown creator: %+v", m.Authors["foo"].Pawchive)
 	}

@@ -318,17 +318,17 @@ func (ix *creatorIndex) resolve(ids, names []string, handles []Handle) *Pawchive
 // ---------------------------------------------------------------------------
 
 func (m *Mapping) applyPawchive(creators []Creator) (authors, users int) {
-	return m.applyPawchiveWith(creators, nil, nil)
+	return m.applyPawchiveWith(creators, nil)
 }
 
-// applyPawchiveWith is applyPawchive with the manual overrides of overrides.json (by
-// authors.json row name; fileIdx tells the row name of an author and the accounts of an
-// entry). An override replaces the automatic match of the authors and pixiv accounts of its
-// row, or removes it, so mapping.json, the posts and the lookup file agree with authors.json.
-func (m *Mapping) applyPawchiveWith(creators []Creator, overrides pawchiveOverrides, fileIdx *authorIndex) (authors, users int) {
+// applyPawchiveWith is applyPawchive with the manual overrides of overrides.json (by pixiv user
+// id). An override replaces the automatic match of its pixiv account and of the authors that
+// have that account, or removes it, so mapping.json, the posts and the lookup file agree with
+// authors.json.
+func (m *Mapping) applyPawchiveWith(creators []Creator, overrides pawchiveOverrides) (authors, users int) {
 	ix := buildIndex(creators)
 	m.PawchiveUsers = map[string]*PawchiveUser{}
-	bySlug, byID := m.pawchiveOverrideTargets(overrides, fileIdx)
+	bySlug, byID := m.pawchiveOverrideTargets(overrides)
 	warned := map[string]bool{}
 	override := func(ov pawchiveOverride, auto *PawchiveMatch) *PawchiveMatch {
 		if ov.None {
@@ -423,7 +423,7 @@ func (a *App) runPawchive(ctx context.Context, file, cachePath string, maxAge ti
 		return errors.New("pawchive creators list is empty")
 	}
 	a.pawIdx = buildIndex(creators) // also used for authors.json-only rows of the authors list
-	authors, users := a.mapping.applyPawchiveWith(creators, a.pawOverrides, a.fileIdx)
+	authors, users := a.mapping.applyPawchiveWith(creators, a.pawOverrides)
 	log.Printf("pawchive: %d creators indexed; matched %d/%d authors, %d/%d pixiv accounts",
 		len(creators), authors, len(a.mapping.Authors), users, len(a.mapping.PixivUsers))
 	return nil

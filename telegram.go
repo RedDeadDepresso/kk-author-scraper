@@ -42,7 +42,7 @@ func (l *TagList) UnmarshalJSON(b []byte) error {
 type telegramTags struct {
 	byNorm    map[string]string   // normalized hashtag -> hashtag as written (first one wins)
 	order     []string            // normalized hashtags in the order of the tags file (sources in file order)
-	overrides map[string][]string // exact author name -> extra hashtags (empty = never link this author)
+	overrides map[string][]string // pixiv user id -> extra hashtags (empty = never link this author)
 }
 
 func cleanHashtag(s string) string {
@@ -70,7 +70,7 @@ type tagSource struct {
 // loadTelegramTags reads a JSON file of the form [{"source": "...", "tags": ["..."]}].
 // The source is only for organizing the file. Tags are deduplicated across all sources
 // (case-insensitive, punctuation ignored; the first one wins) before they are used.
-// overrides are the manual hashtags by exact author name (see overrides.go; an empty list means
+// overrides are the manual hashtags by pixiv user id (see overrides.go; an empty list means
 // the author gets none). A missing tags file is not an error.
 func loadTelegramTags(tagsPath string, overrides map[string][]string) (*telegramTags, error) {
 	t := &telegramTags{byNorm: map[string]string{}, overrides: map[string][]string{}}
@@ -93,15 +93,15 @@ func loadTelegramTags(tagsPath string, overrides map[string][]string) (*telegram
 	} else if !os.IsNotExist(err) {
 		return nil, err
 	}
-	for name, tags := range overrides {
-		t.overrides[name] = tags
+	for id, tags := range overrides {
+		t.overrides[id] = tags
 	}
 	return t, nil
 }
 
 // apply sets Telegram (every hashtag of the author, each with its "#") on the rows and
 // returns how many rows got at least one. A row gets, in this order: the hashtags of its
-// manual override (by exact name; an empty override means the row gets none at all), the
+// manual override (by pixiv user id; an empty override means the row gets none at all), the
 // hashtag equal to its normalized name, and every hashtag equal to an alias that belongs to
 // exactly one row (and is not the name hashtag of another row).
 func (t *telegramTags) apply(rows []AuthorRow) int {
@@ -121,7 +121,7 @@ func (t *telegramTags) apply(rows []AuthorRow) int {
 	}
 	for i := range rows {
 		rows[i].Telegram = nil
-		if tags, ok := t.overrides[rows[i].Name]; ok {
+		if tags, ok := rowOverride(&rows[i], t.overrides); ok {
 			if len(tags) == 0 {
 				suppressed[i] = true
 				continue
