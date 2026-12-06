@@ -16560,7 +16560,7 @@
       "Arpeggio of Blue Steel -Ars Nova-": "蒼き鋼のアルペジオ",
       "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World": "転生貴族、鑑定スキルで成り上がる",
       "Azur Lane": "AzurLane",
-      "BERSERK": "berserk",
+      "BERSERK": "ベルセルク",
       "BLACK CAT": "BLACKCAT",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
@@ -61039,7 +61039,7 @@
     }
   },
   {
-    "id": 19755,
+    "id": 19757,
     "name": "Owl",
     "telegram": [
       "#Owl"
@@ -61237,7 +61237,7 @@
     }
   },
   {
-    "id": 19757,
+    "id": 19759,
     "name": "NightOwlZzz",
     "telegram": [],
     "aliases": [
@@ -114058,7 +114058,7 @@
       "Asobi ni Ikuyo: Bombshells from the Sky": "あそびにいくヨ",
       "Azur Lane": "アズールレーン",
       "BEELZEBUB": "べるぜバブ",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "Berserk",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
       "BLEACH": "BLEACH",
@@ -188539,7 +188539,7 @@
       "SWORD ART ONLINE": "ソードアート・オンライン",
       "Saint Cecilia and Pastor Lawrence": "白聖女と黒牧師",
       "Saving 80,000 Gold in Another World for my Retirement": "老後に備えて異世界で8万枚の金貨を貯めます",
-      "Sound!Euphonium": "響け!ユーフォニアム",
+      "Sound!Euphonium": "響け!ユーフォニアム2",
       "Sword Oratoria": "ソード・オラトリア",
       "TOOOOOO MANY LOSING HEROINES": "負けヒロインが多すぎる!",
       "That Time I Got Reincarnated as a Slime": "転生したらスライムだった件",
@@ -330542,7 +330542,7 @@
       "Action Taimanin": "アクション対魔忍",
       "Asura": "アスラ",
       "Azur Lane": "アズールレーン",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "BLACK CAT": "ブラックキャット",
       "BLACK CLOVER": "ブラッククローバー",
       "BLEACH": "BLEACH",
@@ -566217,6 +566217,31 @@
     }
   },
   {
+    "id": 19760,
+    "name": "TheBroGord",
+    "telegram": [],
+    "aliases": [],
+    "series": [],
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "",
+    "banner": "",
+    "links": {
+      "pixiv": "",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=TheBroGord",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 14000,
     "name": "TheCave2317",
     "telegram": [],
@@ -622393,7 +622418,7 @@
     "seriesTags": {
       "BanG Dream!": "バンドリ",
       "BanG Dream! It's MyGO!!!!!": "BanG_Dream!_It's_MyGO!!!!!",
-      "Sound!Euphonium": "響け!ユーフォニアム3",
+      "Sound!Euphonium": "響け!ユーフォニアム",
       "Umamusume: Pretty Derby": "ウマ娘プリティーダービー"
     },
     "isRecommended": false,

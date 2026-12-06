@@ -148,7 +148,7 @@ previous run (`thread` in `cache/pixiv/kknow_artworks.json`); `-full` starts at 
 `-kknow-thread-max-pages N`. `KKNOW_COOKIE` still applies.
 
 - Pixiv accounts are no longer taken from kknow.cc; only artworks are.
-- Artworks go to `cache/pixiv/kknow_artworks.json` (kknow post id -> artwork ids); posts without artworks are not stored.
+- Artworks go to `cache/pixiv/kknow_artworks.json` (kknow post id -> artwork ids); posts without artworks are not stored. A reply counts the artworks of the post it quotes (the request it answers); a quote inside that quote does not.
 - Matching to Telegram: a channel message is matched to its thread post by the post id at the top of the message
   (`p1850   92041`); a message without one is matched through its pixiv artwork ids when they all belong to a
   single thread post. The log reports how many posts with artworks have no Telegram message.
