@@ -9406,7 +9406,7 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/patreon/user/201302751",
-      "bepis": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Hotaru",
       "koikatsucards": ""
     }
   },
@@ -16560,7 +16560,7 @@
       "Arpeggio of Blue Steel -Ars Nova-": "蒼き鋼のアルペジオ",
       "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World": "転生貴族、鑑定スキルで成り上がる",
       "Azur Lane": "AzurLane",
-      "BERSERK": "berserk",
+      "BERSERK": "ベルセルク",
       "BLACK CAT": "BLACKCAT",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
@@ -29969,7 +29969,7 @@
         "fileditch": ""
       },
       "pawchive": "https://pawchive.pw/fanbox/user/66707615",
-      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=Hotaru",
+      "bepis": "",
       "koikatsucards": ""
     }
   },
@@ -61039,7 +61039,7 @@
     }
   },
   {
-    "id": 19748,
+    "id": 19749,
     "name": "Owl",
     "telegram": [
       "#Owl"
@@ -61237,7 +61237,7 @@
     }
   },
   {
-    "id": 19749,
+    "id": 19750,
     "name": "NightOwlZzz",
     "telegram": [],
     "aliases": [
@@ -114058,7 +114058,7 @@
       "Asobi ni Ikuyo: Bombshells from the Sky": "あそびにいくヨ",
       "Azur Lane": "アズールレーン",
       "BEELZEBUB": "べるぜバブ",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "Berserk",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
       "BLEACH": "BLEACH",
@@ -188539,7 +188539,7 @@
       "SWORD ART ONLINE": "ソードアート・オンライン",
       "Saint Cecilia and Pastor Lawrence": "白聖女と黒牧師",
       "Saving 80,000 Gold in Another World for my Retirement": "老後に備えて異世界で8万枚の金貨を貯めます",
-      "Sound!Euphonium": "響け!ユーフォニアム",
+      "Sound!Euphonium": "響け!ユーフォニアム2",
       "Sword Oratoria": "ソード・オラトリア",
       "TOOOOOO MANY LOSING HEROINES": "負けヒロインが多すぎる!",
       "That Time I Got Reincarnated as a Slime": "転生したらスライムだった件",
@@ -188698,7 +188698,7 @@
     ],
     "seriesTags": {
       "Another": "Another",
-      "BERSERK": "Berserk",
+      "BERSERK": "ベルセルク",
       "Blue Archive": "ブルーアーカイブ",
       "Blue Archive The Animation": "ブルアカ",
       "CHAINSAW MAN": "チェンソーマン",
@@ -429969,6 +429969,31 @@
     }
   },
   {
+    "id": 19751,
+    "name": "meowest",
+    "telegram": [],
+    "aliases": [],
+    "series": [],
+    "isRecommended": false,
+    "inSceneArchive": false,
+    "makesScenes": false,
+    "favorited": 0,
+    "icon": "",
+    "banner": "",
+    "links": {
+      "pixiv": "",
+      "download": {
+        "mega": "",
+        "drive": "",
+        "buzzheavier": "",
+        "fileditch": ""
+      },
+      "pawchive": "",
+      "bepis": "https://db.bepis.moe/koikatsu?cardAuthor=meowest",
+      "koikatsucards": ""
+    }
+  },
+  {
     "id": 10127,
     "name": "MeowMeow",
     "telegram": [],
@@ -551494,7 +551519,7 @@
       "ルリドラゴン"
     ],
     "seriesTags": {
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "CHAINSAW MAN": "chainsawman",
       "Fire Force": "Fireforce",
       "Komi Can't Communicate": "古見さんは、コミュ症です。",
