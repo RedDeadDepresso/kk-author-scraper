@@ -1,5 +1,5 @@
 {
-  "next": 19743,
+  "next": 19745,
   "authors": [
     {
       "id": 1,
@@ -4801,6 +4801,7 @@
     {
       "id": 759,
       "anchors": [
+        "bepis:siriusenjoliao",
         "pixiv:108039244"
       ]
     },
@@ -5077,13 +5078,6 @@
       ]
     },
     {
-      "id": 803,
-      "anchors": [
-        "bepis:owl",
-        "kc:author-owl"
-      ]
-    },
-    {
       "id": 804,
       "anchors": [
         "pixiv:22247447"
@@ -5092,8 +5086,8 @@
     {
       "id": 805,
       "anchors": [
-        "bepis:nightowlzzz",
-        "pixiv:107782781"
+        "bepis:owl",
+        "kc:author-owl"
       ]
     },
     {
@@ -120015,6 +120009,22 @@
       "anchors": [
         "name:transferee2353"
       ]
+    },
+    {
+      "id": 19743,
+      "anchors": [
+        "bepis:nightowlzzz",
+        "pixiv:107782781"
+      ]
+    },
+    {
+      "id": 19744,
+      "anchors": [
+        "pixiv:131406515"
+      ]
     }
-  ]
+  ],
+  "merged": {
+    "803": 805
+  }
 }

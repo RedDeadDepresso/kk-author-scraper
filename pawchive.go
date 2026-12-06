@@ -202,6 +202,11 @@ type cand struct {
 //     include the name and public_id of every id/link match, which is how a patreon page
 //     gets linked to a fanbox match and vice versa.
 //
+// A fanbox creator id IS the pixiv user id, so a fanbox creator is only ever matched to a pixiv
+// account whose id equals it: link and name matches on fanbox are dropped when the creator's id is
+// not one of the pixiv ids given (other services are not affected). Manual overrides
+// (overrides.json) are the one way around this.
+//
 // An id or link match is authoritative for its service, so name matches in that service
 // are ignored. The candidate with the highest favorited count wins; ties prefer
 // id, then link, then name.
@@ -210,7 +215,20 @@ func (ix *creatorIndex) resolve(ids, names []string, handles []Handle) *Pawchive
 	authoritative := map[string]bool{}
 	all := append([]string{}, names...)
 
+	pixivIDs := make(map[string]bool, len(ids))
+	for _, id := range ids {
+		pixivIDs[id] = true
+	}
+	// allowed reports whether c may be matched at all: fanbox creators need their id to be one
+	// of the pixiv user ids.
+	allowed := func(c *Creator) bool {
+		return c.Service != "fanbox" || pixivIDs[c.ID]
+	}
+
 	add := func(c *Creator, match string) {
+		if !allowed(c) {
+			return
+		}
 		if _, ok := found[c.key()]; ok {
 			return
 		}
@@ -243,7 +261,7 @@ func (ix *creatorIndex) resolve(ids, names []string, handles []Handle) *Pawchive
 			continue
 		}
 		for _, c := range ix.byName[norm] {
-			if authoritative[c.Service] {
+			if authoritative[c.Service] || !allowed(c) {
 				continue
 			}
 			if _, ok := found[c.key()]; ok {

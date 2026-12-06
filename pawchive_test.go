@@ -72,8 +72,9 @@ func TestResolveByLink(t *testing.T) {
 	}
 	ix := buildIndex(cs)
 	h := creatorHandles([]string{"https://hanamii.fanbox.cc/", "https://hanamii.gumroad.com/"})
-	r := ix.resolve(nil, []string{"Hanami"}, h)
-	// link match on fanbox shields the same-name fanbox namesake; patreon found via the fanbox creator's public_id
+	// the pixiv id equals the fanbox id (500): link match on fanbox shields the same-name fanbox
+	// namesake; patreon found via the fanbox creator's public_id
+	r := ix.resolve([]string{"500"}, []string{"Hanami"}, h)
 	if r == nil || r.Service != "patreon" || r.ID != "600" || len(r.Candidates) != 2 {
 		t.Fatalf("%+v", r)
 	}
@@ -85,6 +86,38 @@ func TestResolveByLink(t *testing.T) {
 	// id handle
 	r = ix.resolve(nil, nil, creatorHandles([]string{"https://www.patreon.com/u600"}))
 	if r == nil || r.ID != "600" || r.Match != "link" {
+		t.Fatalf("%+v", r)
+	}
+}
+
+// A fanbox creator id is the pixiv user id: with a different id it is never matched, whether by
+// link or by name. Other services are unaffected.
+func TestResolveFanboxNeedsSameID(t *testing.T) {
+	cs := []Creator{
+		{ID: "500", Name: "Hanami", PublicID: "hanamii", Service: "fanbox", Favorited: 40},
+		{ID: "601", Name: "Hanami", PublicID: "hanami_other", Service: "fanbox", Favorited: 9000},
+		{ID: "700", Name: "Hanami", PublicID: "hanami_p", Service: "patreon", Favorited: 5},
+	}
+	ix := buildIndex(cs)
+	h := creatorHandles([]string{"https://hanamii.fanbox.cc/"})
+
+	// pixiv id 999 != 500: neither the fanbox link nor the name may match a fanbox creator
+	r := ix.resolve([]string{"999"}, []string{"Hanami"}, h)
+	if r == nil || r.Service != "patreon" || r.ID != "700" || len(r.Candidates) != 1 {
+		t.Fatalf("%+v", r)
+	}
+	// no pixiv id at all: same
+	r = ix.resolve(nil, []string{"Hanami"}, h)
+	if r == nil || r.Service != "patreon" || len(r.Candidates) != 1 {
+		t.Fatalf("%+v", r)
+	}
+	// only fanbox creators around: no match
+	ix = buildIndex(cs[:2])
+	if r := ix.resolve([]string{"999"}, []string{"Hanami"}, h); r != nil {
+		t.Fatalf("%+v", r)
+	}
+	// same id: matches
+	if r := ix.resolve([]string{"601"}, []string{"Hanami"}, nil); r == nil || r.ID != "601" || r.Match != "id" {
 		t.Fatalf("%+v", r)
 	}
 }
