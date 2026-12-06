@@ -74,7 +74,9 @@ func parseKknowThreadPosts(doc *goquery.Document) []kknowThreadPost {
 			return
 		}
 		clone := body.Clone()
-		clone.Find("blockquote, .bbCodeBlock--quote").Remove() // somebody else's words
+		// A reply to a request shares the card for the pixiv artwork of the quoted post, so the
+		// links of a quote count. Quotes inside a quote are older replies of the chain: left out.
+		clone.Find("blockquote blockquote").Remove()
 		clone.Find("br").ReplaceWithHtml("\n")
 		p := kknowThreadPost{
 			ID:     kknowPostNumber(art.AttrOr("data-content", "")),
@@ -134,14 +136,16 @@ type kknowSeedFile struct {
 	} `json:"posts"`
 }
 
-// kknowSeedText drops the quoted lines ("> ...") of a kknow-scraper post: they are somebody
-// else's words.
+// kknowSeedText drops the quote lines of a kknow-scraper post that belong to quotes inside a
+// quote ("> > ..."): like in the live parse only the first level of quoting counts, the quoted
+// request of a reply.
 func kknowSeedText(content string) string {
 	var keep []string
 	for _, l := range strings.Split(content, "\n") {
-		if !strings.HasPrefix(strings.TrimSpace(l), ">") {
-			keep = append(keep, l)
+		if t := strings.TrimSpace(l); strings.HasPrefix(t, ">") && strings.HasPrefix(strings.TrimSpace(t[1:]), ">") {
+			continue
 		}
+		keep = append(keep, l)
 	}
 	return strings.Join(keep, "\n")
 }

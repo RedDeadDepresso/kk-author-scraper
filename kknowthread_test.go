@@ -1,6 +1,7 @@
 package main
 
 import (
+	"sort"
 	"strings"
 	"testing"
 
@@ -12,7 +13,8 @@ const kknowThreadPage = `<html><body>
 <article class="message message--post" data-author="alice" data-content="post-101">
  <div class="message-attribution-main"><time data-time="1700000000"></time></div>
  <article class="message-body"><div class="bbWrapper">
-  <blockquote class="bbCodeBlock--quote">https://www.pixiv.net/users/999</blockquote>
+  <blockquote class="bbCodeBlock--quote">anyone have <a href="https://www.pixiv.net/en/artworks/555">this</a>?
+   <blockquote class="bbCodeBlock--quote">https://www.pixiv.net/artworks/444</blockquote></blockquote>
   Thanks! <a href="https://www.pixiv.net/en/users/12345">artist</a><br>
   https://www.pixiv.net/artworks/777
  </div></article>
@@ -38,8 +40,11 @@ func TestParseKknowThreadPosts(t *testing.T) {
 	if p.ID != "101" || p.Author != "alice" || p.Time.Unix() != 1700000000 {
 		t.Errorf("post 1 = %+v", p)
 	}
-	if len(p.Artworks) != 1 || p.Artworks[0] != "777" {
-		t.Errorf("artworks = %v, want [777]", p.Artworks)
+	// its own artwork and the one of the quoted request, not the one of the quote inside the quote
+	got := append([]string(nil), p.Artworks...)
+	sort.Strings(got)
+	if strings.Join(got, ",") != "555,777" {
+		t.Errorf("artworks = %v, want [555 777]", p.Artworks)
 	}
 	if len(posts[1].Artworks) != 0 {
 		t.Errorf("post 2 should have no links: %+v", posts[1])
@@ -49,6 +54,14 @@ func TestParseKknowThreadPosts(t *testing.T) {
 func TestKknowThreadPageSuffix(t *testing.T) {
 	got := kknowPageSuffixRe.ReplaceAllString(kknowThreadDefaultURL+"/page-12", "")
 	if got != kknowThreadDefaultURL {
+		t.Errorf("got %q", got)
+	}
+}
+
+func TestKknowSeedTextKeepsFirstLevelQuote(t *testing.T) {
+	in := "> a said (post 1):\n> https://www.pixiv.net/artworks/1\n> > b said:\n> > https://www.pixiv.net/artworks/2\nthanks"
+	got := kknowSeedText(in)
+	if !strings.Contains(got, "artworks/1") || strings.Contains(got, "artworks/2") || !strings.Contains(got, "thanks") {
 		t.Errorf("got %q", got)
 	}
 }
