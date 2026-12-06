@@ -1,7 +1,7 @@
 {
   "window": {
     "from": "2026-09-08",
-    "page": 332
+    "page": 334
   },
   "canary": {
     "from": "2024-01-01",
@@ -5678,6 +5678,11 @@
       "name": "weeveeship",
       "artwork": "140348208",
       "found_at": "2026-12-04T12:00:06Z"
+    },
+    "115869952": {
+      "name": "2D Wonderbraves",
+      "artwork": "152924628",
+      "found_at": "2026-12-06T15:25:49Z"
     },
     "115909391": {
       "name": "Futrism",
