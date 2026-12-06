@@ -178,6 +178,8 @@ type kknowArtworkCache struct {
 	// run stops reading result pages there.
 	NewestPost *kknowMarker        `json:"newest_post,omitempty"`
 	Posts      map[string][]string `json:"posts"`
+	// Thread is where the card sharing thread scrape stopped (kknowthread.go).
+	Thread *kknowThreadState `json:"thread,omitempty"`
 }
 
 type kknowTgOptions struct {

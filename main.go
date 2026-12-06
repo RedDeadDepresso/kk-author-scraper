@@ -257,7 +257,7 @@ type App struct {
 	mappingPath string
 	authorPath  string
 	pixivPath   string
-	kknowPath   string
+	kknowPath   string      // only set by tests: the program no longer writes kknow.json
 	kknow       *KknowCache // pixiv accounts found on kknow.cc
 	searchPath  string
 	search      *SearchCache // pixiv accounts found through the artwork search (pixivsearch.go)
@@ -361,7 +361,6 @@ func (a *App) saveAll() error {
 		saveJSON(a.authorPath, a.authorCache),
 		saveJSON(a.pixivPath, a.pixivCache),
 		saveJSON(a.profilePath, a.profileCache),
-		a.saveKknow(),
 		a.saveSearch(),
 		a.saveTags(),
 	)
@@ -874,10 +873,7 @@ func run() (err error) {
 				Full:      *full,
 			})
 		}
-		ta := &App{kknow: &KknowCache{}, kknowPath: filepath.Join(*cacheDir, "pixiv", "kknow.json")}
-		if err := loadJSON(ta.kknowPath, ta.kknow); err != nil {
-			return err
-		}
+		ta := &App{}
 		err := ta.runKknowThread(tctx, kknowThreadOptions{
 			ThreadURL:     *kknowThread,
 			ArtworksCache: filepath.Join(*cacheDir, "pixiv", "kknow_artworks.json"),
@@ -886,7 +882,7 @@ func run() (err error) {
 			Full:          *full,
 			SeedPath:      *kknowSeed,
 		})
-		return errors.Join(err, ta.saveKknow())
+		return err
 	}
 	var lookupExtras []lookupExtra
 	{
@@ -958,7 +954,6 @@ func run() (err error) {
 		profilePath: filepath.Join(*cacheDir, "pixiv", "profiles.json"),
 		tagPath:     filepath.Join(*cacheDir, "pixiv", "tags.json"),
 		tagCache:    map[string]PixivTagsEntry{},
-		kknowPath:   filepath.Join(*cacheDir, "pixiv", "kknow.json"),
 		kknow:       &KknowCache{},
 		searchPath:  filepath.Join(*cacheDir, "pixiv", "search.json"),
 		search:      &SearchCache{},
@@ -973,7 +968,6 @@ func run() (err error) {
 		loadJSON(a.pixivPath, &a.pixivCache),
 		loadJSON(a.profilePath, &a.profileCache),
 		loadTagsFile(a.tagPath, &a.tagCache),
-		loadJSON(a.kknowPath, a.kknow),
 		loadJSON(a.searchPath, a.search),
 		loadJSON(*tgOut, a.tgPixiv),
 	); err != nil {
@@ -1258,7 +1252,8 @@ func main() {
 	}
 }
 
-// saveKknow writes cache/pixiv/kknow.json (nothing when the step never ran).
+// saveKknow writes the kknow account cache when kknowPath is set. The program itself leaves it
+// empty (pixiv accounts are no longer taken from kknow.cc), so no kknow.json is created.
 func (a *App) saveKknow() error {
 	if a.kknow == nil || a.kknowPath == "" {
 		return nil

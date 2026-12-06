@@ -7,7 +7,7 @@ package main
 //   - the pixiv artworks (pixiv.net/artworks/<id>), which go to cache/pixiv/kknow_artworks.json
 //     (kknow post id -> artwork ids) for the Telegram links of lookup.json (kknowtg.go).
 //
-// Incremental: the page the previous run ended on is kept in kknow.json ("thread") and the next
+// Incremental: the page the previous run ended on is kept in kknow_artworks.json ("thread") and the next
 // run starts one page before it (the last page may have been partial, and deleted posts shift
 // posts to earlier pages). -full starts at page 1 again.
 //
@@ -38,12 +38,22 @@ const kknowThreadDefaultURL = "https://kknow.cc/threads/illusion-koikatu-card-sh
 
 var kknowPageSuffixRe = regexp.MustCompile(`/page-\d+/?$`)
 
-// kknowThreadState is where the thread scrape stopped (part of cache/pixiv/kknow.json).
+// kknowStorePost keeps the artworks of a post in the cache. A post without artworks is not
+// stored (and dropped when an earlier run stored it as empty): the file only holds useful posts.
+func kknowStorePost(cache *kknowArtworkCache, id string, arts []string) {
+	if len(arts) == 0 {
+		delete(cache.Posts, id)
+		return
+	}
+	cache.Posts[id] = arts
+}
+
+// kknowThreadState is where the thread scrape stopped (part of cache/pixiv/kknow_artworks.json).
 type kknowThreadState struct {
 	URL        string `json:"url"`
 	LastPage   int    `json:"last_page"`
 	LastPostID int    `json:"last_post_id"`
-	Posts      int    `json:"posts"` // posts read so far (every run counts the ones it saw new)
+	Posts      int    `json:"posts"` // posts with artworks in the cache
 }
 
 // kknowThreadPost is one post of a thread page.
@@ -149,15 +159,15 @@ func (a *App) seedKknowThread(path string, cache *kknowArtworkCache) (int, error
 		return 0, fmt.Errorf("%s: %w", path, err)
 	}
 	base := kknowPageSuffixRe.ReplaceAllString(strings.TrimRight(f.ThreadURL, "/"), "")
-	if a.kknow.Thread == nil || a.kknow.Thread.URL != base {
-		a.kknow.Thread = &kknowThreadState{URL: base}
+	if cache.Thread == nil || cache.Thread.URL != base {
+		cache.Thread = &kknowThreadState{URL: base}
 	}
 	for _, p := range f.Posts {
 		id := strconv.Itoa(p.ID)
 		text := kknowSeedText(p.Content)
-		cache.Posts[id] = kknowPixivArtworks(text)
+		kknowStorePost(cache, id, kknowPixivArtworks(text))
 	}
-	st := a.kknow.Thread
+	st := cache.Thread
 	st.LastPage = max(st.LastPage, f.LastPage)
 	st.LastPostID = max(st.LastPostID, f.LastPostID)
 	return len(f.Posts), nil
@@ -167,18 +177,10 @@ func (a *App) seedKknowThread(path string, cache *kknowArtworkCache) (int, error
 // artworks of every post to the artwork cache file. On an error the progress made so far is
 // kept (the page counter only moves over pages that were read).
 func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
-	if a.kknow == nil {
-		a.kknow = &KknowCache{}
-	}
 	base := kknowPageSuffixRe.ReplaceAllString(strings.TrimRight(strings.TrimSpace(o.ThreadURL), "/"), "")
 	if u, err := url.Parse(base); err != nil || (u.Scheme != "http" && u.Scheme != "https") || u.Host == "" {
 		return fmt.Errorf("not a valid thread URL: %q", o.ThreadURL)
 	}
-	if a.kknow.Thread == nil || a.kknow.Thread.URL != base {
-		a.kknow.Thread = &kknowThreadState{URL: base} // another thread: start over
-	}
-	st := a.kknow.Thread
-
 	cache := &kknowArtworkCache{}
 	if err := loadJSON(o.ArtworksCache, cache); err != nil {
 		return fmt.Errorf("loading %s: %w", o.ArtworksCache, err)
@@ -186,16 +188,20 @@ func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
 	if cache.Posts == nil {
 		cache.Posts = map[string][]string{}
 	}
+	if cache.Thread == nil || cache.Thread.URL != base {
+		cache.Thread = &kknowThreadState{URL: base} // another thread: start over
+	}
+	st := cache.Thread
 
 	if o.SeedPath != "" && st.LastPage == 0 {
 		n, err := a.seedKknowThread(o.SeedPath, cache)
 		if err != nil {
 			return fmt.Errorf("seeding from %s: %w", o.SeedPath, err)
 		}
-		if a.kknow.Thread.URL != base {
-			return fmt.Errorf("%s belongs to %q, not %q", o.SeedPath, a.kknow.Thread.URL, base)
+		if cache.Thread.URL != base {
+			return fmt.Errorf("%s belongs to %q, not %q", o.SeedPath, cache.Thread.URL, base)
 		}
-		st = a.kknow.Thread
+		st = cache.Thread
 		log.Printf("kknow-thread: seeded %d posts from %s (last page %d)", n, o.SeedPath, st.LastPage)
 	}
 
@@ -234,10 +240,12 @@ func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
 			total = page
 		}
 		for _, p := range posts {
-			if _, ok := cache.Posts[p.ID]; !ok {
-				newPosts++
+			if len(p.Artworks) > 0 {
+				if _, ok := cache.Posts[p.ID]; !ok {
+					newPosts++
+				}
 			}
-			cache.Posts[p.ID] = p.Artworks
+			kknowStorePost(cache, p.ID, p.Artworks)
 			if n, _ := strconv.Atoi(p.ID); n > st.LastPostID {
 				st.LastPostID = n
 			}
@@ -247,7 +255,11 @@ func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
 		log.Printf("kknow-thread: page %d/%d: %d posts", page, total, len(posts))
 		if pages%25 == 0 { // keep the progress if the run is interrupted
 			_ = saveJSON(o.ArtworksCache, cache)
-			_ = a.saveKknow()
+		}
+	}
+	for id, arts := range cache.Posts { // empty entries left by earlier runs
+		if len(arts) == 0 {
+			delete(cache.Posts, id)
 		}
 	}
 	st.Posts = len(cache.Posts)
@@ -260,8 +272,8 @@ func (a *App) runKknowThread(ctx context.Context, o kknowThreadOptions) error {
 			withArt++
 		}
 	}
-	log.Printf("kknow-thread: %d pages read, %d new posts; %d posts in the cache, %d with artworks",
-		pages, newPosts, len(cache.Posts), withArt)
+	log.Printf("kknow-thread: %d pages read, %d new posts with artworks; %d posts with artworks in the cache",
+		pages, newPosts, withArt)
 	return runErr
 }
 

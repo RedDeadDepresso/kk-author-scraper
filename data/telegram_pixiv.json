@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:38:20Z",
+  "updated_at": "2026-12-06T05:57:36Z",
   "chats": {
     "c/2549022984": {
       "link": "https://t.me/c/2549022984",
@@ -8,7 +8,7 @@
       "order": 3,
       "last_message_id": 77771,
       "messages_scanned": 64239,
-      "updated_at": "2026-12-06T05:38:20Z"
+      "updated_at": "2026-12-06T05:57:36Z"
     },
     "koikatu_share": {
       "link": "https://t.me/koikatu_Share",
@@ -16,7 +16,7 @@
       "order": 2,
       "last_message_id": 18080,
       "messages_scanned": 2701,
-      "updated_at": "2026-12-06T05:38:19Z"
+      "updated_at": "2026-12-06T05:57:35Z"
     },
     "koikatunews": {
       "link": "https://t.me/Koikatunews",
@@ -24,7 +24,7 @@
       "order": 1,
       "last_message_id": 35822,
       "messages_scanned": 23322,
-      "updated_at": "2026-12-06T05:38:18Z"
+      "updated_at": "2026-12-06T05:57:34Z"
     }
   },
   "pixiv_users": {

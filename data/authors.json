@@ -16560,7 +16560,7 @@
       "Arpeggio of Blue Steel -Ars Nova-": "蒼き鋼のアルペジオ",
       "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World": "転生貴族、鑑定スキルで成り上がる",
       "Azur Lane": "AzurLane",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "berserk",
       "BLACK CAT": "BLACKCAT",
       "BLACK CLOVER": "ブラッククローバー",
       "BLACK LAGOON": "ブラックラグーン",
@@ -36007,7 +36007,7 @@
       "AIURA": "aiura",
       "AKAME GA KILL!": "アカメが斬る!",
       "Anohana: The Flower We Saw That Day": "あの花",
-      "BERSERK": "berserk",
+      "BERSERK": "ベルセルク",
       "BLACK CLOVER": "ブラッククローバー",
       "Bakugan Battle Brawlers": "爆丸",
       "CHAINSAW MAN": "电锯人",
@@ -61039,7 +61039,7 @@
     }
   },
   {
-    "id": 19749,
+    "id": 19753,
     "name": "Owl",
     "telegram": [
       "#Owl"
@@ -61237,7 +61237,7 @@
     }
   },
   {
-    "id": 19750,
+    "id": 19754,
     "name": "NightOwlZzz",
     "telegram": [],
     "aliases": [
@@ -188698,7 +188698,7 @@
     ],
     "seriesTags": {
       "Another": "Another",
-      "BERSERK": "ベルセルク",
+      "BERSERK": "Berserk",
       "Blue Archive": "ブルーアーカイブ",
       "Blue Archive The Animation": "ブルアカ",
       "CHAINSAW MAN": "チェンソーマン",
