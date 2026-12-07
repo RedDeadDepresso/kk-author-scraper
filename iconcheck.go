@@ -1,6 +1,8 @@
 package main
 
 // -check-pawchive-icons: verifies the pawchive creators that were matched by NAME only.
+// Every pixiv account (of the mapping and of authors.json) is matched again by name and by the
+// links on its profile; see iconCheckTargets for why the saved matches are not used.
 //
 // A name match is a guess. This command downloads the pawchive icon of every such creator and the
 // icon of the pixiv account it was matched to, and compares the two pictures. Creators whose
@@ -174,52 +176,73 @@ type iconTarget struct {
 	paw     *PawchiveMatch
 }
 
-// iconCheckTargets lists the pixiv accounts whose pawchive creator was chosen by name only:
-// the accounts of the mapping (whose matches applyPawchiveWith has just computed) and the
-// accounts that only have an entry in authors.json. Accounts with a manual pawchive override are
-// left out, they were decided by hand.
+// iconCheckTargets lists the pixiv accounts whose pawchive creator is matched by name only.
+//
+// The matches saved in mapping.json and authors.json cannot be used for this: authors.json
+// turns the pawchive link of a row into a fanbox/patreon link of that row (accountLinks), which
+// the next run reads as a "link" match, so a name match becomes a "link" match after one run.
+// The accounts are therefore matched again here, with the evidence that exists independently of
+// earlier runs: the names (pixiv profile, koikatsucards author, authors.json row and aliases)
+// and the links on the pixiv profile. Accounts that still end up with a name match are the
+// ones to verify. Accounts with a manual pawchive override are left out.
 func (a *App) iconCheckTargets() []iconTarget {
 	m := a.mapping
-	targets := map[string]iconTarget{}
-	for id, pu := range m.PixivUsers {
-		if _, ok := a.pawOverrides[id]; ok || pu.Pawchive == nil || pu.Pawchive.Match != "name" {
-			continue
+	profileName := func(id string) string {
+		if e, ok := a.profileCache[id]; ok && e.Available {
+			return e.Name
 		}
-		name := pu.Name
-		if name == "" {
-			for _, slug := range pu.AuthorSlugs {
-				if au := m.Authors[slug]; au != nil && au.Name != "" {
-					name = au.Name
-					break
+		return ""
+	}
+	targets := map[string]iconTarget{}
+	check := func(primary, display string, ids, names []string) {
+		for _, id := range ids {
+			if _, ok := a.pawOverrides[id]; ok {
+				return
+			}
+			names = append(names, profileName(id))
+		}
+		paw := a.pawIdx.resolve(ids, names, creatorHandles(m.profileLinkURLs(ids)))
+		if paw == nil || paw.Match != "name" {
+			return
+		}
+		if display == "" {
+			display = profileName(primary)
+		}
+		targets[primary] = iconTarget{pixivID: primary, name: display, paw: paw}
+	}
+
+	for id, pu := range m.PixivUsers {
+		names := []string{pu.Name}
+		display := pu.Name
+		for _, slug := range pu.AuthorSlugs {
+			if au := m.Authors[slug]; au != nil {
+				names = append(names, au.Name)
+				if display == "" {
+					display = au.Name
 				}
 			}
 		}
-		targets[id] = iconTarget{pixivID: id, name: name, paw: pu.Pawchive}
+		check(id, display, []string{id}, names)
 	}
-	if a.fileIdx != nil && a.pawIdx != nil {
+	if a.fileIdx != nil {
 		for _, e := range a.fileIdx.entries {
 			ids := pixivAccountIDs(e.Links)
 			if len(ids) == 0 || strings.TrimSpace(e.Name) == "" {
 				continue
 			}
-			skip := false
+			inMapping := false
 			for _, id := range ids {
-				if _, ok := a.pawOverrides[id]; ok || m.PixivUsers[id] != nil {
-					skip = true // decided by hand, or already checked through the mapping
+				if m.PixivUsers[id] != nil {
+					inMapping = true // already checked through the mapping
 				}
 			}
-			if skip {
+			if inMapping {
 				continue
 			}
-			names := append([]string{e.Name}, e.Aliases...)
-			links := append(append([]string{}, e.Links...), m.profileLinkURLs(ids)...)
-			paw := a.pawIdx.resolve(ids, names, creatorHandles(links))
-			if paw == nil || paw.Match != "name" {
+			if _, dup := targets[ids[0]]; dup {
 				continue
 			}
-			if _, dup := targets[ids[0]]; !dup {
-				targets[ids[0]] = iconTarget{pixivID: ids[0], name: strings.TrimSpace(e.Name), paw: paw}
-			}
+			check(ids[0], strings.TrimSpace(e.Name), ids, append([]string{e.Name}, e.Aliases...))
 		}
 	}
 	list := make([]iconTarget, 0, len(targets))
@@ -265,7 +288,6 @@ func (a *App) runIconCheck(ctx context.Context, creators []Creator, opts iconChe
 		return errors.New("pawchive creators list is empty")
 	}
 	a.pawIdx = buildIndex(creators)
-	a.mapping.applyPawchiveWith(creators, a.pawOverrides) // in memory only, nothing is saved
 
 	targets := a.iconCheckTargets()
 	log.Printf("icon check: %d creators matched by name only", len(targets))

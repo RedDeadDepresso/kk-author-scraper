@@ -1,4 +1,34 @@
 {
+  "101215452": {
+    "name": "Nights Empyrea",
+    "pixiv": "https://www.pixiv.net/users/101215452",
+    "pawchive": "https://pawchive.pw/patreon/user/121357839",
+    "check": "icons match: hash distance 3/64, color difference 15/441"
+  },
+  "106239484": {
+    "name": "Luminea",
+    "pixiv": "https://www.pixiv.net/users/106239484",
+    "pawchive": "https://pawchive.pw/patreon/user/129099973",
+    "check": "icons match: hash distance 0/64, color difference 24/441"
+  },
+  "108541464": {
+    "name": "HexMori",
+    "pixiv": "https://www.pixiv.net/users/108541464",
+    "pawchive": "https://pawchive.pw/patreon/user/170784097",
+    "check": "icons match: hash distance 4/64, color difference 4/441"
+  },
+  "109782444": {
+    "name": "hosinokabi",
+    "pixiv": "https://www.pixiv.net/users/109782444",
+    "pawchive": "https://pawchive.pw/patreon/user/25162370",
+    "check": "icons match: hash distance 2/64, color difference 4/441"
+  },
+  "113866881": {
+    "name": "秋月世光",
+    "pixiv": "https://www.pixiv.net/users/113866881",
+    "pawchive": "https://pawchive.pw/patreon/user/162624794",
+    "check": "icons match: hash distance 2/64, color difference 7/441"
+  },
   "117329039": {
     "name": "earthship",
     "pixiv": "https://www.pixiv.net/users/117329039",
@@ -11,17 +41,137 @@
     "pawchive": "https://pawchive.pw/patreon/user/73958347",
     "check": "icons match: hash distance 1/64, color difference 9/441"
   },
+  "122425323": {
+    "name": "ybb77",
+    "pixiv": "https://www.pixiv.net/users/122425323",
+    "pawchive": "https://pawchive.pw/patreon/user/110949277",
+    "check": "icons match: hash distance 3/64, color difference 4/441"
+  },
+  "124261389": {
+    "name": "rosira_",
+    "pixiv": "https://www.pixiv.net/users/124261389",
+    "pawchive": "https://pawchive.pw/patreon/user/217467112",
+    "check": "icons match: hash distance 2/64, color difference 20/441"
+  },
   "125177526": {
     "name": "Zholun",
     "pixiv": "https://www.pixiv.net/users/125177526",
     "pawchive": "https://pawchive.pw/patreon/user/208991337",
     "check": "icons match: hash distance 2/64, color difference 19/441"
   },
+  "128943891": {
+    "name": "AlyTG",
+    "pixiv": "https://www.pixiv.net/users/128943891",
+    "pawchive": "https://pawchive.pw/patreon/user/224567512",
+    "check": "icons match: hash distance 1/64, color difference 18/441"
+  },
+  "14288841": {
+    "name": "NegativeMeta",
+    "pixiv": "https://www.pixiv.net/users/14288841",
+    "pawchive": "https://pawchive.pw/patreon/user/101287653",
+    "check": "icons match: hash distance 2/64, color difference 5/441"
+  },
+  "15863879": {
+    "name": "STKadaChi",
+    "pixiv": "https://www.pixiv.net/users/15863879",
+    "pawchive": "https://pawchive.pw/patreon/user/132082430",
+    "check": "icons match: hash distance 0/64, color difference 18/441"
+  },
+  "16440527": {
+    "name": "lolinyan829",
+    "pixiv": "https://www.pixiv.net/users/16440527",
+    "pawchive": "https://pawchive.pw/patreon/user/42466993",
+    "check": "icons match: hash distance 2/64, color difference 2/441"
+  },
+  "17391911": {
+    "name": "wk117",
+    "pixiv": "https://www.pixiv.net/users/17391911",
+    "pawchive": "https://pawchive.pw/patreon/user/94471024",
+    "check": "icons match: hash distance 1/64, color difference 29/441"
+  },
+  "19771079": {
+    "name": "jajo14",
+    "pixiv": "https://www.pixiv.net/users/19771079",
+    "pawchive": "https://pawchive.pw/patreon/user/8101175",
+    "check": "icons match: hash distance 5/64, color difference 11/441"
+  },
+  "20008351": {
+    "name": "XXXcodedXXX",
+    "pixiv": "https://www.pixiv.net/users/20008351",
+    "pawchive": "https://pawchive.pw/patreon/user/8782247",
+    "check": "icons match: hash distance 2/64, color difference 23/441"
+  },
   "21201791": {
     "name": "萧寒清",
     "pixiv": "https://www.pixiv.net/users/21201791",
     "pawchive": "https://pawchive.pw/patreon/user/20317194",
     "check": "icons match: hash distance 0/64, color difference 13/441"
+  },
+  "21565641": {
+    "name": "MiyukinaGTS",
+    "pixiv": "https://www.pixiv.net/users/21565641",
+    "pawchive": "https://pawchive.pw/patreon/user/13156303",
+    "check": "icons match: hash distance 0/64, color difference 3/441"
+  },
+  "28508173": {
+    "name": "Yuri-Dom",
+    "pixiv": "https://www.pixiv.net/users/28508173",
+    "pawchive": "https://pawchive.pw/patreon/user/30430579",
+    "check": "icons match: hash distance 0/64, color difference 4/441"
+  },
+  "31654597": {
+    "name": "Krow Animation",
+    "pixiv": "https://www.pixiv.net/users/31654597",
+    "pawchive": "https://pawchive.pw/patreon/user/88453101",
+    "check": "icons match: hash distance 1/64, color difference 19/441"
+  },
+  "33173270": {
+    "name": "Morbite",
+    "pixiv": "https://www.pixiv.net/users/33173270",
+    "pawchive": "https://pawchive.pw/patreon/user/80322923",
+    "check": "icons match: hash distance 1/64, color difference 6/441"
+  },
+  "34971114": {
+    "name": "NEXT21",
+    "pixiv": "https://www.pixiv.net/users/34971114",
+    "pawchive": "https://pawchive.pw/patreon/user/16046194",
+    "check": "icons match: hash distance 9/64, color difference 21/441"
+  },
+  "36804297": {
+    "name": "Tibu234",
+    "pixiv": "https://www.pixiv.net/users/36804297",
+    "pawchive": "https://pawchive.pw/patreon/user/9236514",
+    "check": "icons match: hash distance 4/64, color difference 7/441"
+  },
+  "40726665": {
+    "name": "Groundage3D",
+    "pixiv": "https://www.pixiv.net/users/40726665",
+    "pawchive": "https://pawchive.pw/patreon/user/180243618",
+    "check": "icons match: hash distance 4/64, color difference 14/441"
+  },
+  "41139402": {
+    "name": "Upforkilling",
+    "pixiv": "https://www.pixiv.net/users/41139402",
+    "pawchive": "https://pawchive.pw/patreon/user/7941920",
+    "check": "icons match: hash distance 1/64, color difference 1/441"
+  },
+  "42533605": {
+    "name": "TigerCat",
+    "pixiv": "https://www.pixiv.net/users/42533605",
+    "pawchive": "https://pawchive.pw/patreon/user/138189111",
+    "check": "icons match: hash distance 3/64, color difference 2/441"
+  },
+  "43960712": {
+    "name": "ICHIMISO",
+    "pixiv": "https://www.pixiv.net/users/43960712",
+    "pawchive": "https://pawchive.pw/patreon/user/24502924",
+    "check": "icons match: hash distance 1/64, color difference 13/441"
+  },
+  "45198335": {
+    "name": "BooruGuru",
+    "pixiv": "https://www.pixiv.net/users/45198335",
+    "pawchive": "https://pawchive.pw/patreon/user/91355053",
+    "check": "icons match: hash distance 2/64, color difference 12/441"
   },
   "47039327": {
     "name": "hajx098",
@@ -34,5 +184,107 @@
     "pixiv": "https://www.pixiv.net/users/51496139",
     "pawchive": "https://pawchive.pw/patreon/user/38862317",
     "check": "icons match: hash distance 2/64, color difference 23/441"
+  },
+  "60840171": {
+    "name": "Wavellite720",
+    "pixiv": "https://www.pixiv.net/users/60840171",
+    "pawchive": "https://pawchive.pw/patreon/user/44696256",
+    "check": "icons match: hash distance 2/64, color difference 15/441"
+  },
+  "61269076": {
+    "name": "Traper",
+    "pixiv": "https://www.pixiv.net/users/61269076",
+    "pawchive": "https://pawchive.pw/patreon/user/45126933",
+    "check": "icons match: hash distance 0/64, color difference 5/441"
+  },
+  "72545986": {
+    "name": "Sowen",
+    "pixiv": "https://www.pixiv.net/users/72545986",
+    "pawchive": "https://pawchive.pw/patreon/user/60394076",
+    "check": "icons match: hash distance 5/64, color difference 13/441"
+  },
+  "74080908": {
+    "name": "Code Band1t",
+    "pixiv": "https://www.pixiv.net/users/74080908",
+    "pawchive": "https://pawchive.pw/patreon/user/66499534",
+    "check": "icons match: hash distance 0/64, color difference 2/441"
+  },
+  "78176358": {
+    "name": "ken fish",
+    "pixiv": "https://www.pixiv.net/users/78176358",
+    "pawchive": "https://pawchive.pw/patreon/user/114161512",
+    "check": "icons match: hash distance 1/64, color difference 6/441"
+  },
+  "784944": {
+    "name": "Snooley",
+    "pixiv": "https://www.pixiv.net/users/784944",
+    "pawchive": "https://pawchive.pw/patreon/user/11610967",
+    "check": "icons match: hash distance 0/64, color difference 6/441"
+  },
+  "80821853": {
+    "name": "SplatterHome",
+    "pixiv": "https://www.pixiv.net/users/80821853",
+    "pawchive": "https://pawchive.pw/patreon/user/46622129",
+    "check": "icons match: hash distance 1/64, color difference 15/441"
+  },
+  "82217414": {
+    "name": "Yurabe",
+    "pixiv": "https://www.pixiv.net/users/82217414",
+    "pawchive": "https://pawchive.pw/patreon/user/80308557",
+    "check": "icons match: hash distance 7/64, color difference 4/441"
+  },
+  "8236664": {
+    "name": "KAZ01",
+    "pixiv": "https://www.pixiv.net/users/8236664",
+    "pawchive": "https://pawchive.pw/patreon/user/14332512",
+    "check": "icons match: hash distance 1/64, color difference 5/441"
+  },
+  "8366291": {
+    "name": "HKD2",
+    "pixiv": "https://www.pixiv.net/users/8366291",
+    "pawchive": "https://pawchive.pw/patreon/user/66453025",
+    "check": "icons match: hash distance 1/64, color difference 3/441"
+  },
+  "8522488": {
+    "name": "KanKantor",
+    "pixiv": "https://www.pixiv.net/users/8522488",
+    "pawchive": "https://pawchive.pw/patreon/user/2290222",
+    "check": "icons match: hash distance 4/64, color difference 19/441"
+  },
+  "85842894": {
+    "name": "MaxCoffee",
+    "pixiv": "https://www.pixiv.net/users/85842894",
+    "pawchive": "https://pawchive.pw/patreon/user/68135713",
+    "check": "icons match: hash distance 1/64, color difference 0/441"
+  },
+  "92322959": {
+    "name": "Lewdiii",
+    "pixiv": "https://www.pixiv.net/users/92322959",
+    "pawchive": "https://pawchive.pw/patreon/user/90414743",
+    "check": "icons match: hash distance 1/64, color difference 1/441"
+  },
+  "92979774": {
+    "name": "Gura_MMD",
+    "pixiv": "https://www.pixiv.net/users/92979774",
+    "pawchive": "https://pawchive.pw/patreon/user/83275312",
+    "check": "icons match: hash distance 1/64, color difference 13/441"
+  },
+  "95328632": {
+    "name": "HypnoInk",
+    "pixiv": "https://www.pixiv.net/users/95328632",
+    "pawchive": "https://pawchive.pw/patreon/user/59753224",
+    "check": "icons match: hash distance 0/64, color difference 19/441"
+  },
+  "95733465": {
+    "name": "Takoiyaki",
+    "pixiv": "https://www.pixiv.net/users/95733465",
+    "pawchive": "https://pawchive.pw/patreon/user/33668471",
+    "check": "icons match: hash distance 3/64, color difference 0/441"
+  },
+  "98576542": {
+    "name": "ISecretDream",
+    "pixiv": "https://www.pixiv.net/users/98576542",
+    "pawchive": "https://pawchive.pw/patreon/user/98018004",
+    "check": "icons match: hash distance 3/64, color difference 14/441"
   }
 }
