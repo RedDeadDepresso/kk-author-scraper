@@ -13,6 +13,8 @@ package main
 //
 //   - "name": only for readability, so that the file says who the id is. It is never used for
 //     matching and may be left out or be out of date.
+//   - "pixiv", "check": likewise only for readability. -check-pawchive-icons writes them
+//     (the pixiv page and how the icons compared) so that its output can be checked and pasted as is.
 //   - "telegram": a hashtag, or a list of hashtags (with or without the "#"), replacing the
 //     automatic ones; "" or [] gives the author none (telegram.go).
 //   - "pawchive": a pawchive creator, as a URL or "<service>/<id>", replacing the automatic
@@ -40,6 +42,8 @@ var pixivIDRe = regexp.MustCompile(`^\d+$`)
 // from "given and empty".
 type authorOverride struct {
 	Name     string   `json:"name,omitempty"` // for readability only; never used
+	Pixiv    string   `json:"pixiv,omitempty"` // for readability only: the pixiv page, to check a pawchive match by hand (-check-pawchive-icons)
+	Check    string   `json:"check,omitempty"` // for readability only: how the match was verified (-check-pawchive-icons)
 	Telegram *TagList `json:"telegram,omitempty"`
 	Pawchive *string  `json:"pawchive,omitempty"`
 }

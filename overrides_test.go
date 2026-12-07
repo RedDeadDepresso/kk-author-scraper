@@ -98,3 +98,22 @@ func TestRealOverridesFileLoads(t *testing.T) {
 	}
 	t.Logf("telegram=%d pawchive=%d", len(o.Telegram), len(o.Pawchive))
 }
+
+// The file written by -check-pawchive-icons carries "pixiv" and "check" for the reader; it must
+// load as an overrides file as it is.
+func TestLoadOverridesIconCheckFile(t *testing.T) {
+	o, err := loadOverrides(writeOverrides(t, `{
+		"123456": {
+			"name": "Some Author",
+			"pixiv": "https://www.pixiv.net/users/123456",
+			"pawchive": "https://pawchive.pw/patreon/user/987654",
+			"check": "icons match: hash distance 3/64, color difference 12/441"
+		}
+	}`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if p := o.Pawchive["123456"]; p.None || p.Service != "patreon" || p.ID != "987654" {
+		t.Errorf("pawchive = %+v", p)
+	}
+}

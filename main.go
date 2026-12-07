@@ -848,6 +848,11 @@ func run() (err error) {
 	seriesFile := flag.String("series-file", "", "series.json for the site (names and aliases of the series the authors use; default <data>/series.json, written when the AGV series are loaded)")
 	agvFile := flag.String("agv-file", "", "use this local agv.json instead of downloading")
 	gachaFile := flag.String("gacha-file", "", "use this local gacha.json instead of downloading")
+	iconCheck := flag.Bool("check-pawchive-icons", false, "compare the pawchive icon with the pixiv icon of every pawchive creator that was matched by name only, and write the ones that look the same in the format of overrides.json (see iconcheck.go); nothing else is run or saved")
+	iconCheckOut := flag.String("icon-check-out", "", "where -check-pawchive-icons writes the matching creators (default <data>/pawchive_icon_matches.json); the others go to the same path with .unmatched.json")
+	iconCheckThreshold := flag.Int("icon-check-threshold", 10, "-check-pawchive-icons: largest difference (0-64 bits of the image hash) at which two icons count as the same picture")
+	iconCheckDelay := flag.Duration("icon-check-delay", 500*time.Millisecond, "-check-pawchive-icons: pause between image downloads")
+	iconCheckMax := flag.Int("icon-check-max", 0, "-check-pawchive-icons: compare at most this many creators (0 = all)")
 	noTelegram := flag.Bool("no-telegram", false, "skip the Telegram chat export")
 	tgOnly := flag.Bool("telegram-only", false, "only run the Telegram chat export, then exit")
 	flag.Parse()
@@ -910,7 +915,7 @@ func run() (err error) {
 	if *tgOut == "" {
 		*tgOut = filepath.Join(*dataDir, "telegram_pixiv.json")
 	}
-	if *tgOnly || !*noTelegram {
+	if *tgOnly || (!*noTelegram && !*iconCheck) {
 		if err := telegramStep(*dataDir, *configDir, *tgChats, *tgOut, *tgLinksOut, *tgSession, *tgOnly); err != nil {
 			if *tgOnly || errors.Is(err, context.Canceled) {
 				return err
@@ -918,7 +923,7 @@ func run() (err error) {
 			log.Printf("telegram: %v (continuing without it)", err)
 		}
 	}
-	if *kknowExportOnly || (!*noTelegram && !*lookupOnly) {
+	if *kknowExportOnly || (!*noTelegram && !*lookupOnly && !*iconCheck) {
 		exportPath := *kknowTgExport
 		if exportPath == "" {
 			exportPath = filepath.Join(*dataDir, "kknow_export.json")
@@ -1023,6 +1028,19 @@ func run() (err error) {
 
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, syscall.SIGTERM)
 	defer stop()
+
+	if *iconCheck {
+		creators, err := a.loadCreators(ctx, *pawFile, *pawCache, *pawMaxAge)
+		if err != nil {
+			return err
+		}
+		if *iconCheckOut == "" {
+			*iconCheckOut = filepath.Join(*dataDir, "pawchive_icon_matches.json")
+		}
+		return a.runIconCheck(ctx, creators, iconCheckOptions{
+			OutPath: *iconCheckOut, Threshold: *iconCheckThreshold, Delay: *iconCheckDelay, Max: *iconCheckMax,
+		})
+	}
 
 	// Always persist progress, even on error or Ctrl-C.
 	defer func() {
