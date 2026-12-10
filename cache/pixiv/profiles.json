@@ -39484,6 +39484,21 @@
     "checked_at": "2026-12-04T12:49:37Z",
     "profile": true
   },
+  "124886422": {
+    "available": true,
+    "name": "乱れる人",
+    "image": "https://s.pximg.net/common/images/no_profile.png",
+    "with_session": true,
+    "checked_at": "2026-12-10T14:56:25Z",
+    "profile": true,
+    "comment": "https://rankoumarumaru.fanbox.cc/",
+    "links": [
+      {
+        "url": "https://rankoumarumaru.fanbox.cc/",
+        "source": "comment"
+      }
+    ]
+  },
   "12488780": {
     "available": true,
     "name": "Airuru",
@@ -47138,6 +47153,25 @@
     "checked_at": "2026-12-05T00:42:47Z",
     "profile": true
   },
+  "131497235": {
+    "available": true,
+    "name": "LowSelfKoik",
+    "image": "https://i.pximg.net/user-profile/img/2026/11/30/00/40/28/29616884_aee0239c46a50db5e84319188348638a_170.png",
+    "with_session": true,
+    "checked_at": "2026-12-10T14:56:27Z",
+    "profile": true,
+    "comment": "Hi, im LowSelfKoik, also known as LSK or LowSelf. I do amateur Koikatsu renders and OBJ Imports of cars that I like",
+    "links": [
+      {
+        "url": "https://www.instagram.com/lowself_koik",
+        "source": "social:instagram"
+      },
+      {
+        "url": "https://twitter.com/ryu_k01k",
+        "source": "social:twitter"
+      }
+    ]
+  },
   "13150413": {
     "available": true,
     "name": "Asahi",
@@ -47253,6 +47287,21 @@
     "links": [
       {
         "url": "https://twitter.com/hisagotei666",
+        "source": "social:twitter"
+      }
+    ]
+  },
+  "131623615": {
+    "available": true,
+    "name": "Airhead_Otaku",
+    "image": "https://i.pximg.net/user-profile/img/2026/12/08/02/54/33/29647229_82b52c4d34298e557f4e1cabafcf95f5_170.png",
+    "with_session": true,
+    "checked_at": "2026-12-10T14:56:30Z",
+    "profile": true,
+    "comment": "All characters are depicted as adults (18+)",
+    "links": [
+      {
+        "url": "https://twitter.com/airhead_otaku",
         "source": "social:twitter"
       }
     ]
@@ -113160,6 +113209,14 @@
         "source": "social:twitter"
       }
     ]
+  },
+  "36024993": {
+    "available": true,
+    "name": "紅葉",
+    "image": "https://s.pximg.net/common/images/no_profile.png",
+    "with_session": true,
+    "checked_at": "2026-12-10T14:56:31Z",
+    "profile": true
   },
   "36026541": {
     "available": true,
