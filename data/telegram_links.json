@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-10T14:56:03Z",
+  "updated_at": "2026-12-11T15:56:57Z",
   "chats": {
     "c/2549022984": {
-      "last_message_id": 78145,
-      "updated_at": "2026-12-10T14:56:03Z"
+      "last_message_id": 78223,
+      "updated_at": "2026-12-11T15:56:57Z"
     },
     "koikatu_share": {
-      "last_message_id": 18201,
-      "updated_at": "2026-12-10T14:56:00Z"
+      "last_message_id": 18219,
+      "updated_at": "2026-12-11T15:56:56Z"
     },
     "koikatunews": {
-      "last_message_id": 36028,
-      "updated_at": "2026-12-10T14:56:00Z"
+      "last_message_id": 36057,
+      "updated_at": "2026-12-11T15:56:55Z"
     }
   },
   "links": {

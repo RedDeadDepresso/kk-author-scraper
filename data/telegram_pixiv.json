@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-10T14:56:03Z",
+  "updated_at": "2026-12-11T15:56:57Z",
   "chats": {
     "c/2549022984": {
       "link": "https://t.me/c/2549022984",
       "title": "Koikatsu +1",
       "post_topic": 296,
       "order": 3,
-      "last_message_id": 78145,
-      "messages_scanned": 64595,
-      "updated_at": "2026-12-10T14:56:03Z"
+      "last_message_id": 78223,
+      "messages_scanned": 64665,
+      "updated_at": "2026-12-11T15:56:57Z"
     },
     "koikatu_share": {
       "link": "https://t.me/koikatu_Share",
       "title": "koikatu恋活",
       "order": 2,
-      "last_message_id": 18201,
-      "messages_scanned": 2756,
-      "updated_at": "2026-12-10T14:56:00Z"
+      "last_message_id": 18219,
+      "messages_scanned": 2758,
+      "updated_at": "2026-12-11T15:56:56Z"
     },
     "koikatunews": {
       "link": "https://t.me/Koikatunews",
       "title": "𝑲𝒐𝒊𝒌𝒂𝒕𝒖 恋活✨",
       "order": 1,
-      "last_message_id": 36028,
-      "messages_scanned": 23525,
-      "updated_at": "2026-12-10T14:56:00Z"
+      "last_message_id": 36057,
+      "messages_scanned": 23554,
+      "updated_at": "2026-12-11T15:56:55Z"
     }
   },
   "pixiv_users": {
@@ -76188,6 +76188,18 @@
         }
       ]
     },
+    "152696989": {
+      "id": "152696989",
+      "url": "https://www.pixiv.net/artworks/152696989",
+      "sightings": [
+        {
+          "chat": "koikatunews",
+          "message_id": 36032,
+          "topic": 1,
+          "date": "2026-12-11T04:08:58Z"
+        }
+      ]
+    },
     "152712004": {
       "id": "152712004",
       "url": "https://www.pixiv.net/artworks/152712004",
@@ -76221,6 +76233,12 @@
           "message_id": 18068,
           "topic": 1,
           "date": "2026-12-05T15:05:23Z"
+        },
+        {
+          "chat": "koikatunews",
+          "message_id": 36029,
+          "topic": 1,
+          "date": "2026-12-11T04:08:58Z"
         }
       ]
     },
@@ -76245,6 +76263,12 @@
           "message_id": 18087,
           "topic": 1,
           "date": "2026-12-06T10:46:56Z"
+        },
+        {
+          "chat": "koikatunews",
+          "message_id": 36055,
+          "topic": 1,
+          "date": "2026-12-11T13:39:58Z"
         }
       ]
     },
@@ -76290,6 +76314,30 @@
         }
       ]
     },
+    "152957646": {
+      "id": "152957646",
+      "url": "https://www.pixiv.net/artworks/152957646",
+      "sightings": [
+        {
+          "chat": "koikatunews",
+          "message_id": 36052,
+          "topic": 1,
+          "date": "2026-12-11T13:39:58Z"
+        }
+      ]
+    },
+    "152961512": {
+      "id": "152961512",
+      "url": "https://www.pixiv.net/artworks/152961512",
+      "sightings": [
+        {
+          "chat": "koikatunews",
+          "message_id": 36041,
+          "topic": 1,
+          "date": "2026-12-11T09:08:58Z"
+        }
+      ]
+    },
     "152978757": {
       "id": "152978757",
       "url": "https://www.pixiv.net/artworks/152978757",
@@ -76317,6 +76365,18 @@
           "message_id": 18188,
           "topic": 1,
           "date": "2026-12-10T13:15:30Z"
+        }
+      ]
+    },
+    "153030511": {
+      "id": "153030511",
+      "url": "https://www.pixiv.net/artworks/153030511",
+      "sightings": [
+        {
+          "chat": "koikatunews",
+          "message_id": 36049,
+          "topic": 1,
+          "date": "2026-12-11T13:39:58Z"
         }
       ]
     },
