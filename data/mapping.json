@@ -1,6 +1,6 @@
 {
   "newest_post": "143080849",
-  "updated_at": "2026-12-13T13:59:37Z",
+  "updated_at": "2026-12-14T15:00:59Z",
   "posts": {
     "100103318": {
       "pixiv_id": "100103318",
@@ -46532,6 +46532,13 @@
         ]
       }
     },
+    "author-tag-3": {
+      "name": "星見乃愛",
+      "slug": "author-tag-3",
+      "koikatsu_url": "https://koikatsucards.com/search?author=author-tag-3",
+      "pixiv_user_ids": null,
+      "pixiv_user_urls": null
+    },
     "author-tam-tam": {
       "name": "Tam Tam",
       "slug": "author-tam-tam",
@@ -49568,6 +49575,7 @@
     "https://koikatsucards.com/search?author=author-t-m-s": "author-t-m-s",
     "https://koikatsucards.com/search?author=author-tachumi": "author-tachumi",
     "https://koikatsucards.com/search?author=author-tag-2": "author-tag-2",
+    "https://koikatsucards.com/search?author=author-tag-3": "author-tag-3",
     "https://koikatsucards.com/search?author=author-tam-tam": "author-tam-tam",
     "https://koikatsucards.com/search?author=author-taters": "author-taters",
     "https://koikatsucards.com/search?author=author-tenshi-akuma": "author-tenshi-akuma",
