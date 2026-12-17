@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-17T00:31:26Z",
+  "updated_at": "2026-12-17T06:46:04Z",
   "chats": {
     "c/2549022984": {
-      "last_message_id": 78831,
-      "updated_at": "2026-12-17T00:31:26Z"
+      "last_message_id": 78906,
+      "updated_at": "2026-12-17T06:46:04Z"
     },
     "koikatu_share": {
-      "last_message_id": 18342,
-      "updated_at": "2026-12-17T00:31:25Z"
+      "last_message_id": 18343,
+      "updated_at": "2026-12-17T06:46:03Z"
     },
     "koikatunews": {
       "last_message_id": 36191,
-      "updated_at": "2026-12-17T00:31:24Z"
+      "updated_at": "2026-12-17T06:46:02Z"
     }
   },
   "links": {
@@ -4548,6 +4548,18 @@
           "message_id": 25398,
           "topic": 301,
           "date": "2025-09-20T10:51:38Z"
+        }
+      ]
+    },
+    "https://mega.nz/folder/4z0GjR6a#60DZ59y-YmOkV8MtNRShYA": {
+      "url": "https://mega.nz/folder/4z0GjR6a#60DZ59y-YmOkV8MtNRShYA",
+      "service": "mega",
+      "sightings": [
+        {
+          "chat": "c/2549022984",
+          "message_id": 78893,
+          "topic": 602,
+          "date": "2026-12-17T06:01:19Z"
         }
       ]
     },

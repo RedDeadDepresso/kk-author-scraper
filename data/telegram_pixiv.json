@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-17T00:31:26Z",
+  "updated_at": "2026-12-17T06:46:04Z",
   "chats": {
     "c/2549022984": {
       "link": "https://t.me/c/2549022984",
       "title": "Koikatsu +1",
       "post_topic": 296,
       "order": 3,
-      "last_message_id": 78831,
-      "messages_scanned": 65200,
-      "updated_at": "2026-12-17T00:31:26Z"
+      "last_message_id": 78906,
+      "messages_scanned": 65268,
+      "updated_at": "2026-12-17T06:46:04Z"
     },
     "koikatu_share": {
       "link": "https://t.me/koikatu_Share",
       "title": "koikatu恋活",
       "order": 2,
-      "last_message_id": 18342,
-      "messages_scanned": 2809,
-      "updated_at": "2026-12-17T00:31:25Z"
+      "last_message_id": 18343,
+      "messages_scanned": 2810,
+      "updated_at": "2026-12-17T06:46:03Z"
     },
     "koikatunews": {
       "link": "https://t.me/Koikatunews",
@@ -24,7 +24,7 @@
       "order": 1,
       "last_message_id": 36191,
       "messages_scanned": 23688,
-      "updated_at": "2026-12-17T00:31:24Z"
+      "updated_at": "2026-12-17T06:46:02Z"
     }
   },
   "pixiv_users": {
