@@ -47648,6 +47648,21 @@
       }
     ]
   },
+  "132073680": {
+    "available": true,
+    "name": "namawanta",
+    "image": "https://s.pximg.net/common/images/no_profile.png",
+    "with_session": true,
+    "checked_at": "2026-12-18T06:01:05Z",
+    "profile": true,
+    "webpage": "https://github.com/namawanta/",
+    "links": [
+      {
+        "url": "https://github.com/namawanta/",
+        "source": "webpage"
+      }
+    ]
+  },
   "13211145": {
     "available": true,
     "name": "おでんの具",
@@ -106824,6 +106839,14 @@
       }
     ]
   },
+  "32957106": {
+    "available": true,
+    "name": "舰队",
+    "image": "https://s.pximg.net/common/images/no_profile.png",
+    "with_session": true,
+    "checked_at": "2026-12-18T06:01:07Z",
+    "profile": true
+  },
   "32975266": {
     "available": true,
     "name": "L3501O",
@@ -120749,6 +120772,25 @@
       {
         "url": "https://twitter.com/argontann",
         "source": "social:twitter"
+      }
+    ]
+  },
+  "39519325": {
+    "available": true,
+    "name": "MRJokerPT",
+    "image": "https://i.pximg.net/user-profile/img/2019/04/11/02/29/38/15635242_ac4667295ca4e6c68fba5dd6cb949188_170.jpg",
+    "with_session": true,
+    "checked_at": "2026-12-18T06:01:09Z",
+    "profile": true,
+    "comment": "My page links:\r\n\r\nNewgrounds Page: https://mrjokerpt.newgrounds.com/\r\n\r\nE-Hentai Page: https://e-hentai.org/?f_search=mrjokerpt\u0026advsearch=1\u0026f_sname=on\u0026f_stags=on\u0026f_sdt1=on",
+    "links": [
+      {
+        "url": "https://mrjokerpt.newgrounds.com/",
+        "source": "comment"
+      },
+      {
+        "url": "https://e-hentai.org/?f_search=mrjokerpt\u0026advsearch=1\u0026f_sname=on\u0026f_stags=on\u0026f_sdt1=on",
+        "source": "comment"
       }
     ]
   },
@@ -142477,6 +142519,14 @@
         "source": "social:twitter"
       }
     ]
+  },
+  "51605224": {
+    "available": true,
+    "name": "HIBIKIRUNRUN",
+    "image": "https://i.pximg.net/user-profile/img/2026/12/18/01/51/14/29683016_508ad6259d9622ea4d86dee4510c9fff_170.jpg",
+    "with_session": true,
+    "checked_at": "2026-12-18T06:01:11Z",
+    "profile": true
   },
   "51605418": {
     "available": true,
@@ -184631,6 +184681,21 @@
       {
         "url": "https://boosty.to/mika64.com",
         "source": "comment"
+      }
+    ]
+  },
+  "77666104": {
+    "available": true,
+    "name": "TYL-Simulation",
+    "image": "https://i.pximg.net/user-profile/img/2026/01/04/21/51/57/28350518_0c7fc9ff36cf1b1cc3b673c46e2896a2_170.png",
+    "with_session": true,
+    "checked_at": "2026-12-18T06:01:13Z",
+    "profile": true,
+    "comment": "No commission/No request.\nA sizechange fan who likes to do sizechange | Made images under Koikatsu from time to time.",
+    "links": [
+      {
+        "url": "https://twitter.com/tenguyurilove",
+        "source": "social:twitter"
       }
     ]
   },
