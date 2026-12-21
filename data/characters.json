@@ -4553,6 +4553,16 @@
     ]
   },
   {
+    "name": "Aphrissa",
+    "names": {
+      "en_us": "Aphrissa",
+      "zh_cn": "谬因",
+      "zh_tw": "謬因"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Aphrodite",
     "names": {
       "en_us": "Aphrodite",
@@ -5303,6 +5313,18 @@
       "愛洛耶",
       "爱洛耶"
     ]
+  },
+  {
+    "name": "Aroma",
+    "names": {
+      "en_us": "Aroma",
+      "ja_jp": "アロマ",
+      "ko_kr": "아로마",
+      "zh_cn": "阿罗玛",
+      "zh_tw": "阿羅瑪"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Arona",
@@ -8420,6 +8442,18 @@
       "艾玛布莱特涅斯",
       "艾瑪布萊特涅斯"
     ]
+  },
+  {
+    "name": "Brigid",
+    "names": {
+      "en_us": "Brigid",
+      "ja_jp": "ブリギッド",
+      "ko_kr": "브리지드",
+      "zh_cn": "水灯心",
+      "zh_tw": "水燈心"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Brita",
@@ -24781,6 +24815,18 @@
     ]
   },
   {
+    "name": "Indigo",
+    "names": {
+      "en_us": "Indigo",
+      "ja_jp": "インディゴ",
+      "ko_kr": "인디고",
+      "zh_cn": "深靛",
+      "zh_tw": "深靛"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Indomitable",
     "names": {
       "en_us": "Indomitable",
@@ -25660,6 +25706,18 @@
       "一色伊吕波",
       "一色伊呂波"
     ]
+  },
+  {
+    "name": "Istina",
+    "names": {
+      "en_us": "Istina",
+      "ja_jp": "イースチナ",
+      "ko_kr": "이스티나",
+      "zh_cn": "真理",
+      "zh_tw": "真理"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Isumi, Michiru",
@@ -46744,6 +46802,16 @@
     ]
   },
   {
+    "name": "Morpheus",
+    "names": {
+      "en_us": "Morpheus",
+      "zh_cn": "莫菲丝",
+      "zh_tw": "莫菲絲"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Morrigan, Aensland",
     "names": {
       "en_us": "Morrigan, Aensland",
@@ -51310,7 +51378,19 @@
     ]
   },
   {
-    "name": "Nymph",
+    "name": "Nymph (Arknights)",
+    "names": {
+      "en_us": "Nymph",
+      "ja_jp": "ニンフ",
+      "ko_kr": "님프",
+      "zh_cn": "妮芙",
+      "zh_tw": "妮芙"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
+    "name": "Nymph (Heaven's Lost Property)",
     "names": {
       "en_us": "Nymph",
       "ja_jp": "ニンフ",
@@ -53502,6 +53582,18 @@
       "zh_tw": "紅辣椒"
     },
     "series": "Paprika",
+    "aliases": []
+  },
+  {
+    "name": "Papyrus",
+    "names": {
+      "en_us": "Papyrus",
+      "ja_jp": "パピルス",
+      "ko_kr": "파피루스",
+      "zh_cn": "莎草",
+      "zh_tw": "莎草"
+    },
+    "series": "Arknights",
     "aliases": []
   },
   {
@@ -70008,6 +70100,16 @@
     "aliases": []
   },
   {
+    "name": "Thumpy",
+    "names": {
+      "en_us": "Thumpy",
+      "zh_cn": "珊比",
+      "zh_tw": "珊比"
+    },
+    "series": "Arknights",
+    "aliases": []
+  },
+  {
     "name": "Thunders",
     "names": {
       "en_us": "Thunders",
@@ -70131,6 +70233,16 @@
       "緹拉娜艾克澤蒂利卡",
       "缇拉娜艾克泽蒂利卡"
     ]
+  },
+  {
+    "name": "Timeslot",
+    "names": {
+      "en_us": "Timeslot",
+      "zh_cn": "时隙",
+      "zh_tw": "時隙"
+    },
+    "series": "Arknights",
+    "aliases": []
   },
   {
     "name": "Tina, Branford",
