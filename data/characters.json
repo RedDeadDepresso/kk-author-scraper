@@ -6007,6 +6007,8 @@
     "name": "Asteria",
     "names": {
       "en_us": "Asteria",
+      "ja_jp": "アステリア",
+      "ko_kr": "아스테리아",
       "zh_cn": "阿斯缇亚",
       "zh_tw": "阿斯緹亞"
     },
@@ -26154,24 +26156,7 @@
     ]
   },
   {
-    "name": "Izayoi, Nonomi (Blue Archive The Animation)",
-    "names": {
-      "en_us": "Izayoi, Nonomi",
-      "ja_jp": "十六夜ノノミ",
-      "zh_cn": "十六夜野宫",
-      "zh_tw": "十六夜野宮"
-    },
-    "series": "Blue Archive The Animation",
-    "aliases": [
-      "nonomiizayoi",
-      "いざよいノノミ",
-      "ノノミいざよい",
-      "ノノミ十六夜",
-      "十六夜野乃美"
-    ]
-  },
-  {
-    "name": "Izayoi, Nonomi (Blue Archive)",
+    "name": "Izayoi, Nonomi",
     "names": {
       "en_us": "Izayoi, Nonomi",
       "ja_jp": "十六夜, ノノミ",
