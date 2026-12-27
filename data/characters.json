@@ -19299,6 +19299,24 @@
     ]
   },
   {
+    "name": "Hanji, Zoe",
+    "names": {
+      "en_us": "Hanji, Zoe",
+      "ja_jp": "ハンジ・ゾエ",
+      "zh_cn": "佐伊, 韩吉",
+      "zh_tw": "佐伊, 韓吉"
+    },
+    "series": "Attack on Titan",
+    "aliases": [
+      "hangezoë",
+      "zoehanji",
+      "zoëhange",
+      "ゾエハンジ",
+      "韓吉佐伊",
+      "韩吉佐伊"
+    ]
+  },
+  {
     "name": "Hanma, Yujiro",
     "names": {
       "en_us": "Hanma, Yujiro",
@@ -44178,6 +44196,17 @@
     ]
   },
   {
+    "name": "Mira",
+    "names": {
+      "en_us": "Mira",
+      "ja_jp": "ミラ",
+      "zh_cn": "蜜拉",
+      "zh_tw": "蜜拉"
+    },
+    "series": "World Trigger",
+    "aliases": []
+  },
+  {
     "name": "Mirage Farina Jenius",
     "names": {
       "en_us": "Mirage Farina Jenius",
@@ -64734,6 +64763,28 @@
     },
     "series": "Honkai: Star Rail",
     "aliases": []
+  },
+  {
+    "name": "Silvia van Hossen",
+    "names": {
+      "en_us": "Silvia van Hossen",
+      "ja_jp": "シルヴィア・ファン・ホッセン",
+      "zh_cn": "范·霍森, 希尔维娅",
+      "zh_tw": "範·霍森, 希爾維婭"
+    },
+    "series": "Princess Lover!",
+    "aliases": [
+      "vanhossensilvia",
+      "ファンホッセンシルヴィア",
+      "希尔维",
+      "希尔维娅范霍森",
+      "希爾維婭範霍森",
+      "範霍森西爾維婭",
+      "范霍森西尔维娅",
+      "西尔维娅范霍森",
+      "西爾維婭範霍森",
+      "霍森希爾維婭範"
+    ]
   },
   {
     "name": "Sion Eltnam Atlasia",
