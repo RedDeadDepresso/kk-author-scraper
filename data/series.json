@@ -813,16 +813,6 @@
     "aliases": []
   },
   {
-    "name": "ARCANADEA",
-    "names": {
-      "en_us": "ARCANADEA",
-      "ja_jp": "アルカナディア",
-      "zh_cn": "阿尔卡纳蒂亚",
-      "zh_tw": "阿爾卡納蒂亞"
-    },
-    "aliases": []
-  },
-  {
     "name": "ASSASSINSPRIDE",
     "names": {
       "en_us": "ASSASSINSPRIDE",
@@ -1267,12 +1257,12 @@
     "names": {
       "en_us": "Akebi's Sailor Uniform",
       "ja_jp": "明日ちゃんのセーラー服",
-      "zh_cn": "明日同学的水手服",
-      "zh_tw": "明日同學的水手服"
+      "zh_cn": "明日酱的水手服",
+      "zh_tw": "明日醬的水手服"
     },
     "aliases": [
       "akebichannosailorfuku",
-      "明日酱的水手服"
+      "明日同学的水手服"
     ]
   },
   {
@@ -1692,6 +1682,16 @@
     ]
   },
   {
+    "name": "Animal Lane",
+    "names": {
+      "en_us": "Animal Lane",
+      "ja_jp": "アニマル横町",
+      "zh_cn": "动物横町",
+      "zh_tw": "動物橫町"
+    },
+    "aliases": []
+  },
+  {
     "name": "Anime de Training! Ex",
     "names": {
       "en_us": "Anime de Training! Ex",
@@ -1981,6 +1981,16 @@
     ]
   },
   {
+    "name": "Arcanadea",
+    "names": {
+      "en_us": "Arcanadea",
+      "ja_jp": "アルカナディア",
+      "zh_cn": "阿尔卡纳蒂亚",
+      "zh_tw": "阿爾卡納蒂亞"
+    },
+    "aliases": []
+  },
+  {
     "name": "Are You Lost?",
     "names": {
       "en_us": "Are You Lost?",
@@ -1989,6 +1999,19 @@
       "zh_tw": "你遭難了嗎？"
     },
     "aliases": []
+  },
+  {
+    "name": "Are You a Jirai Girl, Chihara-san?",
+    "names": {
+      "en_us": "Are You a Jirai Girl, Chihara-san?",
+      "ja_jp": "地雷なんですか？地原さん",
+      "zh_cn": "你是地雷吗？地原同学",
+      "zh_tw": "你是地雷嗎？地原同學"
+    },
+    "aliases": [
+      "jirainandesukachiharasan",
+      "thatgirliscutebutdangerous"
+    ]
   },
   {
     "name": "Area 88",
@@ -2103,6 +2126,19 @@
       "zh_tw": "大人的防具店"
     },
     "aliases": []
+  },
+  {
+    "name": "Armored Core 3",
+    "names": {
+      "en_us": "Armored Core 3",
+      "ja_jp": "Armored Core 3",
+      "zh_cn": "装甲核心3",
+      "zh_tw": "裝甲核心3"
+    },
+    "aliases": [
+      "アーマードコア3",
+      "机战佣兵3"
+    ]
   },
   {
     "name": "Armored Trooper Votoms",
@@ -2946,6 +2982,14 @@
     ]
   },
   {
+    "name": "BanG Dream! Morfonication",
+    "names": {
+      "en_us": "BanG Dream! Morfonication",
+      "ja_jp": "BanG Dream! Morfonication"
+    },
+    "aliases": []
+  },
+  {
     "name": "BanG Dream! Our Notes",
     "names": {
       "en_us": "BanG Dream! Our Notes",
@@ -3668,6 +3712,16 @@
     ]
   },
   {
+    "name": "Bless",
+    "names": {
+      "en_us": "Bless",
+      "ja_jp": "ブレス",
+      "zh_cn": "祝福 BLESS",
+      "zh_tw": "祝福 BLESS"
+    },
+    "aliases": []
+  },
+  {
     "name": "Blessing of the Campanella",
     "names": {
       "en_us": "Blessing of the Campanella",
@@ -4000,6 +4054,16 @@
     "aliases": [
       "boogiepopwawarawanai"
     ]
+  },
+  {
+    "name": "Booty Royale: Never Go Down Without a Fight!",
+    "names": {
+      "en_us": "Booty Royale: Never Go Down Without a Fight!",
+      "ja_jp": "はぐれアイドル地獄変",
+      "zh_cn": "迷途偶像地狱变",
+      "zh_tw": "迷途偶像地獄變"
+    },
+    "aliases": []
   },
   {
     "name": "Boruto: Naruto Next Generations",
@@ -4652,18 +4716,6 @@
       "zh_tw": "地球隊長"
     },
     "aliases": []
-  },
-  {
-    "name": "Captain Tsubasa",
-    "names": {
-      "en_us": "Captain Tsubasa",
-      "ja_jp": "キャプテン翼",
-      "zh_cn": "足球小将GOAL!",
-      "zh_tw": "足球小將GOAL!"
-    },
-    "aliases": [
-      "キャプテン翼平成版"
-    ]
   },
   {
     "name": "Cardcaptor Sakura",
@@ -6496,6 +6548,20 @@
     ]
   },
   {
+    "name": "Demonbane",
+    "names": {
+      "en_us": "Demonbane",
+      "ja_jp": "機神咆吼デモンベイン",
+      "zh_cn": "机神咆吼Demonbane",
+      "zh_tw": "機神咆吼Demonbane"
+    },
+    "aliases": [
+      "demonbain",
+      "斩魔大圣",
+      "机神咆哮demonbane"
+    ]
+  },
+  {
     "name": "Den-noh Coil",
     "names": {
       "en_us": "Den-noh Coil",
@@ -7515,6 +7581,18 @@
       "dq4",
       "dragonquestivchaptersofthechosen",
       "ドラゴンクエストフォーみちびかれしものたち"
+    ]
+  },
+  {
+    "name": "Dragon's Dogma",
+    "names": {
+      "en_us": "Dragon's Dogma",
+      "ja_jp": "ドラゴンズ ドグマ",
+      "zh_cn": "龙之信条",
+      "zh_tw": "龍之信條"
+    },
+    "aliases": [
+      "龙族教义"
     ]
   },
   {
@@ -8940,6 +9018,16 @@
     ]
   },
   {
+    "name": "First Snow",
+    "names": {
+      "en_us": "First Snow",
+      "ja_jp": "First Snow",
+      "zh_cn": "初雪",
+      "zh_tw": "初雪"
+    },
+    "aliases": []
+  },
+  {
     "name": "Fist of the North Star",
     "names": {
       "en_us": "Fist of the North Star",
@@ -9709,6 +9797,16 @@
     ]
   },
   {
+    "name": "Gacha Girls Corps",
+    "names": {
+      "en_us": "Gacha Girls Corps",
+      "ja_jp": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+      "zh_cn": "通过扭蛋增加同伴 建立最强美少女军团",
+      "zh_tw": "通過扭蛋增加同伴 建立最強美少女軍團"
+    },
+    "aliases": []
+  },
+  {
     "name": "Gachiakuta",
     "names": {
       "en_us": "Gachiakuta",
@@ -10135,6 +10233,16 @@
     ]
   },
   {
+    "name": "Getting Shots on a Frying Pan",
+    "names": {
+      "en_us": "Getting Shots on a Frying Pan",
+      "ja_jp": "鍋に弾丸を受けながら",
+      "zh_cn": "用锅子挡子弹的同时",
+      "zh_tw": "用鍋子擋子彈的同時"
+    },
+    "aliases": []
+  },
+  {
     "name": "Ghastly Prince Enma Burning Up",
     "names": {
       "en_us": "Ghastly Prince Enma Burning Up",
@@ -10242,6 +10350,16 @@
       "ja_jp": "巨神ゴーグ",
       "zh_cn": "巨神高克",
       "zh_tw": "巨神高克"
+    },
+    "aliases": []
+  },
+  {
+    "name": "Giant Ojosama",
+    "names": {
+      "en_us": "Giant Ojosama",
+      "ja_jp": "ジャイアントお嬢様",
+      "zh_cn": "巨人大小姐",
+      "zh_tw": "巨人大小姐"
     },
     "aliases": []
   },
@@ -10663,9 +10781,9 @@
     ]
   },
   {
-    "name": "Goku Midnight Eye",
+    "name": "Goku: Midnight Eye",
     "names": {
-      "en_us": "Goku Midnight Eye",
+      "en_us": "Goku: Midnight Eye",
       "ja_jp": "MIDNIGHT EYE ゴクウ",
       "zh_cn": "午夜之眼",
       "zh_tw": "午夜之眼"
@@ -11373,16 +11491,6 @@
       "光之美少女甜蜜天使",
       "抓心q娃",
       "揪心霹雳q娃"
-    ]
-  },
-  {
-    "name": "HEARTWORK-Symphony of Destruction-",
-    "names": {
-      "en_us": "HEARTWORK-Symphony of Destruction-",
-      "ja_jp": "HEARTWORK-Symphony of Destruction-"
-    },
-    "aliases": [
-      "heartwork"
     ]
   },
   {
@@ -13391,6 +13499,18 @@
       "在这个世界的角落",
       "謝謝你在世界角落中找到我",
       "謝謝你在這世界的一隅找到我"
+    ]
+  },
+  {
+    "name": "In a World Filled with Zombies I'm the Only One They Won't Attack",
+    "names": {
+      "en_us": "In a World Filled with Zombies I'm the Only One They Won't Attack",
+      "ja_jp": "ゾンビのあふれた世界で俺だけが襲われない",
+      "zh_cn": "末日孤雄",
+      "zh_tw": "末日孤雄"
+    },
+    "aliases": [
+      "在遍地都是丧尸的世界里唯独我不被袭击"
     ]
   },
   {
@@ -16703,20 +16823,6 @@
     ]
   },
   {
-    "name": "MAR",
-    "names": {
-      "en_us": "MAR",
-      "ja_jp": "MÄR-メルヘヴン-",
-      "zh_cn": "MÄR 魔法世界",
-      "zh_tw": "MÄR 魔法世界"
-    },
-    "aliases": [
-      "魔兵传奇",
-      "魔法奇兵",
-      "魔界奇兵"
-    ]
-  },
-  {
     "name": "MARVEL VS. CAPCOM 2 NEW AGE OF HEROES",
     "names": {
       "en_us": "MARVEL VS. CAPCOM 2 NEW AGE OF HEROES",
@@ -17686,17 +17792,15 @@
     ]
   },
   {
-    "name": "Mario & Luigi Superstar Saga",
+    "name": "Mario & Luigi: Partners in Time",
     "names": {
-      "en_us": "Mario & Luigi Superstar Saga",
-      "ja_jp": "マリオ&ルイージRPG",
-      "zh_cn": "马力欧与路易吉RPG",
-      "zh_tw": "馬力歐與路易吉RPG"
+      "en_us": "Mario & Luigi: Partners in Time",
+      "ja_jp": "マリオ&ルイージRPG2",
+      "zh_cn": "马里奥与路易RPG2",
+      "zh_tw": "馬里奧與路易RPG2"
     },
     "aliases": [
-      "马里奥与路易rpg",
-      "马里奥与路易吉rpg",
-      "马里奥与路易基rpg"
+      "マリオルイージrpg22"
     ]
   },
   {
@@ -19082,6 +19186,18 @@
     ]
   },
   {
+    "name": "Murciélago",
+    "names": {
+      "en_us": "Murciélago",
+      "ja_jp": "ムルシエラゴ",
+      "zh_cn": "蝙蝠杀手",
+      "zh_tw": "蝙蝠殺手"
+    },
+    "aliases": [
+      "murciélagoムルシエラゴ"
+    ]
+  },
+  {
     "name": "Muromi-san",
     "names": {
       "en_us": "Muromi-san",
@@ -19800,6 +19916,21 @@
     "aliases": [
       "圣少女",
       "怪盗sttail"
+    ]
+  },
+  {
+    "name": "MÄR - Märchen Awakens Romance",
+    "names": {
+      "en_us": "MÄR - Märchen Awakens Romance",
+      "ja_jp": "MÄR-メルヘヴン-",
+      "zh_cn": "MÄR 魔法世界",
+      "zh_tw": "MÄR 魔法世界"
+    },
+    "aliases": [
+      "mar",
+      "魔兵传奇",
+      "魔法奇兵",
+      "魔界奇兵"
     ]
   },
   {
@@ -20545,6 +20676,18 @@
       "zh_tw": "命運九重奏"
     },
     "aliases": []
+  },
+  {
+    "name": "Now That We Draw",
+    "names": {
+      "en_us": "Now That We Draw",
+      "ja_jp": "描くなるうえは",
+      "zh_cn": "既然要画恋爱漫画",
+      "zh_tw": "既然要畫戀愛漫畫"
+    },
+    "aliases": [
+      "kakunaruuewa"
+    ]
   },
   {
     "name": "Now and Then, Here and There",
@@ -23143,6 +23286,16 @@
     ]
   },
   {
+    "name": "ROCKMAN ZX",
+    "names": {
+      "en_us": "ROCKMAN ZX",
+      "ja_jp": "ロックマン ゼクス",
+      "zh_cn": "洛克人 ZX",
+      "zh_tw": "洛克人 ZX"
+    },
+    "aliases": []
+  },
+  {
     "name": "RPG Real Estate",
     "names": {
       "en_us": "RPG Real Estate",
@@ -23884,6 +24037,8 @@
     "aliases": [
       "リラックマごゆるり夢の旅",
       "リラックマてくてく世界旅行",
+      "リラックマのんびり四季折々",
+      "リラックマ気ままにまんぷく日和",
       "拉拉熊",
       "輕鬆小熊"
     ]
@@ -24138,18 +24293,6 @@
     ]
   },
   {
-    "name": "Rune Factory Oceans",
-    "names": {
-      "en_us": "Rune Factory Oceans",
-      "ja_jp": "ルーンファクトリー オーシャンズ",
-      "zh_cn": "符文工房：海洋",
-      "zh_tw": "符文工房：海洋"
-    },
-    "aliases": [
-      "新牧场物语符文工房海洋"
-    ]
-  },
-  {
     "name": "Rune Factory: Guardians of Azuma",
     "names": {
       "en_us": "Rune Factory: Guardians of Azuma",
@@ -24198,6 +24341,18 @@
       "明治剣客浪漫譚",
       "神剑闯江湖",
       "神劍闖江湖明治劍客浪漫譚"
+    ]
+  },
+  {
+    "name": "Ryu ga Gotoku Ishin",
+    "names": {
+      "en_us": "Ryu ga Gotoku Ishin",
+      "ja_jp": "龍が如く 維新！",
+      "zh_cn": "人中之龙 维新！",
+      "zh_tw": "人中之龍 維新！"
+    },
+    "aliases": [
+      "如龙维新"
     ]
   },
   {
@@ -25393,7 +25548,7 @@
     "name": "Serial Experiments Lain",
     "names": {
       "en_us": "Serial Experiments Lain",
-      "ja_jp": "Serial Experiments Lain",
+      "ja_jp": "serial experiments lain",
       "zh_cn": "玲音",
       "zh_tw": "玲音"
     },
@@ -25789,9 +25944,9 @@
     "name": "Shining Hearts",
     "names": {
       "en_us": "Shining Hearts",
-      "ja_jp": "シャイニング・ハーツ",
-      "zh_cn": "光明之心",
-      "zh_tw": "光明之心"
+      "ja_jp": "シャイニング・ハーツ ～幸せのパン～",
+      "zh_cn": "光明之心-幸福的面包",
+      "zh_tw": "光明之心-幸福的麵包"
     },
     "aliases": []
   },
@@ -25853,16 +26008,6 @@
       "ja_jp": "SHIROBAKO",
       "zh_cn": "白箱",
       "zh_tw": "白箱"
-    },
-    "aliases": []
-  },
-  {
-    "name": "Shiyakusho",
-    "names": {
-      "en_us": "Shiyakusho",
-      "ja_jp": "死役所",
-      "zh_cn": "死役所",
-      "zh_tw": "死役所"
     },
     "aliases": []
   },
@@ -25945,19 +26090,6 @@
     "aliases": [
       "shy腼腆英雄",
       "シャイ"
-    ]
-  },
-  {
-    "name": "Silver Palace",
-    "names": {
-      "en_us": "Silver Palace",
-      "ja_jp": "白银之城",
-      "zh_cn": "白银之城",
-      "zh_tw": "白銀之城"
-    },
-    "aliases": [
-      "白銀の城",
-      "실버팰리스"
     ]
   },
   {
@@ -26383,21 +26515,6 @@
     ]
   },
   {
-    "name": "Soreyuke! Uchuu Senkan Yamamoto Yooko (1999)",
-    "names": {
-      "en_us": "Soreyuke! Uchuu Senkan Yamamoto Yooko (1999)",
-      "ja_jp": "それゆけ! 宇宙戦艦ヤマモト・ヨーコ",
-      "zh_cn": "宇宙战舰山本洋子",
-      "zh_tw": "宇宙戰艦山本洋子"
-    },
-    "aliases": [
-      "soreyukeuchūsenkanyamamotoyōko",
-      "それゆけうちゅうせんかんヤマモトヨーコ",
-      "战舰女高手",
-      "星空少女组"
-    ]
-  },
-  {
     "name": "Soul Eater",
     "names": {
       "en_us": "Soul Eater",
@@ -26568,6 +26685,16 @@
     "aliases": [
       "ookamitokoushinryou"
     ]
+  },
+  {
+    "name": "Spirit Circle",
+    "names": {
+      "en_us": "Spirit Circle",
+      "ja_jp": "スピリットサークル",
+      "zh_cn": "魂环",
+      "zh_tw": "魂環"
+    },
+    "aliases": []
   },
   {
     "name": "Spirit Warrior",
@@ -26745,6 +26872,19 @@
     },
     "aliases": [
       "hoshikuzutelepath"
+    ]
+  },
+  {
+    "name": "Starship Girl Yamamoto Yohko",
+    "names": {
+      "en_us": "Starship Girl Yamamoto Yohko",
+      "ja_jp": "それゆけ! 宇宙戦艦ヤマモト・ヨーコ",
+      "zh_cn": "宇宙战舰山本洋子",
+      "zh_tw": "宇宙戰艦山本洋子"
+    },
+    "aliases": [
+      "soreyukeuchuusenkanyamamotoyooko",
+      "starshipgirlyamamotoyohkoi"
     ]
   },
   {
@@ -27678,9 +27818,7 @@
     },
     "aliases": [
       "东京幻都",
-      "东亰幻都ex",
-      "東京沙納多",
-      "東亰ザナドゥex"
+      "東京沙納多"
     ]
   },
   {
@@ -27876,20 +28014,6 @@
       "zh_tw": "宿命傳說"
     },
     "aliases": []
-  },
-  {
-    "name": "Tales of Destiny 2",
-    "names": {
-      "en_us": "Tales of Destiny 2",
-      "ja_jp": "テイルズ オブ デスティニー2",
-      "zh_cn": "宿命传说2",
-      "zh_tw": "宿命傳說2"
-    },
-    "aliases": [
-      "tod2",
-      "デスティニー2",
-      "命运传说2"
-    ]
   },
   {
     "name": "Tales of Eternia",
@@ -28826,6 +28950,16 @@
     ]
   },
   {
+    "name": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+    "names": {
+      "en_us": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
+      "ja_jp": "アラフォー賢者の異世界生活日記",
+      "zh_cn": "贤者大叔的异世界生活日记",
+      "zh_tw": "賢者大叔的異世界生活日記"
+    },
+    "aliases": []
+  },
+  {
     "name": "The Disappearance of Nagato Yuki-chan",
     "names": {
       "en_us": "The Disappearance of Nagato Yuki-chan",
@@ -29335,6 +29469,19 @@
     "aliases": [
       "shijousaikyounodaimaoumurabitoanitenseisuru",
       "thegreatestdemonlordisrebornedasatypicalnobody"
+    ]
+  },
+  {
+    "name": "The Guy She Was Interested in Wasn't a Guy at All",
+    "names": {
+      "en_us": "The Guy She Was Interested in Wasn't a Guy at All",
+      "ja_jp": "気になってる人が男じゃなかった",
+      "zh_cn": "在意的人不是他",
+      "zh_tw": "在意的人不是他"
+    },
+    "aliases": [
+      "kininatteruhitogaotokojanakatta",
+      "thepersonshefellforwasntaboy"
     ]
   },
   {
@@ -35363,6 +35510,15 @@
     "aliases": []
   },
   {
+    "name": "なつみ STEP!",
+    "names": {
+      "ja_jp": "なつみ STEP!",
+      "zh_cn": "夏美的一步",
+      "zh_tw": "夏美的一步"
+    },
+    "aliases": []
+  },
+  {
     "name": "ななついろ★ドロップス",
     "names": {
       "ja_jp": "ななついろ★ドロップス",
@@ -35377,15 +35533,6 @@
       "ja_jp": "のあ先輩はともだち。",
       "zh_cn": "望爱前辈是朋友",
       "zh_tw": "望愛前輩是朋友"
-    },
-    "aliases": []
-  },
-  {
-    "name": "はぐれアイドル地獄変",
-    "names": {
-      "ja_jp": "はぐれアイドル地獄変",
-      "zh_cn": "迷途偶像地狱变",
-      "zh_tw": "迷途偶像地獄變"
     },
     "aliases": []
   },
@@ -35555,15 +35702,6 @@
     "aliases": []
   },
   {
-    "name": "アラフォー賢者の異世界生活日記",
-    "names": {
-      "ja_jp": "アラフォー賢者の異世界生活日記",
-      "zh_cn": "贤者大叔的异世界生活日记",
-      "zh_tw": "賢者大叔的異世界生活日記"
-    },
-    "aliases": []
-  },
-  {
     "name": "アリスSOS",
     "names": {
       "ja_jp": "アリスSOS",
@@ -35629,6 +35767,15 @@
     ]
   },
   {
+    "name": "エイプリル探偵事務所",
+    "names": {
+      "ja_jp": "エイプリル探偵事務所",
+      "zh_cn": "艾普里尔侦探事务所",
+      "zh_tw": "艾普里爾偵探事務所"
+    },
+    "aliases": []
+  },
+  {
     "name": "エッチなお姉ちゃんに搾られたい",
     "names": {
       "ja_jp": "エッチなお姉ちゃんに搾られたい",
@@ -35647,20 +35794,11 @@
     "aliases": []
   },
   {
-    "name": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-    "names": {
-      "ja_jp": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-      "zh_cn": "通过扭蛋增加同伴 建立最强美少女军团",
-      "zh_tw": "通過扭蛋增加同伴 建立最強美少女軍團"
-    },
-    "aliases": []
-  },
-  {
     "name": "ガールクラッシュ",
     "names": {
       "ja_jp": "ガールクラッシュ",
-      "zh_cn": "GIRL CRUSH追寻星光的少女们",
-      "zh_tw": "GIRL CRUSH追尋星光的少女們"
+      "zh_cn": "GIRL CRUSH 追寻星光的少女们",
+      "zh_tw": "GIRL CRUSH 追尋星光的少女們"
     },
     "aliases": []
   },
@@ -35770,15 +35908,6 @@
     "aliases": []
   },
   {
-    "name": "ジャイアントお嬢様",
-    "names": {
-      "ja_jp": "ジャイアントお嬢様",
-      "zh_cn": "巨人大小姐",
-      "zh_tw": "巨人大小姐"
-    },
-    "aliases": []
-  },
-  {
     "name": "ジュエルペット きら☆デコッ！",
     "names": {
       "ja_jp": "ジュエルペット きら☆デコッ！",
@@ -35799,15 +35928,6 @@
     ]
   },
   {
-    "name": "スピリットサークル",
-    "names": {
-      "ja_jp": "スピリットサークル",
-      "zh_cn": "魂环",
-      "zh_tw": "魂環"
-    },
-    "aliases": []
-  },
-  {
     "name": "スーパードール★リカちゃん",
     "names": {
       "ja_jp": "スーパードール★リカちゃん",
@@ -35818,17 +35938,6 @@
       "丽佳娃娃",
       "梦幻娃娃",
       "超级娃娃战士"
-    ]
-  },
-  {
-    "name": "ゾンビのあふれた世界で俺だけが襲われない",
-    "names": {
-      "ja_jp": "ゾンビのあふれた世界で俺だけが襲われない",
-      "zh_cn": "在遍地都是丧尸的世界里唯独我不被袭击",
-      "zh_tw": "在遍地都是喪屍的世界裡唯獨我不被襲擊"
-    },
-    "aliases": [
-      "末日孤雄"
     ]
   },
   {
@@ -35959,15 +36068,6 @@
     ]
   },
   {
-    "name": "ブレス",
-    "names": {
-      "ja_jp": "ブレス",
-      "zh_cn": "祝福 BLESS",
-      "zh_tw": "祝福 BLESS"
-    },
-    "aliases": []
-  },
-  {
     "name": "プリンセスコネクト！",
     "names": {
       "ja_jp": "プリンセスコネクト！",
@@ -36039,17 +36139,6 @@
     "aliases": []
   },
   {
-    "name": "ムルシエラゴ",
-    "names": {
-      "ja_jp": "ムルシエラゴ",
-      "zh_cn": "蝙蝠杀手",
-      "zh_tw": "蝙蝠殺手"
-    },
-    "aliases": [
-      "murciélagoムルシエラゴ"
-    ]
-  },
-  {
     "name": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
     "names": {
       "ja_jp": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
@@ -36080,6 +36169,17 @@
       "zh_tw": "琉璃龍龍"
     },
     "aliases": []
+  },
+  {
+    "name": "ルーンファクトリー 2",
+    "names": {
+      "ja_jp": "ルーンファクトリー 2",
+      "zh_cn": "符文工房 2",
+      "zh_tw": "符文工房 2"
+    },
+    "aliases": [
+      "新牧场物语符文工房2runefactory2"
+    ]
   },
   {
     "name": "下級生",
@@ -36208,9 +36308,9 @@
     "aliases": []
   },
   {
-    "name": "千恋万花",
+    "name": "千恋＊万花",
     "names": {
-      "ja_jp": "千恋万花",
+      "ja_jp": "千恋＊万花",
       "zh_cn": "千恋＊万花",
       "zh_tw": "千戀＊萬花"
     },
@@ -36222,15 +36322,6 @@
       "ja_jp": "地下鉄に乗るっ",
       "zh_cn": "乘坐地铁",
       "zh_tw": "乘坐地鐵"
-    },
-    "aliases": []
-  },
-  {
-    "name": "地雷なんですか？地原さん",
-    "names": {
-      "ja_jp": "地雷なんですか？地原さん",
-      "zh_cn": "你是地雷吗？地原同学",
-      "zh_tw": "你是地雷嗎？地原同學"
     },
     "aliases": []
   },
@@ -36281,6 +36372,15 @@
       "ova少女戦機ソウルイーター",
       "少女战机souleater"
     ]
+  },
+  {
+    "name": "尾守つみきと奇日常。",
+    "names": {
+      "ja_jp": "尾守つみきと奇日常。",
+      "zh_cn": "和尾守积美希共度奇幻日常",
+      "zh_tw": "和尾守積美希共度奇幻日常"
+    },
+    "aliases": []
   },
   {
     "name": "巨乳エルフ母娘催眠",
@@ -36343,15 +36443,6 @@
       "ja_jp": "悪役令嬢の中の人",
       "zh_cn": "恶役千金的真面目",
       "zh_tw": "惡役千金的真面目"
-    },
-    "aliases": []
-  },
-  {
-    "name": "描くなるうえは",
-    "names": {
-      "ja_jp": "描くなるうえは",
-      "zh_cn": "既然要画恋爱漫画",
-      "zh_tw": "既然要畫戀愛漫畫"
     },
     "aliases": []
   },
@@ -36437,15 +36528,6 @@
       "ja_jp": "楠木さんは高校デビューに失敗している",
       "zh_cn": "楠木同学高中出道失败了",
       "zh_tw": "楠木同學高中出道失敗了"
-    },
-    "aliases": []
-  },
-  {
-    "name": "気になってる人が男じゃなかった",
-    "names": {
-      "ja_jp": "気になってる人が男じゃなかった",
-      "zh_cn": "在意的人不是他",
-      "zh_tw": "在意的人不是他"
     },
     "aliases": []
   },
@@ -36627,6 +36709,15 @@
     ]
   },
   {
+    "name": "税金で買った本",
+    "names": {
+      "ja_jp": "税金で買った本",
+      "zh_cn": "税金买的书",
+      "zh_tw": "稅金買的書"
+    },
+    "aliases": []
+  },
+  {
     "name": "終ノ空",
     "names": {
       "ja_jp": "終ノ空",
@@ -36799,6 +36890,15 @@
     ]
   },
   {
+    "name": "重兵装型女子高生",
+    "names": {
+      "ja_jp": "重兵装型女子高生",
+      "zh_cn": "重兵装型女高中生",
+      "zh_tw": "重兵裝型女高中生"
+    },
+    "aliases": []
+  },
+  {
     "name": "錬金3級 まじかる?ぽか～ん",
     "names": {
       "ja_jp": "錬金3級 まじかる?ぽか～ん",
@@ -36808,15 +36908,6 @@
     "aliases": [
       "まじぽか"
     ]
-  },
-  {
-    "name": "鍋に弾丸を受けながら",
-    "names": {
-      "ja_jp": "鍋に弾丸を受けながら",
-      "zh_cn": "用锅子挡子弹的同时",
-      "zh_tw": "用鍋子擋子彈的同時"
-    },
-    "aliases": []
   },
   {
     "name": "雫 -しずく-",
