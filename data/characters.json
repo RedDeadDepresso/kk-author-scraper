@@ -2369,6 +2369,21 @@
     "aliases": []
   },
   {
+    "name": "Altezza",
+    "names": {
+      "en_us": "Altezza",
+      "ja_jp": "アルテッサ",
+      "zh_cn": "阿鲁蒂莎",
+      "zh_tw": "阿魯蒂莎"
+    },
+    "series": "ふしぎ星の☆ふたご姫",
+    "aliases": [
+      "乌日娜",
+      "烏日娜",
+      "阿尔泰纱"
+    ]
+  },
+  {
     "name": "Althusser, Bertille",
     "names": {
       "en_us": "Althusser, Bertille",
@@ -15471,6 +15486,17 @@
     ]
   },
   {
+    "name": "Fiora",
+    "names": {
+      "en_us": "Fiora",
+      "ja_jp": "フィオルン",
+      "zh_cn": "菲奥伦",
+      "zh_tw": "菲奧倫"
+    },
+    "series": "Xenoblade Chronicles",
+    "aliases": []
+  },
+  {
     "name": "Fire",
     "names": {
       "en_us": "Fire",
@@ -17991,6 +18017,27 @@
     },
     "series": "Arknights",
     "aliases": []
+  },
+  {
+    "name": "Gladys, Talia",
+    "names": {
+      "en_us": "Gladys, Talia",
+      "ja_jp": "タリア・グラディス",
+      "zh_cn": "库拉迪斯, 塔丽亚",
+      "zh_tw": "庫拉迪斯, 塔麗亞"
+    },
+    "series": "Mobile Suit Gundam SEED Destiny",
+    "aliases": [
+      "taliagladys",
+      "グラディスタリア",
+      "塔丽亚库拉迪斯",
+      "塔麗亞庫拉迪斯",
+      "妲丽亚库拉提斯",
+      "妲麗亞庫拉提斯",
+      "库拉提斯妲丽亚",
+      "庫拉提斯妲麗亞",
+      "螃蟹头"
+    ]
   },
   {
     "name": "Glass",
@@ -36372,6 +36419,19 @@
     ]
   },
   {
+    "name": "Kujaku-Myouou",
+    "names": {
+      "en_us": "Kujaku-Myouou",
+      "ja_jp": "孔雀明王",
+      "zh_cn": "孔雀明王",
+      "zh_tw": "孔雀明王"
+    },
+    "series": "Onmyoji",
+    "aliases": [
+      "kujakumyoo"
+    ]
+  },
+  {
     "name": "Kujikawa, Rise",
     "names": {
       "en_us": "Kujikawa, Rise",
@@ -47426,17 +47486,6 @@
     "aliases": [
       "memememokota"
     ]
-  },
-  {
-    "name": "Mokuren",
-    "names": {
-      "en_us": "Mokuren",
-      "ja_jp": "モクレン",
-      "zh_cn": "木莲",
-      "zh_tw": "木蓮"
-    },
-    "series": "In the Heart of Kunoichi Tsubaki",
-    "aliases": []
   },
   {
     "name": "Molly MacCormack",
@@ -62144,6 +62193,22 @@
       "さわだほのか",
       "ほのかさわだ",
       "ほのか沢田"
+    ]
+  },
+  {
+    "name": "Sawada, Mio",
+    "names": {
+      "en_us": "Sawada, Mio",
+      "ja_jp": "沢田未央",
+      "zh_cn": "泽田未央",
+      "zh_tw": "澤田未央"
+    },
+    "series": "To Love Ru",
+    "aliases": [
+      "miosawada",
+      "さわだみお",
+      "みおさわだ",
+      "未央沢田"
     ]
   },
   {
@@ -78853,25 +78918,6 @@
     ]
   },
   {
-    "name": "Yasumori, Minori",
-    "names": {
-      "en_us": "Yasumori, Minori",
-      "ja_jp": "安守, ミノリ",
-      "ko_kr": "야스모리, 미노리",
-      "zh_cn": "安守, 实里",
-      "zh_tw": "安守, 實里"
-    },
-    "series": "Blue Archive",
-    "aliases": [
-      "minori",
-      "minoriyasumori",
-      "ミノリ",
-      "实里",
-      "實里",
-      "미노리"
-    ]
-  },
-  {
     "name": "Yatogami, Tohka",
     "names": {
       "en_us": "Yatogami, Tohka",
@@ -84722,6 +84768,19 @@
     ]
   },
   {
+    "name": "夏儿",
+    "names": {
+      "ja_jp": "夏儿",
+      "zh_cn": "恩希丝, 夏儿",
+      "zh_tw": "恩希絲, 夏兒"
+    },
+    "series": "Azur Promilia",
+    "aliases": [
+      "夏儿恩希丝",
+      "夏兒恩希絲"
+    ]
+  },
+  {
     "name": "夏卜卜",
     "names": {
       "zh_cn": "夏卜卜",
@@ -85186,15 +85245,6 @@
     "aliases": []
   },
   {
-    "name": "折原露露",
-    "names": {
-      "zh_cn": "折原露露",
-      "zh_tw": "折原露露"
-    },
-    "series": "VTubers",
-    "aliases": []
-  },
-  {
     "name": "教師 (K-ON!)",
     "names": {
       "ja_jp": "教師",
@@ -85238,6 +85288,19 @@
     },
     "series": "VTubers",
     "aliases": []
+  },
+  {
+    "name": "新見仁子",
+    "names": {
+      "ja_jp": "新見仁子",
+      "zh_cn": "新见仁子",
+      "zh_tw": "新見仁子"
+    },
+    "series": "You and I Are Polar Opposites",
+    "aliases": [
+      "ミニ米妮",
+      "米妮ミニ"
+    ]
   },
   {
     "name": "日ノ隈らん",
@@ -85426,6 +85489,14 @@
       "ja_jp": "東堂コハク"
     },
     "series": "VTubers",
+    "aliases": []
+  },
+  {
+    "name": "枫糖",
+    "names": {
+      "ja_jp": "枫糖"
+    },
+    "series": "Azur Promilia",
     "aliases": []
   },
   {
@@ -85761,16 +85832,6 @@
       "zh_tw": "紫輪美音"
     },
     "series": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
-    "aliases": []
-  },
-  {
-    "name": "綾奈なな",
-    "names": {
-      "ja_jp": "綾奈なな",
-      "zh_cn": "綾奈奈奈",
-      "zh_tw": "綾奈奈奈"
-    },
-    "series": "VTubers",
     "aliases": []
   },
   {

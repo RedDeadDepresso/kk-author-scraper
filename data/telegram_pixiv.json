@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-29T07:49:06Z",
+  "updated_at": "2026-12-30T07:29:04Z",
   "chats": {
     "c/2549022984": {
       "link": "https://t.me/c/2549022984",
       "title": "Koikatsu +1",
       "post_topic": 296,
       "order": 3,
-      "last_message_id": 80368,
-      "messages_scanned": 66601,
-      "updated_at": "2026-12-29T07:49:06Z"
+      "last_message_id": 80411,
+      "messages_scanned": 66642,
+      "updated_at": "2026-12-30T07:29:04Z"
     },
     "koikatu_share": {
       "link": "https://t.me/koikatu_Share",
       "title": "koikatu恋活",
       "order": 2,
-      "last_message_id": 18503,
-      "messages_scanned": 2948,
-      "updated_at": "2026-12-29T07:49:05Z"
+      "last_message_id": 18516,
+      "messages_scanned": 2960,
+      "updated_at": "2026-12-30T07:29:04Z"
     },
     "koikatunews": {
       "link": "https://t.me/Koikatunews",
       "title": "𝑲𝒐𝒊𝒌𝒂𝒕𝒖 恋活✨",
       "order": 1,
-      "last_message_id": 36694,
-      "messages_scanned": 24188,
-      "updated_at": "2026-12-29T07:49:04Z"
+      "last_message_id": 36715,
+      "messages_scanned": 24209,
+      "updated_at": "2026-12-30T07:29:03Z"
     }
   },
   "pixiv_users": {
@@ -70469,6 +70469,12 @@
       "url": "https://www.pixiv.net/artworks/145616320",
       "sightings": [
         {
+          "chat": "koikatu_share",
+          "message_id": 18510,
+          "topic": 1,
+          "date": "2026-12-29T10:17:58Z"
+        },
+        {
           "chat": "koikatunews",
           "message_id": 34225,
           "topic": 1,
@@ -70576,6 +70582,12 @@
       "id": "145822448",
       "url": "https://www.pixiv.net/artworks/145822448",
       "sightings": [
+        {
+          "chat": "koikatu_share",
+          "message_id": 18512,
+          "topic": 1,
+          "date": "2026-12-29T10:18:51Z"
+        },
         {
           "chat": "koikatunews",
           "message_id": 34229,
@@ -76481,6 +76493,12 @@
       "url": "https://www.pixiv.net/artworks/152361109",
       "sightings": [
         {
+          "chat": "koikatu_share",
+          "message_id": 18507,
+          "topic": 1,
+          "date": "2026-12-29T10:15:24Z"
+        },
+        {
           "chat": "koikatunews",
           "message_id": 36651,
           "topic": 1,
@@ -77769,6 +77787,18 @@
           "message_id": 36585,
           "topic": 1,
           "date": "2026-12-27T04:02:17Z"
+        }
+      ]
+    },
+    "153869915": {
+      "id": "153869915",
+      "url": "https://www.pixiv.net/artworks/153869915",
+      "sightings": [
+        {
+          "chat": "koikatu_share",
+          "message_id": 18504,
+          "topic": 1,
+          "date": "2026-12-29T09:34:56Z"
         }
       ]
     },
