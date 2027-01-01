@@ -40190,7 +40190,7 @@
       "ja_jp": "京極, サツキ",
       "ko_kr": "쿄고쿠, 사츠키",
       "zh_cn": "京极, 皋月",
-      "zh_tw": "京極, 皋月"
+      "zh_tw": "京極, 皐月"
     },
     "series": "Blue Archive",
     "aliases": [
@@ -54261,6 +54261,24 @@
     "series": "Lessons in Love",
     "aliases": [
       "nakayamaniki"
+    ]
+  },
+  {
+    "name": "Niki, Anna",
+    "names": {
+      "en_us": "Niki, Anna",
+      "ja_jp": "仁木, アンナ",
+      "ko_kr": "니키, 안나",
+      "zh_cn": "仁木, 安娜",
+      "zh_tw": "仁木, 安娜"
+    },
+    "series": "Blue Archive",
+    "aliases": [
+      "anna",
+      "annaniki",
+      "アンナ",
+      "安娜",
+      "안나"
     ]
   },
   {
@@ -87974,17 +87992,6 @@
     "aliases": []
   },
   {
-    "name": "仁木, アンナ",
-    "names": {
-      "en_us": "仁木, アンナ"
-    },
-    "series": "Blue Archive",
-    "aliases": [
-      "アンナ",
-      "アンナ仁木"
-    ]
-  },
-  {
     "name": "佐藤静江",
     "names": {
       "ja_jp": "佐藤静江",
@@ -89269,16 +89276,6 @@
     "aliases": []
   },
   {
-    "name": "白洲, アズサ",
-    "names": {
-      "en_us": "白洲, アズサ"
-    },
-    "series": "Blue Archive",
-    "aliases": [
-      "アズサ白洲"
-    ]
-  },
-  {
     "name": "百夜りんや",
     "names": {
       "zh_cn": "百夜りんや",
@@ -89657,16 +89654,6 @@
     "aliases": []
   },
   {
-    "name": "阿慈谷, ヒフミ",
-    "names": {
-      "en_us": "阿慈谷, ヒフミ"
-    },
-    "series": "Blue Archive",
-    "aliases": [
-      "ヒフミ阿慈谷"
-    ]
-  },
-  {
     "name": "陸婉瑩（リク・エンエイ）",
     "names": {
       "ja_jp": "陸婉瑩（リク・エンエイ）",
@@ -89759,16 +89746,6 @@
     "series": "Assault Lily BOUQUET",
     "aliases": [
       "たかすがつくし"
-    ]
-  },
-  {
-    "name": "鬼怒川, カスミ",
-    "names": {
-      "en_us": "鬼怒川, カスミ"
-    },
-    "series": "Blue Archive",
-    "aliases": [
-      "カスミ鬼怒川"
     ]
   },
   {
